@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "cases": [
+    {
+      "case": "A_1051_transition_600s_gate1_clean",
+      "actual_imu_rows_read_back_and_equal": 1799895,
+      "actual_range_rows": 27010,
+      "actual_input_sha256_matches": true
+    },
+    {
+      "case": "B_1439_transition_600s_gate1_clean",
+      "actual_imu_rows_read_back_and_equal": 1774802,
+      "actual_range_rows": 18827,
+      "actual_input_sha256_matches": true
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>短包检查后的正式录包步骤</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#202c36;background:#f2f5f7;font:17px/1.8 "Microsoft YaHei",sans-serif}header{padding:24px 5%;background:#214964;color:white}header h1{margin:0;font-size:28px}header p{margin:8px 0 0}.layout{max-width:1500px;margin:auto;display:grid;grid-template-columns:245px minmax(0,1fr);gap:28px;padding:24px}nav{align-self:start;position:sticky;top:16px;background:white;padding:16px;border:1px solid #d5dfe6;border-radius:8px;max-height:94vh;overflow:auto}nav a{display:block;font-size:15px;padding:7px 0;line-height:1.5}main{min-width:0;background:white;padding:20px 30px;border:1px solid #d5dfe6;border-radius:8px}main>h1{display:none}h2{font-size:24px;border-bottom:2px solid #99b8ca;padding:12px 0 8px;margin:32px 0 16px;scroll-margin-top:20px}h3{font-size:20px;margin-top:24px;color:#214964}h4{font-size:18px}a{color:#126080}p{margin:12px 0}code{font:15px/1.65 Consolas,monospace;background:#edf2f5;padding:1px 4px}pre{overflow:auto;background:#172d3b;color:#f2f6f9;padding:18px;border-radius:6px}pre code{background:none;color:inherit;padding:0}table{border-collapse:collapse;width:100%;font-size:15px}th,td{border:1px solid #b7c7d1;padding:10px;vertical-align:middle}th{font-weight:bold;background:#f4f7f9}.table{overflow:auto;margin:16px 0}details{border:1px solid #b7c7d1;border-radius:6px;margin:14px 0;padding:0 18px}summary{font-weight:bold;cursor:pointer;padding:13px 0;color:#214964}button{font:inherit;padding:7px 13px;margin:8px 8px 8px 0;border:1px solid #8ba5b6;border-radius:4px;background:#fff;color:#214964;cursor:pointer}
+@media(max-width:850px){.layout{display:block;padding:12px}nav{position:static;margin-bottom:14px;max-height:none}main{padding:12px 16px}header h1{font-size:24px}}
+@media print{body{background:white;font-size:11pt}.layout{display:block;padding:0}nav,button{display:none}main{border:0;padding:0}header{background:white;color:black;padding:0}pre{white-space:pre-wrap;color:black;background:white;border:1px solid #999}td,th{font-size:10pt}}
+</style></head><body><header><h1>短包检查后的正式录包步骤</h1><p>离线可用 · 按章节操作 · 问题点击展开</p></header><div class="layout"><nav><a href="#1-212634和本页是什么关系">1. 21、26、34和本页是什么关系</a><a href="#2-开始前确认一次">2. 开始前确认一次</a><a href="#3-按盒号选一块">3. 按盒号选一块</a><a href="#4-开始正式录制">4. 开始正式录制</a><a href="#5-运动结束后每盒分别停止">5. 运动结束后，每盒分别停止</a><a href="#6-检查本轮保存结果">6. 检查本轮保存结果</a><a href="#7-打包并下载到本电脑">7. 打包并下载到本电脑</a><a href="#8-下一轮与结束当天使用">8. 下一轮与结束当天使用</a><a href="#9-遇到问题再展开">9. 遇到问题再展开</a><a href="#10-验证与修改">10. 验证与修改</a></nav><main><button onclick="document.querySelectorAll('details').forEach(x=>x.open=true)">展开全部排查</button><button onclick="document.querySelectorAll('details').forEach(x=>x.open=false)">收起全部排查</button><h1 id="短包检查后的正式录包步骤">短包检查后的正式录包步骤</h1><p>完成34号短包检查后，按本页从上往下执行。每盒一个SSH窗口，录原始传感器数据，不需要先启动定位算法。后台录制不依赖SSH一直连接，运动结束后重新登录各盒手动停止；到设定上限也会自动保存。</p><h2 id="1-212634和本页是什么关系">1. 21、26、34和本页是什么关系</h2><div class="table"><table><tr><th>文件</th><th>用途</th><th>现场怎么用</th></tr><tr><td>21号MD/HTML</td><td>完整设备启动、配置、定位及历史分支</td><td>首次部署或查具体设备时参考</td></tr><tr><td>26号MD/HTML</td><td>较早的现场安排，含201/203历史分支</td><td>查旧场次，当前以34→35为准</td></tr><tr><td>34号HTML</td><td>上电、启动、10秒短包和排查</td><td>每轮准备阶段执行</td></tr><tr><td>本页35号HTML</td><td>正式开始、手动停止、保存检查和下载</td><td>短包后按本页执行</td></tr><tr><td>本次实测与排查记录</td><td>某一轮真实结果和处理过程</td><td>对照现象，不照抄旧目录、PID</td></tr></table></div><p><strong>正常操作顺序：34号检查 → 本页正式录包。</strong> 同名MD是编辑源文件，HTML是离线阅读版。</p><p>本轮逐盒结果和待处理事项见<a href="测试记录/三盒全传感器复查与现场处理记录_20261130_1628.html">最新全传感器复查记录</a>。三盒已加载设备方同一新版、参数0，202/203本机UWB/GNSS已补起，三盒测距Header已到真实UTC；201 IMU仍有回退，201第三路图像缺失，需按本轮安排选连续段或重采。联合包本机来源覆盖仍需检查，先录短包确认再开始长包。若本轮约定只采已有流，按第3节选择并在启动记录中注明。</p><p>本页复用已部署的preflight_box_sensors_20261130.py，设置正式时长上限，按需要手动提前停止。它同样用原生rosbag保存所选话题，包含GNSS和可选三路图像。目录仍以preflight_box开头、报告仍叫“检查结果.txt”，原始消息不变；旧录包程序保留。</p><h2 id="2-开始前确认一次">2. 开始前确认一次</h2><p><strong>各盒自己的SSH终端执行：</strong></p><pre><code>hostname -I
+df -h /home/firefly
+ls -l /home/firefly/sensor_test/startup_check_20261130/preflight_box_sensors_20261130.py
+pgrep -af &#x27;[r]os2 bag record|[p]reflight_box_sensors_20261130&#x27;</code></pre><ul><li>当前盒号正确，34号短包已经停止；已有正式录制时不重复开始。</li><li>201现已按授权清理并临时过滤MIPI重复普通日志，可用空间恢复到约40GiB，实时以df为准。空间仍需覆盖原始包、系统日志和后续压缩包。201三路640×480 NV12、20帧/秒仅图像约26.4MiB/秒，10分钟约15.4GiB，另加雷达及日志；JPEG按短包体积估算。“10分钟上限”不代表当前空间一定够。</li><li>34号启动块已自动按本机新GNSS原句选择0；未在10秒内搜到星时，录包前可重跑自动入口。正式录制途中不运行该工具、不自动切换。按34号第5.3节确认本轮pps_source及实际加载版本；本次恢复后三盒均为0。自动校时过渡段已过去再开始录制，录制中不切换授时或重启驱动。各路Header仍需分别核对；系统进入真实UTC不等于UWB/IMU也已切换。</li><li>201、202、203均已部署此入口；每轮仍先按34号录短包确认出数。203无相机，不加-c。</li><li>本轮三盒雷达均出数；201第三路图像无帧，202第三路稀疏。201联合包有一次约54分钟、一次约2秒回退，单录一窗正常不代表已修复；按本轮安排标注和选连续段。</li><li>本轮电脑可直连202，经Mesh进入201、203；每盒数据留在执行盒，不假定202自动收齐。MobaXterm左侧文件栏始终对应最初登录的202。</li></ul><p>本页不需要旧三盒手动总控。只有部分盒到场时，就执行这些盒的步骤。</p><h2 id="3-按盒号选一块">3. 按盒号选一块</h2><p>下面变量只设置当前盒本轮，不会远程切换盒子。同一盒只执行对应的一块。</p><h3 id="31-201uwbimulivoxgnss和三路图像">3.1 201：UWB、IMU、Livox、GNSS和三路图像</h3><pre><code>BOX=201
+SENSORS=uwb,imu,livox,gnss
+CAMERA_OPTION=(-c)</code></pre><p>201保持现有NV12发布，录包不会修改相机格式。</p><h3 id="32-202uwbimulivoxgnss和三路图像">3.2 202：UWB、IMU、Livox、GNSS和三路图像</h3><pre><code>BOX=202
+SENSORS=uwb,imu,livox,gnss
+CAMERA_OPTION=(-c)</code></pre><p>202本轮雷达已出数，恢复记录Livox。以后某路暂时无数据时，先按34号复核；要暂不记录再从SENSORS中去掉对应项，并注明。相机已发布JPEG时优先录JPEG，不重复录NV12。</p><h3 id="33-203无相机">3.3 203：无相机</h3><pre><code>BOX=203
+SENSORS=uwb,imu,livox,gnss
+CAMERA_OPTION=()</code></pre><p>只在203已连接、驱动出数时执行。Livox按运行中驱动的实际通信环境录制，不改设备方配置。</p><p>只采IMU时用SENSORS=imu、CAMERA_OPTION=()；只采UWB和IMU用SENSORS=uwb,imu。未选择的流不会记录，不能把未选择等同于已检查通过。</p><h2 id="4-开始正式录制">4. 开始正式录制</h2><h3 id="41-在本盒同一终端执行整块">4.1 在本盒同一终端执行整块</h3><p>沿用第3节变量。示例最多600秒即10分钟，可按本轮安排改LIMIT_S；准备和静止时间也计入，运动结束即可提前停止。</p><pre><code>source /opt/ros/humble/setup.bash
+source /home/firefly/imu_ws/install/setup.bash
+source /home/firefly/livox_ws/install/setup.bash
+LIMIT_S=600
+SESSION_DIR=$(mktemp -d /home/firefly/sensor_test/formal_start_box${BOX}_$(date +%Y%m%d_%H%M%S)_XXXXXX)
+cp /home/firefly/imu_ws/install/gnss_uwb/share/gnss_uwb/config/params.yaml &quot;$SESSION_DIR/gnss_uwb_配置文件副本.yaml&quot;
+sha256sum /home/firefly/imu_ws/install/gnss_uwb/lib/gnss_uwb/gnss_uwb \
+  /home/firefly/imu_ws/install/navcore/lib/navcore/navcore &gt; &quot;$SESSION_DIR/安装程序版本.sha256&quot;
+date -u &gt; &quot;$SESSION_DIR/本盒开始时系统UTC.txt&quot;
+GNSS_LOG=/home/firefly/sensor_test/启动日志/gnss_uwb.log
+if [ -f &quot;$GNSS_LOG&quot; ]; then
+  stat -c %s &quot;$GNSS_LOG&quot; &gt; &quot;$SESSION_DIR/gnss_log_start_bytes.txt&quot;
+fi
+cd /home/firefly/sensor_test/startup_check_20261130
+nohup python3 -u -c &#x27;
+import signal
+from preflight_box_sensors_20261130 import main
+signal.signal(signal.SIGINT, signal.default_int_handler)
+code = main()
+print(f&quot;录制保存检查退出码：{code}&quot;, flush=True)
+raise SystemExit(code)
+&#x27; -b &quot;$BOX&quot; -s &quot;$SENSORS&quot; &quot;${CAMERA_OPTION[@]}&quot; -d &quot;$LIMIT_S&quot; \
+  &gt; &quot;$SESSION_DIR/record.log&quot; 2&gt;&amp;1 &lt;/dev/null &amp;
+printf &#x27;%s\n&#x27; &quot;$!&quot; &gt; &quot;$SESSION_DIR/main.pid&quot;
+printf &#x27;%s\n&#x27; &quot;$SESSION_DIR&quot; &gt; &quot;/home/firefly/sensor_test/formal_box${BOX}_最近.txt&quot;
+printf &#x27;盒%s启动记录：%s\n&#x27; &quot;$BOX&quot; &quot;$SESSION_DIR&quot;
+sleep 3
+tail -n 10 &quot;$SESSION_DIR/record.log&quot;</code></pre><p>只启动录包，不重启传感器。启动块明确设置INT信号处理，让后台程序也能按下面的命令正常停包；不修改原程序。</p><h3 id="42-确认已经开始写包">4.2 确认已经开始写包</h3><pre><code>DATA_DIR=$(sed -n &quot;s/^盒${BOX}检查目录：//p&quot; &quot;$SESSION_DIR/record.log&quot; | head -n 1)
+printf &#x27;本轮原始数据：%s\n&#x27; &quot;$DATA_DIR&quot;
+for LOG in &quot;$DATA_DIR&quot;/*_record.log; do
+  printf &#x27;%s\n&#x27; &quot;$LOG&quot;
+  tail -n 6 &quot;$LOG&quot;
+done</code></pre><p>应打印本轮目录，各录包日志出现Recording等开始信息。尚未出现目录就稍候再看record.log，报错则看第9节。不要只看到后台PID就认为已经录到数据。</p><p>每盒确认开始后再采集运动段。本轮从202接入，一个窗口可先启动202，再SSH进入201、203分别启动；切换盒子不影响前一盒后台录制。各盒存在启动先后差，离线按原始消息头共同区间配对，不当作硬件同时触发。</p><h2 id="5-运动结束后每盒分别停止">5. 运动结束后，每盒分别停止</h2><h3 id="51-重新登录后找回本轮">5.1 重新登录后找回本轮</h3><p>BOX改成当前盒号；这是盒号，不是要求手填试验编号。</p><pre><code>hostname -I
+BOX=201
+SESSION_DIR=$(cat &quot;/home/firefly/sensor_test/formal_box${BOX}_最近.txt&quot;)
+MAIN_PID=$(cat &quot;$SESSION_DIR/main.pid&quot;)
+ps -p &quot;$MAIN_PID&quot; -o pid,stat,args
+tail -n 8 &quot;$SESSION_DIR/record.log&quot;</code></pre><p>ps应为本页启动的Python采集进程。若已到上限并打印“录制保存检查退出码”，直接进入第6节，不再发送停止信号；不要照抄旧测试PID。</p><h3 id="52-确认仍在录制后发送停止">5.2 确认仍在录制后发送停止</h3><pre><code>kill -INT &quot;$MAIN_PID&quot;
+tail -f &quot;$SESSION_DIR/record.log&quot;</code></pre><p>看到“录制保存检查退出码”后，停止和保存检查已结束，再按Ctrl+C退出tail查看。<strong>真正停包的是kill -INT；在tail里按Ctrl+C只结束查看。</strong></p><p>各参与盒都执行一次，不会互相代停。关闭SSH不停止后台录制；盒子正常供电时到上限会自动结束。断电不能代替停包。</p><h2 id="6-检查本轮保存结果">6. 检查本轮保存结果</h2><pre><code>DATA_DIR=$(sed -n &quot;s/^盒${BOX}检查目录：//p&quot; &quot;$SESSION_DIR/record.log&quot; | head -n 1)
+cat &quot;$DATA_DIR/检查结果.txt&quot;
+source /opt/ros/humble/setup.bash
+for BAG in &quot;$DATA_DIR&quot;/*/metadata.yaml; do
+  ros2 bag info &quot;$(dirname &quot;$BAG&quot;)&quot;
+done
+du -sh &quot;$DATA_DIR&quot;
+df -h /home/firefly</code></pre><div class="table"><table><tr><th>看什么</th><th>怎么判断</th></tr><tr><td>是否保存完成</td><td>主日志打印退出码；报告“未正常保存的bag”为无；子目录有metadata.yaml</td></tr><tr><td>录到了哪些流</td><td>报告各流及ros2 bag info中的Topic information、Count</td></tr><tr><td>时间连续性</td><td>回退、重复、最大间隔；原序保留供离线分段，不改Header</td></tr><tr><td>测距位置</td><td>看src_id/target_id对应的方向及保存盒；本盒src_id应实际出现；203即使报告退出码0，也可能只收到201测距，收回各盒本地包并逐项确认</td></tr><tr><td>GNSS参考</td><td>按本盒node_id确认来源，再看位置有效性和原始GGA；本轮201新原句为普通单点，202/203节点恢复后重新核对，不能用远端位置代替本机</td></tr><tr><td>UTC换算</td><td>对照GNSS原始RMC、UWB模拟RMC及Header；切0后部分流已到真实UTC，UWB/IMU等仍需逐路看，不能只比总交集</td></tr><tr><td>三路图像</td><td>分别看条数和间隔，不把有进程当三路都有图</td></tr><tr><td>空间</td><td>除原始包和压缩包，还需考虑错误日志增长</td></tr></table></div><p>退出码0表示选中话题有消息且保存完整，仍需逐项看本盒来源、有效覆盖时长、较大回退和缺段；若本机某路只覆盖20秒包的最后1～3秒，先按34号单组复核或延长到30秒，不能当作整段通过。1可能是缺某路消息，不等于其他数据全空。结合“缺少消息的话题”和“未正常保存的bag”判断。保存异常时保留数据库和日志，不自动删除。</p><h3 id="61-保存时间核对信息">6.1 保存时间核对信息</h3><p>本页启动时已保存配置副本、安装程序版本、系统UTC及日志起始位置。录制结束后在同一盒执行，提取实际有的原句；新版可能只有UWB模拟RMC，不把旧GNSS日志补进来：</p><pre><code>cp /home/firefly/imu_ws/install/gnss_uwb/share/gnss_uwb/config/params.yaml &quot;$SESSION_DIR/gnss_uwb_配置文件副本.yaml&quot;
+sha256sum /home/firefly/imu_ws/install/gnss_uwb/lib/gnss_uwb/gnss_uwb \
+  /home/firefly/imu_ws/install/navcore/lib/navcore/navcore &gt; &quot;$SESSION_DIR/安装程序版本.sha256&quot;
+date -u &gt; &quot;$SESSION_DIR/本盒开始时系统UTC.txt&quot;
+GNSS_LOG=/home/firefly/sensor_test/启动日志/gnss_uwb.log
+if [ -f &quot;$SESSION_DIR/gnss_log_start_bytes.txt&quot; ] &amp;&amp; [ -f &quot;$GNSS_LOG&quot; ]; then
+  START_BYTE=$(cat &quot;$SESSION_DIR/gnss_log_start_bytes.txt&quot;)
+  tail -c +$((START_BYTE + 1)) &quot;$GNSS_LOG&quot; | \
+    grep -E &#x27;Received GNSS line:.*(RMC|GGA)|Received UWB GNRMC&#x27; \
+    &gt; &quot;$SESSION_DIR/GNSS_UWB原始时间与定位报文.txt&quot;
+fi</code></pre><p>新版另保存一条GPSD解码的UTC读数；先确认34号已核对本机运行参数为0。下面在当前盒同一终端执行，不改服务，也不生成持续增长的后台日志：</p><pre><code>python3 - &lt;&lt;&#x27;PY_GPSD&#x27; &gt; &quot;$SESSION_DIR/GPSD_UTC核对.jsonl&quot;
+import socket,json
+with socket.create_connection((&#x27;127.0.0.1&#x27;,2947),timeout=3) as s:
+    s.sendall(b&#x27;?WATCH={&quot;enable&quot;:true,&quot;json&quot;:true};\n&#x27;)
+    with s.makefile(&#x27;r&#x27;) as stream:
+        for _ in range(20):
+            line=stream.readline()
+            if not line:break
+            item=json.loads(line)
+            if item.get(&#x27;class&#x27;)==&#x27;TPV&#x27;:
+                print(json.dumps({k:item.get(k) for k in (&#x27;class&#x27;,&#x27;time&#x27;,&#x27;mode&#x27;,&#x27;lat&#x27;,&#x27;lon&#x27;)},ensure_ascii=False))
+                break
+PY_GPSD
+cat &quot;$SESSION_DIR/GPSD_UTC核对.jsonl&quot;</code></pre><p>这些文件随下面的启动记录目录一并打包。它用于核对真实UTC、模拟报文和定位质量；消息Header仍以原包为准。提取到执行此命令时为止，可能包含停包后追加的几秒；离线按实际消息区间选取。若期间换过日志文件，起始偏移不再适用，单独保留对应新旧日志并注明。</p><h2 id="7-打包并下载到本电脑">7. 打包并下载到本电脑</h2><h3 id="71-在数据所在盒执行">7.1 在数据所在盒执行</h3><p>先确认本轮录包已经结束，再执行：</p><pre><code>tar -czf &quot;$DATA_DIR.tar.gz&quot; -C /home/firefly/sensor_test \
+  &quot;$(basename &quot;$DATA_DIR&quot;)&quot; &quot;$(basename &quot;$SESSION_DIR&quot;)&quot;
+sha256sum &quot;$DATA_DIR.tar.gz&quot; &gt; &quot;$DATA_DIR.tar.gz.sha256&quot;
+printf &#x27;下载这两个文件：\n%s\n%s\n&#x27; &quot;$DATA_DIR.tar.gz&quot; &quot;$DATA_DIR.tar.gz.sha256&quot;</code></pre><p>压缩可能暂时无输出，等命令返回；JPEG不一定再明显压小。原包和压缩包同时保留，不自动删除原数据。</p><h3 id="72-用mobaxterm下载">7.2 用MobaXterm下载</h3><p>本轮MobaXterm直连202，左侧SFTP显示202文件；202的包可直接下载，201、203的包按下一节先中转到202。电脑接其他盒时，文件栏同样只对应最初连接的盒。出现覆盖提示时先核对名字，同名旧数据另存，不默认覆盖。</p><h3 id="73-电脑只连接一盒时中转其他盒的包">7.3 电脑只连接一盒时，中转其他盒的包</h3><p><strong>在最初登录的202盒SSH终端执行。</strong> 若刚才已进入201或203，先exit返回202，用hostname -I确认。REMOTE_BOX填数据所在盒201或203，提示处粘贴该盒第6节的DATA_DIR：</p><pre><code>REMOTE_BOX=201
+read -r -p &#x27;粘贴目标盒DATA_DIR完整路径：&#x27; SRC_DIR
+mkdir -p &quot;/home/firefly/sensor_test/收回${REMOTE_BOX}&quot;
+scp &quot;firefly@192.168.2.${REMOTE_BOX}:${SRC_DIR}.tar.gz&quot; \
+    &quot;firefly@192.168.2.${REMOTE_BOX}:${SRC_DIR}.tar.gz.sha256&quot; \
+    &quot;/home/firefly/sensor_test/收回${REMOTE_BOX}/&quot;</code></pre><p>要收203，把REMOTE_BOX改成203，再执行一次。认证提示时输入目标账户密码；手动中转不要求免交互。文件收回202后，从左侧SFTP的收回201/收回203文件夹下载。以后电脑改接其他盒，就在最初登录的接入盒中转，REMOTE_BOX填其余数据所在盒。</p><p>可用电脑PowerShell的Get-FileHash或Ubuntu的sha256sum核对SHA256数字。确认下载可读后，再单独讨论清理。</p><h2 id="8-下一轮与结束当天使用">8. 下一轮与结束当天使用</h2><p>继续下一轮时，驱动保持运行，不每轮重启PTP。确认上一轮停止且空间够，重新执行第3、4节，自动另建目录，不覆盖上一轮。</p><p>结束当天先完成停包、保存及收包。录包结束不代表后台传感器已停；需要停驱动时按21号相应设备停止步骤处理。旧三盒总控的-s停包方式不适用于本页；这里-s是选择传感器。</p><h2 id="9-遇到问题再展开">9. 遇到问题再展开</h2><details><summary>9.1 为什么程序名和提示仍有preflight或短包</summary><p>本页复用已部署入口，-d设置正式时长上限，底层录原生消息。目录与报告沿用旧命名，不需要为了名字再开另一套程序。</p></details><details><summary>9.2 新开SSH后找不到SESSION_DIR</summary><p>按第5.1节设置本盒BOX并读“formal_box盒号_最近.txt”。重新登录不丢失盒端文件，不照抄旧轮次的目录和PID。</p></details><details><summary>9.3 退出码0或1，是否就代表数据好坏</summary><p>退出0也可能只有其他盒转来的GNSS，或IMU有回退；本次202联合包即出现这种情况。按node_id、有向测距边和连续性逐项判断。退出1可能只缺某路，其他数据仍正常保存。“缺少消息的话题”与“未正常保存的bag”分别看，不把整轮判空。</p></details><details><summary>9.4 停止后很久没有完成提示</summary><p>等缓存写完及报告统计，大包会耗时。不要反复kill或拔电。另开本盒窗口查看对应_record.log、目录和磁盘空间，区分还在处理与已经报错。</p></details><details><summary>9.5 scp报Permission denied、超时或No route</summary><p>认证拒绝查账户或私钥；超时或No route查自组网口、路由和目标供电。包仍在目标盒，恢复连接后再收，不为传输失败重录。命令见34号第8.1、8.2节。</p></details><details><summary>9.6 空间快满了，能否边录边删</summary><p>先正常停止、保存和收回，再按确认清单处理旧数据。不删正在录的目录、程序、配置或来源未核实的文件。201已临时过滤两类重复普通日志，journal仍保留；其他日志也会增长，不能只预算bag大小。恢复方式见<a href="测试记录/201_MIPI重复日志临时过滤与清理_20261130.html">日志维护说明</a>。</p></details><details><summary>9.7 多盒需要手填同一个编号吗</summary><p>每盒自动编号，可以不同；把本轮几盒压缩包放进电脑同一个试验文件夹，记清盒号和搭载平台。离线按原始Header共同区间配对，文件名不代替时间同步。</p></details><h2 id="10-验证与修改">10. 验证与修改</h2><p>最新授时切换及逐流时间见<a href="测试记录/GNSS有效时切换pps_source0实测_20261130.html">pps_source=0实测</a>。切换前的三盒复测见<a href="测试记录/三盒全传感器复测与处理说明_20261130_1403.html">结果与处理说明</a>。下面的后台停包验证属于早先场次，说明操作流程，不替代本轮传感器结果。</p><p><strong>201已按本页启动块实际验证：</strong> 上限设60秒，后台启动后断开本次SSH、重新登录，主进程仍运行；手动发送INT后，三组rosbag返回0、元数据完整，入口记录录制及收尾36.44秒，原始包约868MiB。车载IMU29934条、GNSS34条、点云64790个小包、雷达IMU6841条、图像682/682/0张。UWB与第三路仍缺消息，因此主入口退出1，其他数据正常保存。</p><p>过程、命令和JSON见<a href="../data/field_support_20261130/formal_guide_20261130_115927/后台断线与手动停止验证说明.txt">本次验证说明</a>。本次验证后台/断线/停包/保存流程，长时容量按现场余量核算；当时结束快照约9G；之后用户授权清理并临时过滤MIPI普通日志，已恢复约40GiB可用，见<a href="测试记录/201_MIPI重复日志临时过滤与清理_20261130.html">维护说明</a>。原录包脚本未改。</p><p>编辑本页同名MD后，在Ubuntu工程根目录执行下面命令；它只更新HTML，不覆盖手工修改的MD：</p><pre><code>python3 tools/build_startup_check_guide_20261130.py</code></pre></main></div><script>
+let before=[];window.addEventListener('beforeprint',()=>{before=[...document.querySelectorAll('details')].map(x=>x.open);document.querySelectorAll('details').forEach(x=>x.open=true)});window.addEventListener('afterprint',()=>document.querySelectorAll('details').forEach((x,i)=>x.open=before[i]||false));
+</script></body></html>

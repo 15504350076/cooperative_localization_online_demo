@@ -1,0 +1,44 @@
+{
+  "started_unix": 1796295111.6138546,
+  "mode": "installed_default_uwb_only",
+  "ros_domain_id": 87,
+  "localhost_only": 1,
+  "commands": {
+    "fusion": [
+      "ros2",
+      "launch",
+      "zju_coop_bringup",
+      "uwb_only.launch.py",
+      "domain_id:=87",
+      "fusion_config:=/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/ros2/zju_coop_bringup/config/fusion.yaml"
+    ],
+    "recorder": [
+      "ros2",
+      "bag",
+      "record",
+      "--output",
+      "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/replay_raw",
+      "/uwb/range",
+      "/cooperative_localization/poses_2d"
+    ],
+    "player": [
+      "ros2",
+      "bag",
+      "play",
+      "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/uwb_gnss",
+      "--topics",
+      "/uwb/range"
+    ]
+  },
+  "playback_rate": 1.0,
+  "source_bag": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/uwb_gnss",
+  "hashes": {
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/install/ros2-uwb-online/zju_coop_ros2/lib/zju_coop_ros2/zju_cooperative_fusion_node": "d156637b7c506987f5eee120a7c19e8832f154d3f5e19f013c93f4207e09a3d9",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/install/ros2-uwb-online/zju_coop_ros2/lib/libzju_coop.so": "bec173dc4c3f1040411c06c1a088242561540c6a6ad54f242beb1c848c565966",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/ros2/zju_coop_bringup/config/fusion.yaml": "7b8fe2dded7f99ca655ee3a5f006642de5062ccbba0f944272ded13e75f87ecd"
+  },
+  "ok": false,
+  "error": "RuntimeError: fusion or recorder stopped during playback",
+  "finished_unix": 1796295670.7301238,
+  "wall_duration_s": 559.1162691116333
+}

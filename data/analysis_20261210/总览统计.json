@@ -1,0 +1,131 @@
+{
+  "common_header_start_ns": 1796887282049800192,
+  "common_header_end_ns": 1796893067046004736,
+  "common_start_beijing": "15:21:22",
+  "common_end_beijing": "16:57:47",
+  "duration_minutes": 96.416603410244,
+  "boxes": {
+    "201": {
+      "gnss_count": 5797,
+      "gnss_status": {
+        "2": 5797
+      },
+      "gnss_unique_latitudes": 922,
+      "gnss_unique_longitudes": 420,
+      "gnss_covariance_east_m2_median": 0.0001440000025033951,
+      "gnss_covariance_north_m2_median": 0.00012099999868869782,
+      "imu_sample_count": 278396,
+      "imu_backward_count": 0,
+      "imu_gap_over_100ms_count": 0,
+      "uwb": {
+        "202": {
+          "count": 52867,
+          "median_m": 9.9399995803833,
+          "p05_m": 3.1600000858306885,
+          "p95_m": 17.850000381469727,
+          "min_m": 0.6200000047683716,
+          "max_m": 34.689998626708984,
+          "nonpositive": 0,
+          "max_header_gap_s": 0.80251904,
+          "rolling_nonincrement_count": 1
+        },
+        "203": {
+          "count": 47162,
+          "median_m": 9.600000381469727,
+          "p05_m": 2.859999895095825,
+          "p95_m": 16.75,
+          "min_m": 0.0,
+          "max_m": 655.3499755859375,
+          "nonpositive": 15,
+          "max_header_gap_s": 1.301454848,
+          "rolling_nonincrement_count": 1
+        }
+      },
+      "gnss_track_extent_east_m": 296.86469475703194,
+      "gnss_track_extent_north_m": 428.0017852783203,
+      "gnss_start_end_displacement_m": 16.84866447764096
+    },
+    "202": {
+      "gnss_count": 5789,
+      "gnss_status": {
+        "2": 5788,
+        "1": 1
+      },
+      "gnss_unique_latitudes": 932,
+      "gnss_unique_longitudes": 425,
+      "gnss_covariance_east_m2_median": 0.0001690000069737435,
+      "gnss_covariance_north_m2_median": 0.0001440000025033951,
+      "imu_sample_count": 289207,
+      "imu_backward_count": 0,
+      "imu_gap_over_100ms_count": 0,
+      "uwb": {
+        "201": {
+          "count": 53337,
+          "median_m": 9.9399995803833,
+          "p05_m": 3.1500000953674316,
+          "p95_m": 17.790000915527344,
+          "min_m": 0.6299999952316284,
+          "max_m": 34.689998626708984,
+          "nonpositive": 0,
+          "max_header_gap_s": 0.600443136,
+          "rolling_nonincrement_count": 1
+        },
+        "203": {
+          "count": 50167,
+          "median_m": 6.139999866485596,
+          "p05_m": 2.390000104904175,
+          "p95_m": 19.06999969482422,
+          "min_m": 0.0,
+          "max_m": 655.3499755859375,
+          "nonpositive": 9,
+          "max_header_gap_s": 1.204471296,
+          "rolling_nonincrement_count": 1
+        }
+      },
+      "gnss_track_extent_east_m": 298.9701181241031,
+      "gnss_track_extent_north_m": 438.9653778076172,
+      "gnss_start_end_displacement_m": 16.998141870918825
+    },
+    "203": {
+      "gnss_count": 5786,
+      "gnss_status": {
+        "2": 5780,
+        "1": 6
+      },
+      "gnss_unique_latitudes": 943,
+      "gnss_unique_longitudes": 428,
+      "gnss_covariance_east_m2_median": 0.0001690000069737435,
+      "gnss_covariance_north_m2_median": 0.00012099999868869782,
+      "imu_sample_count": 289294,
+      "imu_backward_count": 0,
+      "imu_gap_over_100ms_count": 0,
+      "uwb": {
+        "201": {
+          "count": 43286,
+          "median_m": 9.829999923706055,
+          "p05_m": 2.8299999237060547,
+          "p95_m": 16.690000534057617,
+          "min_m": 0.0,
+          "max_m": 655.3499755859375,
+          "nonpositive": 11,
+          "max_header_gap_s": 2.204366592,
+          "rolling_nonincrement_count": 1
+        },
+        "202": {
+          "count": 45713,
+          "median_m": 6.130000114440918,
+          "p05_m": 2.369999885559082,
+          "p95_m": 19.049999237060547,
+          "min_m": 0.0,
+          "max_m": 35.029998779296875,
+          "nonpositive": 4,
+          "max_header_gap_s": 1.803511808,
+          "rolling_nonincrement_count": 1
+        }
+      },
+      "gnss_track_extent_east_m": 301.07554149117425,
+      "gnss_track_extent_north_m": 429.2668151855469,
+      "gnss_start_end_displacement_m": 21.09220368114956
+    }
+  }
+}

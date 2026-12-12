@@ -40,7 +40,7 @@ assert 'SetEnvironmentVariable("ROS_DOMAIN_ID", LaunchConfiguration("domain_id")
 
 # 直接验证文档中的启动判断；替换实际启动命令，绝不启动真实Livox驱动。
 guide = Path(__file__).resolve().parents[1] / 'docs/21_上交盒端传感器节点启动与可用性检查_精简执行版.md'
-lidar_step = guide.read_text(encoding='utf-8').split('### 6.1 雷达', 1)[1].split('```bash\n', 1)[1].split('\n```', 1)[0]
+lidar_step = guide.read_text(encoding='utf-8').split('### 4.2 检查Livox两路消息', 1)[1].split('```bash\n', 1)[1].split('\n```', 1)[0]
 assert '/bin/bash /home/firefly/livox_ws/start_livox.sh' in lidar_step
 pattern = lidar_step.split("pgrep --full '", 1)[1].split("'", 1)[0]
 for command, expected in (

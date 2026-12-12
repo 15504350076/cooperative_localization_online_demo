@@ -1,0 +1,76 @@
+{
+  "cases": [
+    {
+      "name": "A_1051_transition_600s_gate1",
+      "start_ns": 1796785540050404055,
+      "end_ns": 1796786140050404055,
+      "criterion": "First600s from the identical transition start. Fixed1m initialization motion gate; all other settings unchanged. This tests persistence after the150s diagnostic and is not a full-record evaluation.",
+      "batch": "A_1051",
+      "duration_s": 600.0,
+      "input_file": "A_1051_transition_600s_gate1_input.csv",
+      "output_file": "A_1051_transition_600s_gate1_output.csv",
+      "raw_imu_count": [
+        599981,
+        599956,
+        599958
+      ],
+      "range_count": 27013,
+      "nonfinite_ranges_excluded": 0,
+      "gnss_initialization_window": {
+        "201": {
+          "n": 9,
+          "first10s_xy_extent_m": 6.899688856415553e-10,
+          "first10s_displacement_m": 3.0789119891667493e-10
+        },
+        "202": {
+          "n": 10,
+          "first10s_xy_extent_m": 0.7025938074354069,
+          "first10s_displacement_m": 1.847703270681768e-06
+        },
+        "203": {
+          "n": 10,
+          "first10s_xy_extent_m": 9.23567111630528e-08,
+          "first10s_displacement_m": 9.23567111630528e-08
+        }
+      },
+      "input_sha256": "bb95791781634d5c94ffabd8dc8f0cc6185a0af6b67b038b65ef17a3c581ab82"
+    },
+    {
+      "name": "B_1439_transition_600s_gate1",
+      "start_ns": 1796799331051847260,
+      "end_ns": 1796799931051847260,
+      "criterion": "First600s from the identical transition start. Fixed1m initialization motion gate; all other settings unchanged. This tests persistence after the150s diagnostic and is not a full-record evaluation.",
+      "batch": "B_1439",
+      "duration_s": 600.0,
+      "input_file": "B_1439_transition_600s_gate1_input.csv",
+      "output_file": "B_1439_transition_600s_gate1_output.csv",
+      "raw_imu_count": [
+        574925,
+        599943,
+        599934
+      ],
+      "range_count": 18831,
+      "nonfinite_ranges_excluded": 0,
+      "gnss_initialization_window": {
+        "201": {
+          "n": 10,
+          "first10s_xy_extent_m": 8.133574994473053e-09,
+          "first10s_displacement_m": 8.126793854512952e-09
+        },
+        "202": {
+          "n": 11,
+          "first10s_xy_extent_m": 9.716522276032724e-08,
+          "first10s_displacement_m": 9.716522276032724e-08
+        },
+        "203": {
+          "n": 11,
+          "first10s_xy_extent_m": 1.3363525393255178e-08,
+          "first10s_displacement_m": 1.3318236255874636e-08
+        }
+      },
+      "input_sha256": "cadd28f52233946672b33ed0ceaea66889bf715018e572db840e88b044f58ab5"
+    }
+  ],
+  "scope": "Two conditional10min replays;1m motion gate, all other settings from baseline. No parameter sweep and no GNSS measurement input.",
+  "source_variant": "evaluate_rte_gate1.cpp"
+}

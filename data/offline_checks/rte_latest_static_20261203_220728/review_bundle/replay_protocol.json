@@ -1,0 +1,20 @@
+{
+  "scope": "unchanged tools/evaluate_rte.cpp with ROS-equivalent 10m initialization motion gate",
+  "raw_imu_count": 1771335,
+  "range_count": 32088,
+  "common_start_ns": 1796202306612491000,
+  "common_end_ns": 1796202905168313000,
+  "gyro_and_specific_force_only": true,
+  "AHRS_input": false,
+  "GNSS_input": false,
+  "raw_imu_axis_transform": "recorded FRD to FLU diag(1,-1,-1)",
+  "local_initialization": "official evaluator independently estimates 10s roll/pitch/gyro bias; independent local origins and yaw zero; no common global yaw or relative pose supplied",
+  "geometry_assumptions": "planar, equal local origin heights, zero antenna lever arms; unmeasured",
+  "ideal_stationary_control": "zero local p/v, identity local orientation; real range events after 10s; no physical accuracy claim",
+  "raw_csv_bytes": 289063259,
+  "elapsed_s": 13.12546239187941,
+  "derived_input_hashes": {
+    "recorded_raw_imu_ranges.csv": "8522b5ac0fdf67915ef9ef52de112239cbd6c51d010f181af5a94a0103f31e3e",
+    "ideal_stationary_odometry_ranges.csv": "d36b9d3de8c74a6b0c6beceb00eec99c8efe4fb28867426b8906f49026f05268"
+  }
+}

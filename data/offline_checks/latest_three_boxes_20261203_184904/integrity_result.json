@@ -1,0 +1,548 @@
+{
+  "started_unix": 1796294944.2407684,
+  "files": [
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/session/安装程序版本.sha256",
+      "bytes": 985,
+      "expected_bytes": 985,
+      "sha256": "18748d7b79699e41423406f0ca4bdbc84c1796c397538f4311bbf841c9d66a99",
+      "expected_sha256": "18748d7b79699e41423406f0ca4bdbc84c1796c397538f4311bbf841c9d66a99",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/session/main.pid",
+      "bytes": 6,
+      "expected_bytes": 6,
+      "sha256": "6cf402f0d861729cd114c9cb4e53d50a2e33d15bf5efa3f83614c34ba219c597",
+      "expected_sha256": "6cf402f0d861729cd114c9cb4e53d50a2e33d15bf5efa3f83614c34ba219c597",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/session/gnss_uwb_配置文件副本.yaml",
+      "bytes": 240,
+      "expected_bytes": 240,
+      "sha256": "b3bccfdc1e1887b74e6be2100e2daba382178b4dcf5baf4c1be3cb3af1309a0b",
+      "expected_sha256": "b3bccfdc1e1887b74e6be2100e2daba382178b4dcf5baf4c1be3cb3af1309a0b",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/session/操作结果.txt",
+      "bytes": 460,
+      "expected_bytes": 460,
+      "sha256": "d7b6c03b6f9f671199cbd039dcd8dd05e4da371ac76434c210818e08dac80db0",
+      "expected_sha256": "d7b6c03b6f9f671199cbd039dcd8dd05e4da371ac76434c210818e08dac80db0",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/session/保存结束.json",
+      "bytes": 17,
+      "expected_bytes": 17,
+      "sha256": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+      "expected_sha256": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/session/选项.json",
+      "bytes": 117,
+      "expected_bytes": 117,
+      "sha256": "693449121c1bbe5999c811dddc39fe53edfdca84b382c74ae2939eb42b03bc34",
+      "expected_sha256": "693449121c1bbe5999c811dddc39fe53edfdca84b382c74ae2939eb42b03bc34",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/session/record.log",
+      "bytes": 1093,
+      "expected_bytes": 1093,
+      "sha256": "8ecce40bf4317aa036f67cac697155cc2723dbd752c73a3a883474b7bdf2895e",
+      "expected_sha256": "8ecce40bf4317aa036f67cac697155cc2723dbd752c73a3a883474b7bdf2895e",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/session/本盒开始时系统UTC.txt",
+      "bytes": 33,
+      "expected_bytes": 33,
+      "sha256": "0e634531ace9aa0adcc75c7226d0c185d32b2113a014b56fb0060dbf76e86fbd",
+      "expected_sha256": "0e634531ace9aa0adcc75c7226d0c185d32b2113a014b56fb0060dbf76e86fbd",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/livox_record.log",
+      "bytes": 1175,
+      "expected_bytes": 1175,
+      "sha256": "9f72ee834daba130825521710ac3db92eda1b414de1b51da53c1dd73cb047253",
+      "expected_sha256": "9f72ee834daba130825521710ac3db92eda1b414de1b51da53c1dd73cb047253",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/imu_camera/metadata.yaml",
+      "bytes": 2552,
+      "expected_bytes": 2552,
+      "sha256": "a7804ffded11ae9c5f9fdefb472607bba8333ef24b77824590366b10b1edeaf6",
+      "expected_sha256": "a7804ffded11ae9c5f9fdefb472607bba8333ef24b77824590366b10b1edeaf6",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/imu_camera/imu_camera_0.db3",
+      "bytes": 3498954752,
+      "expected_bytes": 3498954752,
+      "sha256": "ebe995b511c95a9bbf1d9c7b6cdd65dd01f3f6e9a6ce4eb535748a2c5a4339fd",
+      "expected_sha256": "ebe995b511c95a9bbf1d9c7b6cdd65dd01f3f6e9a6ce4eb535748a2c5a4339fd",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/uwb_gnss/uwb_gnss_0.db3",
+      "bytes": 3002368,
+      "expected_bytes": 3002368,
+      "sha256": "d168322d62aafc7946732d108b8741c259cfe5e275ee45cc3486f715f052ae6b",
+      "expected_sha256": "d168322d62aafc7946732d108b8741c259cfe5e275ee45cc3486f715f052ae6b",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/uwb_gnss/metadata.yaml",
+      "bytes": 1494,
+      "expected_bytes": 1494,
+      "sha256": "03e7169026ebfb6930ca42b356899d49f171d16f21da2ec42c38dcd8d4d4feeb",
+      "expected_sha256": "03e7169026ebfb6930ca42b356899d49f171d16f21da2ec42c38dcd8d4d4feeb",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/livox/metadata.yaml",
+      "bytes": 1475,
+      "expected_bytes": 1475,
+      "sha256": "62eab60bab4c5c70c40e398986329a02fdd5e3a134773b4847d64f4a0c893455",
+      "expected_sha256": "62eab60bab4c5c70c40e398986329a02fdd5e3a134773b4847d64f4a0c893455",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/livox/livox_0.db3",
+      "bytes": 5155291136,
+      "expected_bytes": 5155291136,
+      "sha256": "43e75eb24e551a2bce030b6d02c4048206bff3e109eb4b31492667c4b503e6ea",
+      "expected_sha256": "43e75eb24e551a2bce030b6d02c4048206bff3e109eb4b31492667c4b503e6ea",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/检查配置.json",
+      "bytes": 1568,
+      "expected_bytes": 1568,
+      "sha256": "28f43b28630f875a27000daf94a9b015fde0f8d244d07665f394e767f518cee0",
+      "expected_sha256": "28f43b28630f875a27000daf94a9b015fde0f8d244d07665f394e767f518cee0",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/检查结果.json",
+      "bytes": 8963,
+      "expected_bytes": 8963,
+      "sha256": "031729a67bd704f6779a5280900e52d3289ed8003efd8bee0bc24fee19a8cc1d",
+      "expected_sha256": "031729a67bd704f6779a5280900e52d3289ed8003efd8bee0bc24fee19a8cc1d",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/检查结果.txt",
+      "bytes": 2962,
+      "expected_bytes": 2962,
+      "sha256": "2e5a0e610bc33978343114f12975574b8b5ca00f492365b5a04adc5c17b4ff9d",
+      "expected_sha256": "2e5a0e610bc33978343114f12975574b8b5ca00f492365b5a04adc5c17b4ff9d",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/imu_camera_record.log",
+      "bytes": 1345,
+      "expected_bytes": 1345,
+      "sha256": "3d890b928a57acad8c12cea857e38e3a5c427782019eac1084c6f33608844064",
+      "expected_sha256": "3d890b928a57acad8c12cea857e38e3a5c427782019eac1084c6f33608844064",
+      "ok": true
+    },
+    {
+      "box": 201,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/uwb_gnss_record.log",
+      "bytes": 1074,
+      "expected_bytes": 1074,
+      "sha256": "15a24e3fde91b3f62833d8c0555db5103aa4906a807fbbbcd5ed1e0777c8cd8a",
+      "expected_sha256": "15a24e3fde91b3f62833d8c0555db5103aa4906a807fbbbcd5ed1e0777c8cd8a",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/session/本盒开始时系统UTC.txt",
+      "bytes": 33,
+      "expected_bytes": 33,
+      "sha256": "65fbfdb3f27e842c896c2d4481fe078febef4f147ae2ad794917e471e3d0aabd",
+      "expected_sha256": "65fbfdb3f27e842c896c2d4481fe078febef4f147ae2ad794917e471e3d0aabd",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/session/安装程序版本.sha256",
+      "bytes": 985,
+      "expected_bytes": 985,
+      "sha256": "2232e3f3d699c4824656fd01eb435e785f923aeed2afc2f9ea629a050fa042ab",
+      "expected_sha256": "2232e3f3d699c4824656fd01eb435e785f923aeed2afc2f9ea629a050fa042ab",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/session/选项.json",
+      "bytes": 118,
+      "expected_bytes": 118,
+      "sha256": "c313cf12412b1c77d0c4339164c923c62da3e11691213ed31301954f28fcd344",
+      "expected_sha256": "c313cf12412b1c77d0c4339164c923c62da3e11691213ed31301954f28fcd344",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/session/main.pid",
+      "bytes": 6,
+      "expected_bytes": 6,
+      "sha256": "05800e2d06d65788330e260486ec5262052160e9595b05781bf04955c5081744",
+      "expected_sha256": "05800e2d06d65788330e260486ec5262052160e9595b05781bf04955c5081744",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/session/record.log",
+      "bytes": 1093,
+      "expected_bytes": 1093,
+      "sha256": "1342e3a7fa74e7ac3eb63ee90fb914efbc23c90cf52a427905910de538878215",
+      "expected_sha256": "1342e3a7fa74e7ac3eb63ee90fb914efbc23c90cf52a427905910de538878215",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/session/gnss_uwb_配置文件副本.yaml",
+      "bytes": 240,
+      "expected_bytes": 240,
+      "sha256": "8e57b7ea51514b8a707825236a4896f079c395b50d9edd4067b5ae9fb78941a2",
+      "expected_sha256": "8e57b7ea51514b8a707825236a4896f079c395b50d9edd4067b5ae9fb78941a2",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/session/保存结束.json",
+      "bytes": 17,
+      "expected_bytes": 17,
+      "sha256": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+      "expected_sha256": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/session/操作结果.txt",
+      "bytes": 460,
+      "expected_bytes": 460,
+      "sha256": "55155dffb74fcac17c08063ea02127e741cc789fde20cad90e3b08ded43250d0",
+      "expected_sha256": "55155dffb74fcac17c08063ea02127e741cc789fde20cad90e3b08ded43250d0",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/data/检查配置.json",
+      "bytes": 1557,
+      "expected_bytes": 1557,
+      "sha256": "4d681a4380cb7ab9716daf63771e4dc28c119922aad54d23719a0adae7318c16",
+      "expected_sha256": "4d681a4380cb7ab9716daf63771e4dc28c119922aad54d23719a0adae7318c16",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/data/uwb_gnss_record.log",
+      "bytes": 1074,
+      "expected_bytes": 1074,
+      "sha256": "3235f0a25dd23d65b42f4eab9e00e1eaf40c6716cfabbb51b0fdd5524c270d3b",
+      "expected_sha256": "3235f0a25dd23d65b42f4eab9e00e1eaf40c6716cfabbb51b0fdd5524c270d3b",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/data/uwb_gnss/metadata.yaml",
+      "bytes": 1494,
+      "expected_bytes": 1494,
+      "sha256": "e2f34e1b708bd6f0c338a33af0f0955985977c561e99cad4863091d4e3d2f926",
+      "expected_sha256": "e2f34e1b708bd6f0c338a33af0f0955985977c561e99cad4863091d4e3d2f926",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/data/uwb_gnss/uwb_gnss_0.db3",
+      "bytes": 2994176,
+      "expected_bytes": 2994176,
+      "sha256": "bf11e0fb7cff8f97b3273bda73a4bee0198971de812a6ac5443f265bf20516f4",
+      "expected_sha256": "bf11e0fb7cff8f97b3273bda73a4bee0198971de812a6ac5443f265bf20516f4",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/data/livox/metadata.yaml",
+      "bytes": 1470,
+      "expected_bytes": 1470,
+      "sha256": "168f7ff153def2edb10964f3a5e83caeff944ac7d6378f7495db10140abb080d",
+      "expected_sha256": "168f7ff153def2edb10964f3a5e83caeff944ac7d6378f7495db10140abb080d",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/data/livox/livox_0.db3",
+      "bytes": 3178758144,
+      "expected_bytes": 3178758144,
+      "sha256": "821c2d8a19b435f4ea9d0d8ceccc5c9a45151edde3bc6e3f73ee61b7766be1d0",
+      "expected_sha256": "821c2d8a19b435f4ea9d0d8ceccc5c9a45151edde3bc6e3f73ee61b7766be1d0",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/data/imu_camera_record.log",
+      "bytes": 1345,
+      "expected_bytes": 1345,
+      "sha256": "d9fa0828b3ecb2fa84db800b1d264af864baa376f228b37cfa36060f47d2ae98",
+      "expected_sha256": "d9fa0828b3ecb2fa84db800b1d264af864baa376f228b37cfa36060f47d2ae98",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/data/检查结果.txt",
+      "bytes": 2956,
+      "expected_bytes": 2956,
+      "sha256": "a15ba20636aabdf0dc48f347d42fda7c631bf05e32e3b89510e26ca00f4fafb7",
+      "expected_sha256": "a15ba20636aabdf0dc48f347d42fda7c631bf05e32e3b89510e26ca00f4fafb7",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/data/imu_camera/metadata.yaml",
+      "bytes": 2551,
+      "expected_bytes": 2551,
+      "sha256": "6d9f8fe2964f724e7d623b44305a112ac6f9081155c6b1d5ae9440a6bcf8794f",
+      "expected_sha256": "6d9f8fe2964f724e7d623b44305a112ac6f9081155c6b1d5ae9440a6bcf8794f",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/data/imu_camera/imu_camera_0.db3",
+      "bytes": 8109961216,
+      "expected_bytes": 8109961216,
+      "sha256": "f11d8b541d9f44351ff63a23fc0c512fd4fa8e95abaf73cd8a65c9da5dc606d6",
+      "expected_sha256": "f11d8b541d9f44351ff63a23fc0c512fd4fa8e95abaf73cd8a65c9da5dc606d6",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/data/检查结果.json",
+      "bytes": 8944,
+      "expected_bytes": 8944,
+      "sha256": "3ec1e9575c6d1707fca58592c43e7be1e0c59c9ac335048496524a61c9ed479b",
+      "expected_sha256": "3ec1e9575c6d1707fca58592c43e7be1e0c59c9ac335048496524a61c9ed479b",
+      "ok": true
+    },
+    {
+      "box": 202,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒202/data/livox_record.log",
+      "bytes": 1175,
+      "expected_bytes": 1175,
+      "sha256": "2c2c078df6cfc32c534403d0ee06b2522e74d5c0fecf2323c47925ddb020cc5f",
+      "expected_sha256": "2c2c078df6cfc32c534403d0ee06b2522e74d5c0fecf2323c47925ddb020cc5f",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/session/安装程序版本.sha256",
+      "bytes": 715,
+      "expected_bytes": 715,
+      "sha256": "e9bbe8899a0ea73ea76b2c1bf3dd7dca3895528bc288378c4ab4ecfcafc42011",
+      "expected_sha256": "e9bbe8899a0ea73ea76b2c1bf3dd7dca3895528bc288378c4ab4ecfcafc42011",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/session/gnss_uwb_配置文件副本.yaml",
+      "bytes": 239,
+      "expected_bytes": 239,
+      "sha256": "67a70462b5562f6de3274a0b1b6a908bd3bd0d929d228bad47547d61e8aa4638",
+      "expected_sha256": "67a70462b5562f6de3274a0b1b6a908bd3bd0d929d228bad47547d61e8aa4638",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/session/main.pid",
+      "bytes": 6,
+      "expected_bytes": 6,
+      "sha256": "ca3c118a254ad07c1e216992eaaab5ae5fe89aff50b905dece3adc06a608ae3c",
+      "expected_sha256": "ca3c118a254ad07c1e216992eaaab5ae5fe89aff50b905dece3adc06a608ae3c",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/session/操作结果.txt",
+      "bytes": 370,
+      "expected_bytes": 370,
+      "sha256": "bb296a6764f5cda1e709669cfe2456e6e85db82cae68a951e1b1979c0989bf95",
+      "expected_sha256": "bb296a6764f5cda1e709669cfe2456e6e85db82cae68a951e1b1979c0989bf95",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/session/本盒开始时系统UTC.txt",
+      "bytes": 33,
+      "expected_bytes": 33,
+      "sha256": "32bad387867bc65e8d3a7890bda07cbe944fbf091a898300ce38386c462b09d5",
+      "expected_sha256": "32bad387867bc65e8d3a7890bda07cbe944fbf091a898300ce38386c462b09d5",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/session/保存结束.json",
+      "bytes": 17,
+      "expected_bytes": 17,
+      "sha256": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+      "expected_sha256": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/session/record.log",
+      "bytes": 912,
+      "expected_bytes": 912,
+      "sha256": "08235ba86c5bb297b250339008b61062a65b766eb0351ba334f1f9c304ba7df1",
+      "expected_sha256": "08235ba86c5bb297b250339008b61062a65b766eb0351ba334f1f9c304ba7df1",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/session/选项.json",
+      "bytes": 119,
+      "expected_bytes": 119,
+      "sha256": "3f4a4d22bc0b5f88e24f15635993941e839bde9056e955a08ac4147ee57b519c",
+      "expected_sha256": "3f4a4d22bc0b5f88e24f15635993941e839bde9056e955a08ac4147ee57b519c",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/data/imu_camera/imu_camera_0.db3",
+      "bytes": 235466752,
+      "expected_bytes": 235466752,
+      "sha256": "a3de78928775d1eb38611690d765fe3a57035600bdd10d1b8cf000c525a73341",
+      "expected_sha256": "a3de78928775d1eb38611690d765fe3a57035600bdd10d1b8cf000c525a73341",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/data/imu_camera/metadata.yaml",
+      "bytes": 990,
+      "expected_bytes": 990,
+      "sha256": "b40b7153d3a923a87281fb003501468b73e2b82b5a2cd24b553e7cb1bce7df45",
+      "expected_sha256": "b40b7153d3a923a87281fb003501468b73e2b82b5a2cd24b553e7cb1bce7df45",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/data/检查配置.json",
+      "bytes": 1272,
+      "expected_bytes": 1272,
+      "sha256": "9ffe93e55372b208f770d3b8ecac2c0047059bcf82180c9da7402e9ea5728f39",
+      "expected_sha256": "9ffe93e55372b208f770d3b8ecac2c0047059bcf82180c9da7402e9ea5728f39",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/data/uwb_gnss_record.log",
+      "bytes": 1074,
+      "expected_bytes": 1074,
+      "sha256": "31a7eaabfd83e1d1ad09e4fcf28ca80fb3bc9c003a8a1d0b9c760532a1228315",
+      "expected_sha256": "31a7eaabfd83e1d1ad09e4fcf28ca80fb3bc9c003a8a1d0b9c760532a1228315",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/data/检查结果.txt",
+      "bytes": 2590,
+      "expected_bytes": 2590,
+      "sha256": "f59b38d242a04f7ce71a68fd0fb4d41229c268bf47cfcace8f20e0c0103425fb",
+      "expected_sha256": "f59b38d242a04f7ce71a68fd0fb4d41229c268bf47cfcace8f20e0c0103425fb",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/data/livox/livox_0.db3",
+      "bytes": 2892324864,
+      "expected_bytes": 2892324864,
+      "sha256": "23494ee40593a631a579e5994188893676751206a5ec345f10465e2d8775226c",
+      "expected_sha256": "23494ee40593a631a579e5994188893676751206a5ec345f10465e2d8775226c",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/data/livox/metadata.yaml",
+      "bytes": 1463,
+      "expected_bytes": 1463,
+      "sha256": "0ba386c16c3f3488393828db65f515d2cdf728720220083a58236ee7e7a925d0",
+      "expected_sha256": "0ba386c16c3f3488393828db65f515d2cdf728720220083a58236ee7e7a925d0",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/data/livox_record.log",
+      "bytes": 1071,
+      "expected_bytes": 1071,
+      "sha256": "dd92d0af4c0fc82933e51e3a63df7dc8a537e3517864f9bb4d9357c5056f3cbd",
+      "expected_sha256": "dd92d0af4c0fc82933e51e3a63df7dc8a537e3517864f9bb4d9357c5056f3cbd",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/data/imu_camera_record.log",
+      "bytes": 994,
+      "expected_bytes": 994,
+      "sha256": "7227c9772148b911ece09597afe2b3ef4a8725b5677ccee375aeea8dd6097016",
+      "expected_sha256": "7227c9772148b911ece09597afe2b3ef4a8725b5677ccee375aeea8dd6097016",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/data/uwb_gnss/uwb_gnss_0.db3",
+      "bytes": 3014656,
+      "expected_bytes": 3014656,
+      "sha256": "76213fabb92ae5267be5ce0fa143d58e6a39d8087422707f20e4a2f44860840a",
+      "expected_sha256": "76213fabb92ae5267be5ce0fa143d58e6a39d8087422707f20e4a2f44860840a",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/data/uwb_gnss/metadata.yaml",
+      "bytes": 1494,
+      "expected_bytes": 1494,
+      "sha256": "94b2f15363df9ae311597a12c82e26064b5e2fa62d18b0ee76a1a1049cb81c03",
+      "expected_sha256": "94b2f15363df9ae311597a12c82e26064b5e2fa62d18b0ee76a1a1049cb81c03",
+      "ok": true
+    },
+    {
+      "box": 203,
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒203/data/检查结果.json",
+      "bytes": 7230,
+      "expected_bytes": 7230,
+      "sha256": "d219cc5c3fd09aa48a0ae7b8618907eef24e628e9b56062440535dd16404fcf6",
+      "expected_sha256": "d219cc5c3fd09aa48a0ae7b8618907eef24e628e9b56062440535dd16404fcf6",
+      "ok": true
+    }
+  ],
+  "finished_unix": 1796294996.679608,
+  "ok": true,
+  "total_bytes": 23079839730
+}

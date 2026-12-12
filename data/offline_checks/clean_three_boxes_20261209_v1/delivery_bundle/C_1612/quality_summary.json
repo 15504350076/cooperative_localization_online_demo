@@ -1,0 +1,452 @@
+{
+  "boxes": {
+    "201": {
+      "source": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box201",
+      "streams": {
+        "imu": {
+          "count": 4678438,
+          "first_ns": 1796803931161388000,
+          "last_ns": 1796808609778002000,
+          "backwards": 0,
+          "duplicates": 0,
+          "zero": 0,
+          "max_gap_s": 0.004,
+          "gaps_over_20ms": 0,
+          "gaps_over_100ms": 0,
+          "rate_hz": 999.9616095921469
+        },
+        "gnss": {
+          "count": 4678,
+          "first_ns": 1796803932048186544,
+          "last_ns": 1796808609051441769,
+          "backwards": 0,
+          "duplicates": 0,
+          "zero": 0,
+          "max_gap_s": 1.005485344,
+          "rate_hz": 0.9999993039934286
+        }
+      },
+      "imu": {
+        "frames": {
+          "imu_link": 4678438
+        },
+        "invalid_headers": 0,
+        "official_decoder_matches": 76,
+        "all_raw_values_finite": true,
+        "accel_norm": {
+          "n": 4678438,
+          "mean": 9.98360538641739,
+          "std": 1.3636953434289003,
+          "min": 0.41181014662615256,
+          "p05": 7.929201942850171,
+          "median": 9.832522116562064,
+          "p95": 12.398152222623446,
+          "p99": 14.553079227170233,
+          "max": 55.142281775622656
+        },
+        "gyro_norm": {
+          "n": 4678438,
+          "mean": 0.08926189666706874,
+          "std": 0.13719225921544115,
+          "min": 1.090830758114488e-05,
+          "p05": 0.0006252087804757314,
+          "median": 0.0373876668502446,
+          "p95": 0.3336615386055637,
+          "p99": 0.6395831352978452,
+          "max": 2.236150276490551
+        },
+        "continuous_segments_count": 1,
+        "longest_continuous_span_s": 4678.616614
+      },
+      "gnss": {
+        "count": 4678,
+        "status_counts": {
+          "0": 4678
+        },
+        "finite_position_count": 4678,
+        "all_lat_exact_float32": true,
+        "all_lon_exact_float32": true,
+        "cov_e": {
+          "n": 4678,
+          "mean": 2.437954275480992,
+          "std": 0.6969909327389602,
+          "min": 1.552516128334048,
+          "p05": 1.664099901580812,
+          "median": 2.2861438932952893,
+          "p95": 3.8382688438462247,
+          "p99": 4.670915275629005,
+          "max": 8.003240978416443
+        },
+        "cov_n": {
+          "n": 4678,
+          "mean": 1.8523326280893238,
+          "std": 0.2784208670818752,
+          "min": 1.3432810906353012,
+          "p05": 1.4520251034259815,
+          "median": 1.822500064373017,
+          "p95": 2.3439610554828647,
+          "p99": 2.713366737758541,
+          "max": 3.4410250707626346
+        },
+        "cov_u": {
+          "n": 4678,
+          "mean": 5.83848707784958,
+          "std": 0.3531141473772293,
+          "min": 5.094048862243653,
+          "p05": 5.410275884651185,
+          "median": 5.750404009147644,
+          "p95": 6.507601603340163,
+          "p99": 6.923371623069533,
+          "max": 8.11680086958313
+        }
+      },
+      "uwb": {
+        "2": {
+          "timing": {
+            "count": 32714,
+            "first_ns": 1796803931175672118,
+            "last_ns": 1796808609425274479,
+            "backwards": 0,
+            "duplicates": 0,
+            "zero": 0,
+            "max_gap_s": 2.205233136,
+            "rate_hz": 6.992572603114322
+          },
+          "distance": {
+            "n": 32714,
+            "mean": 13.399143180956415,
+            "median": 12.819999694824219,
+            "min": 0.7099999785423279,
+            "max": 57.65999984741211
+          },
+          "nonpositive": 0,
+          "status_field_available": false
+        },
+        "3": {
+          "timing": {
+            "count": 34538,
+            "first_ns": 1796803931175731326,
+            "last_ns": 1796808609725792234,
+            "backwards": 0,
+            "duplicates": 0,
+            "zero": 0,
+            "max_gap_s": 1.504398122,
+            "rate_hz": 7.381987913002507
+          },
+          "distance": {
+            "n": 34538,
+            "mean": 13.488644104190566,
+            "median": 10.859999656677246,
+            "min": 1.0199999809265137,
+            "max": 54.2400016784668
+          },
+          "nonpositive": 0,
+          "status_field_available": false
+        }
+      },
+      "shared_uwb_count": 139752,
+      "own_uwb_count": 67252
+    },
+    "202": {
+      "source": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box202",
+      "streams": {
+        "imu": {
+          "count": 4479249,
+          "first_ns": 1796803931447031000,
+          "last_ns": 1796808410752871000,
+          "backwards": 0,
+          "duplicates": 0,
+          "zero": 0,
+          "max_gap_s": 0.008,
+          "gaps_over_20ms": 0,
+          "gaps_over_100ms": 0,
+          "rate_hz": 999.9870872849352
+        },
+        "gnss": {
+          "count": 4479,
+          "first_ns": 1796803932052019005,
+          "last_ns": 1796808410048273521,
+          "backwards": 0,
+          "duplicates": 0,
+          "zero": 0,
+          "max_gap_s": 1.006052834,
+          "rate_hz": 1.0000008364196367
+        }
+      },
+      "imu": {
+        "frames": {
+          "imu_link": 4479249
+        },
+        "invalid_headers": 0,
+        "official_decoder_matches": 76,
+        "all_raw_values_finite": true,
+        "accel_norm": {
+          "n": 4479249,
+          "mean": 9.883134372497574,
+          "std": 1.4492326318943258,
+          "min": 0.7253491306505554,
+          "p05": 7.536512307056932,
+          "median": 9.803677558559597,
+          "p95": 12.45874442754242,
+          "p99": 14.464309308190014,
+          "max": 56.01354272882338
+        },
+        "gyro_norm": {
+          "n": 4479249,
+          "mean": 0.07570673521895974,
+          "std": 0.1114165212450885,
+          "min": 4.0815149638192924e-05,
+          "p05": 0.00043001429837523705,
+          "median": 0.0429668030157197,
+          "p95": 0.26056029009551757,
+          "p99": 0.547780936669455,
+          "max": 1.5138338350840002
+        },
+        "continuous_segments_count": 1,
+        "longest_continuous_span_s": 4479.30584
+      },
+      "gnss": {
+        "count": 4479,
+        "status_counts": {
+          "0": 4479
+        },
+        "finite_position_count": 4479,
+        "all_lat_exact_float32": true,
+        "all_lon_exact_float32": true,
+        "cov_e": {
+          "n": 4479,
+          "mean": 2.3097060369676266,
+          "std": 0.7094699819034935,
+          "min": 1.5425639597282412,
+          "p05": 1.648656100410463,
+          "median": 2.044899849987033,
+          "p95": 3.9720491216430673,
+          "p99": 4.761123658729559,
+          "max": 6.2900634833679305
+        },
+        "cov_n": {
+          "n": 4479,
+          "mean": 1.7766936070637376,
+          "std": 0.30032614567294985,
+          "min": 1.265625,
+          "p05": 1.4042248643875155,
+          "median": 1.7239689048347486,
+          "p95": 2.2864464074287407,
+          "p99": 2.6154006808298123,
+          "max": 5.9633635714874345
+        },
+        "cov_u": {
+          "n": 4479,
+          "mean": 5.78366838425134,
+          "std": 0.4005153729233182,
+          "min": 4.831203798767092,
+          "p05": 5.30841554296876,
+          "median": 5.7025440546569826,
+          "p95": 6.590002134761815,
+          "p99": 7.1182239084014896,
+          "max": 8.208225054645538
+        }
+      },
+      "uwb": {
+        "1": {
+          "timing": {
+            "count": 31602,
+            "first_ns": 1796803931577098987,
+            "last_ns": 1796808410728567276,
+            "backwards": 0,
+            "duplicates": 0,
+            "zero": 0,
+            "max_gap_s": 2.80640865,
+            "rate_hz": 7.055130915693576
+          },
+          "distance": {
+            "n": 31602,
+            "mean": 13.464912347060338,
+            "median": 12.8100004196167,
+            "min": 0.7200000286102295,
+            "max": 57.790000915527344
+          },
+          "nonpositive": 0,
+          "status_field_available": false
+        },
+        "3": {
+          "timing": {
+            "count": 38551,
+            "first_ns": 1796803931677602947,
+            "last_ns": 1796808410529424839,
+            "backwards": 0,
+            "duplicates": 0,
+            "zero": 0,
+            "max_gap_s": 0.903717591,
+            "rate_hz": 8.60711663010886
+          },
+          "distance": {
+            "n": 38551,
+            "mean": 6.416741450750046,
+            "median": 5.980000019073486,
+            "min": 0.1599999964237213,
+            "max": 28.809999465942383
+          },
+          "nonpositive": 0,
+          "status_field_available": false
+        }
+      },
+      "shared_uwb_count": 135024,
+      "own_uwb_count": 70153
+    },
+    "203": {
+      "source": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box203",
+      "streams": {
+        "imu": {
+          "count": 4568088,
+          "first_ns": 1796803932583856000,
+          "last_ns": 1796808501088020000,
+          "backwards": 0,
+          "duplicates": 0,
+          "zero": 0,
+          "max_gap_s": 0.005,
+          "gaps_over_20ms": 0,
+          "gaps_over_100ms": 0,
+          "rate_hz": 999.908686960759
+        },
+        "gnss": {
+          "count": 4569,
+          "first_ns": 1796803933051961896,
+          "last_ns": 1796808501049065247,
+          "backwards": 0,
+          "duplicates": 0,
+          "zero": 0,
+          "max_gap_s": 1.007980309,
+          "rate_hz": 1.000000634117959
+        }
+      },
+      "imu": {
+        "frames": {
+          "imu_link": 4568088
+        },
+        "invalid_headers": 0,
+        "official_decoder_matches": 76,
+        "all_raw_values_finite": true,
+        "accel_norm": {
+          "n": 4568088,
+          "mean": 9.933938847296622,
+          "std": 1.3038918479191843,
+          "min": 0.30963277771941194,
+          "p05": 7.975771774072583,
+          "median": 9.813524216923483,
+          "p95": 12.156345395188621,
+          "p99": 13.905288533694014,
+          "max": 94.44209214001242
+        },
+        "gyro_norm": {
+          "n": 4568088,
+          "mean": 0.14710391582097357,
+          "std": 0.23386031206391403,
+          "min": 0.0,
+          "p05": 0.00031727990504241965,
+          "median": 0.06979576959684683,
+          "p95": 0.6784347453617865,
+          "p99": 1.1220624221008026,
+          "max": 6.585364594241992
+        },
+        "continuous_segments_count": 1,
+        "longest_continuous_span_s": 4568.504164
+      },
+      "gnss": {
+        "count": 4569,
+        "status_counts": {
+          "0": 4569
+        },
+        "finite_position_count": 4569,
+        "all_lat_exact_float32": true,
+        "all_lon_exact_float32": true,
+        "cov_e": {
+          "n": 4569,
+          "mean": 2.0530594468055394,
+          "std": 0.5652751949999487,
+          "min": 1.3525689711627962,
+          "p05": 1.4304159520950321,
+          "median": 1.9599999332427984,
+          "p95": 3.156307726771545,
+          "p99": 3.921512336397778,
+          "max": 6.320195693115238
+        },
+        "cov_n": {
+          "n": 4569,
+          "mean": 1.7161360701210695,
+          "std": 0.3164815812352562,
+          "min": 1.2995999673843386,
+          "p05": 1.366561069120408,
+          "median": 1.6383999267578133,
+          "p95": 2.307361162246707,
+          "p99": 2.653640832218173,
+          "max": 3.1897960476913454
+        },
+        "cov_u": {
+          "n": 4569,
+          "mean": 5.66109091891599,
+          "std": 0.48353116431916965,
+          "min": 4.359744246917728,
+          "p05": 4.828566989906312,
+          "median": 5.6977694006500315,
+          "p95": 6.416088961349487,
+          "p99": 6.874883889976502,
+          "max": 8.151025108909607
+        }
+      },
+      "uwb": {},
+      "shared_uwb_count": 0,
+      "own_uwb_count": 0
+    }
+  },
+  "db_checks": {
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_081210_641238/imu_camera/imu_camera_0.db3": {
+      "quick_check": "ok",
+      "counts": {
+        "/imu/raw": 4678438
+      },
+      "metadata_counts_match": true
+    },
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_081210_641238/uwb_gnss/uwb_gnss_0.db3": {
+      "quick_check": "ok",
+      "counts": {
+        "/uwb/range": 139765,
+        "/gnss/fix": 14034
+      },
+      "metadata_counts_match": true
+    },
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_081211_089678/imu_camera/imu_camera_0.db3": {
+      "quick_check": "ok",
+      "counts": {
+        "/imu/raw": 4479249
+      },
+      "metadata_counts_match": true
+    },
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_081211_089678/uwb_gnss/uwb_gnss_0.db3": {
+      "quick_check": "ok",
+      "counts": {
+        "/uwb/range": 135037,
+        "/gnss/fix": 13437
+      },
+      "metadata_counts_match": true
+    },
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_081211_894779/imu_camera/imu_camera_0.db3": {
+      "quick_check": "ok",
+      "counts": {
+        "/imu/raw": 4568088
+      },
+      "metadata_counts_match": true
+    },
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_081211_894779/uwb_gnss/uwb_gnss_0.db3": {
+      "quick_check": "ok",
+      "counts": {
+        "/uwb/range": 0,
+        "/gnss/fix": 4569
+      },
+      "metadata_counts_match": true
+    }
+  },
+  "imu_input_policy": "only gyro, specific force, Header time; recorded FRD -> FLU diag(1,-1,-1); AHRS fields excluded",
+  "wall_s": 500.5933833490126,
+  "method": "IMU statistics reused only after exact copied DB SHA match; UWB/GNSS decoded from independent cleaned bag copies."
+}

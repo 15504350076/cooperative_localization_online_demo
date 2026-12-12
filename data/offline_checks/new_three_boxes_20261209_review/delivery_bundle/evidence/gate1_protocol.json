@@ -1,0 +1,47 @@
+{
+  "baseline_case": {
+    "name": "A_1051_transition_150s",
+    "start_ns": 1796785540050404055,
+    "end_ns": 1796785690050404055,
+    "criterion": "Fresh restart30s before first data-defined GNSS motion, through120s after; GNSS selects the slice only. Zero initial speed, heights and lever arms are unmeasured assumptions.",
+    "batch": "A_1051",
+    "duration_s": 150.0,
+    "input_file": "A_1051_transition_150s_input.csv",
+    "output_file": "A_1051_transition_150s_output.csv",
+    "raw_imu_count": [
+      149994,
+      149989,
+      149990
+    ],
+    "range_count": 7161,
+    "nonfinite_ranges_excluded": 0,
+    "gnss_initialization_window": {
+      "201": {
+        "n": 9,
+        "first10s_xy_extent_m": 6.899688856415553e-10,
+        "first10s_displacement_m": 3.0789119891667493e-10
+      },
+      "202": {
+        "n": 10,
+        "first10s_xy_extent_m": 0.7025938074354069,
+        "first10s_displacement_m": 1.847703270681768e-06
+      },
+      "203": {
+        "n": 10,
+        "first10s_xy_extent_m": 9.23567111630528e-08,
+        "first10s_displacement_m": 9.23567111630528e-08
+      }
+    }
+  },
+  "only_change": {
+    "minimum_initialization_motion_span_m": [
+      10.0,
+      1.0
+    ]
+  },
+  "all_other_settings_unchanged": true,
+  "source_original_sha256": "608e4cf57fe32813a283cfcde39e35ea0a3bfadc1444352f569dbc1d6092db04",
+  "source_variant_sha256": "39b811c1a33acfa20e995014127578e66133e9f4cad55581e1044359f44d09e6",
+  "input_sha256": "786eabbe3f4e31936edbf35abdc7fd87841fe663b479a484abb52ff93a2775af",
+  "output_file": "A_1051_transition_150s_gate1_output.csv"
+}

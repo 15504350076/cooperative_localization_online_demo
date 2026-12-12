@@ -189,10 +189,6 @@ class Engine {
     std::uint64_t timestamp_ns{}; ///< 该包携带的统一测量时间。
   };
 
-  /** @param packet 待检查节点、距离及标准差字段的测距包。 */
-  [[nodiscard]] bool structurally_valid(const RangePacket& packet) const;
-  /** @param packet 待按标志和概率阈值判定NLOS的测距包。 */
-  [[nodiscard]] bool packet_is_nlos(const RangePacket& packet) const;
   /** @param packet 待在所属有向链路近期缓存中查询并登记的测距包。 */
   [[nodiscard]] bool duplicate_and_remember(const RangePacket& packet);
   /** @param config 待验证并按值返回的引擎配置。 */

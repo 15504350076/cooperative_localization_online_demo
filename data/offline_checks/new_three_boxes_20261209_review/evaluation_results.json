@@ -1,0 +1,38 @@
+[
+  {
+    "batch": "A_1051",
+    "script": "evaluate_main.py",
+    "exit": 0,
+    "wall_s": 2.9359898529946804
+  },
+  {
+    "batch": "A_1051",
+    "script": "geometry_and_phases.py",
+    "exit": 0,
+    "wall_s": 6.197722325101495
+  },
+  {
+    "batch": "B_1439",
+    "script": "evaluate_main.py",
+    "exit": 0,
+    "wall_s": 3.9941948698833585
+  },
+  {
+    "batch": "B_1439",
+    "script": "geometry_and_phases.py",
+    "exit": 0,
+    "wall_s": 10.559856922365725
+  },
+  {
+    "batch": "C_1612",
+    "script": "evaluate_main.py",
+    "exit": 0,
+    "wall_s": 2.382028446998447
+  },
+  {
+    "batch": "C_1612",
+    "script": "geometry_and_phases.py",
+    "exit": 0,
+    "wall_s": 5.934063591063023
+  }
+]

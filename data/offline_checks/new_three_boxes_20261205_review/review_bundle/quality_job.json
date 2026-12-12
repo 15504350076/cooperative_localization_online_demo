@@ -1,0 +1,4 @@
+{
+  "pid": 440115,
+  "command": "source /opt/ros/humble/setup.bash\nsource /home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/install/three-box-analysis/setup.bash\nexec /usr/bin/python3 /home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/new_three_boxes_20261205_review/quality_latest.py /home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/new_three_boxes_20261205_review"
+}

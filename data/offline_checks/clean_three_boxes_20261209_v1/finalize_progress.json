@@ -1,0 +1,14 @@
+[
+  {
+    "script": "compare_results.py",
+    "exit": 0
+  },
+  {
+    "script": "audit_ready_quality.py",
+    "exit": 0
+  },
+  {
+    "script": "plot_confirmed_event.py",
+    "exit": 0
+  }
+]

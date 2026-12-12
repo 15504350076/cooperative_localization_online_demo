@@ -1,0 +1,439 @@
+{
+  "files": [
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261205_030335_231897/imu_camera/metadata.yaml",
+      "bytes": 995,
+      "mtime_ns": 1796444015028223000,
+      "expected": "b287c8a27ff37fcf6a5e2eca47c724301c6322292fbda07173de312fe306371d",
+      "sha256": "b287c8a27ff37fcf6a5e2eca47c724301c6322292fbda07173de312fe306371d",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261205_030335_231897/imu_camera/imu_camera_0.db3",
+      "bytes": 1300680704,
+      "mtime_ns": 1796444051506751000,
+      "expected": "68488abc8228f2fa327a50a3651c739514d1a2c1485129a8fa927237a1de1430",
+      "sha256": "68488abc8228f2fa327a50a3651c739514d1a2c1485129a8fa927237a1de1430",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261205_030335_231897/uwb_gnss/uwb_gnss_0.db3",
+      "bytes": 14979072,
+      "mtime_ns": 1796444052032941000,
+      "expected": "4ff15a888232e1ea9f33b5b407f6d4c9ff853e04530d40414d454dab40a3961b",
+      "sha256": "4ff15a888232e1ea9f33b5b407f6d4c9ff853e04530d40414d454dab40a3961b",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261205_030335_231897/uwb_gnss/metadata.yaml",
+      "bytes": 1500,
+      "mtime_ns": 1796444052200262000,
+      "expected": "67fec47a701c47a1350fc6671cf511316398d2e46d9ca65774f8fbbb57af2c6f",
+      "sha256": "67fec47a701c47a1350fc6671cf511316398d2e46d9ca65774f8fbbb57af2c6f",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261205_030335_231897/检查配置.json",
+      "bytes": 1233,
+      "mtime_ns": 1796444012009446000,
+      "expected": "8e1fa23a682a7cc8853570ade7a2539d93f7776391d8c1632edb5fefab9c66be",
+      "sha256": "8e1fa23a682a7cc8853570ade7a2539d93f7776391d8c1632edb5fefab9c66be",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261205_030335_231897/检查结果.json",
+      "bytes": 6396,
+      "mtime_ns": 1796444014417406000,
+      "expected": "0b32212e6f4fac06afcb8b89384f371e575447a6dc9749647ee0ae02b79202bd",
+      "sha256": "0b32212e6f4fac06afcb8b89384f371e575447a6dc9749647ee0ae02b79202bd",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261205_030335_231897/检查结果.txt",
+      "bytes": 2434,
+      "mtime_ns": 1796444013859544000,
+      "expected": "feb9dfcfb55a4a7cbe44e0f52667b01275f21fb7b01e6c5fe1d79fda43020b18",
+      "sha256": "feb9dfcfb55a4a7cbe44e0f52667b01275f21fb7b01e6c5fe1d79fda43020b18",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261205_030335_231897/imu_camera_record.log",
+      "bytes": 994,
+      "mtime_ns": 1796444013200981000,
+      "expected": "7d2be5655392f96fb564b90bab76e813825dc5962fb8690221b6549f054765a8",
+      "sha256": "7d2be5655392f96fb564b90bab76e813825dc5962fb8690221b6549f054765a8",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261205_030335_231897/uwb_gnss_record.log",
+      "bytes": 1074,
+      "mtime_ns": 1796444012614121000,
+      "expected": "7c7c753f7c716931b53e89cc9a348755b9ba1b903ad57a52edff9b1ee6cf2a05",
+      "sha256": "7c7c753f7c716931b53e89cc9a348755b9ba1b903ad57a52edff9b1ee6cf2a05",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box201_20261205_030334_3ymzosi2/安装程序版本.sha256",
+      "bytes": 985,
+      "mtime_ns": 1796444055268548000,
+      "expected": "862e89945b773e1e895a95fe8b08d0c6a662ead52b308ac6d24ddfb469aa6357",
+      "sha256": "862e89945b773e1e895a95fe8b08d0c6a662ead52b308ac6d24ddfb469aa6357",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box201_20261205_030334_3ymzosi2/main.pid",
+      "bytes": 6,
+      "mtime_ns": 1796444053415473000,
+      "expected": "e60cacda8d5cba1cff2beeb3c159de646b253f234f623c86c49b681497f5c44c",
+      "sha256": "e60cacda8d5cba1cff2beeb3c159de646b253f234f623c86c49b681497f5c44c",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box201_20261205_030334_3ymzosi2/gnss_uwb_配置文件副本.yaml",
+      "bytes": 240,
+      "mtime_ns": 1796444052829321000,
+      "expected": "b3bccfdc1e1887b74e6be2100e2daba382178b4dcf5baf4c1be3cb3af1309a0b",
+      "sha256": "b3bccfdc1e1887b74e6be2100e2daba382178b4dcf5baf4c1be3cb3af1309a0b",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box201_20261205_030334_3ymzosi2/停止请求.json",
+      "bytes": 30,
+      "mtime_ns": 1796444055929248000,
+      "expected": "083a7f7360fca400c211cdfcda2b8783ef81ae0d0a03be071ecd20da0f21f402",
+      "sha256": "083a7f7360fca400c211cdfcda2b8783ef81ae0d0a03be071ecd20da0f21f402",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box201_20261205_030334_3ymzosi2/操作结果.txt",
+      "bytes": 481,
+      "mtime_ns": 1796444057709046000,
+      "expected": "f63c031b04f8ca22fb9486fca1239a86cc39420807deb7604786fc5e94b1bdfe",
+      "sha256": "f63c031b04f8ca22fb9486fca1239a86cc39420807deb7604786fc5e94b1bdfe",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box201_20261205_030334_3ymzosi2/保存结束.json",
+      "bytes": 17,
+      "mtime_ns": 1796444057071286000,
+      "expected": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+      "sha256": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box201_20261205_030334_3ymzosi2/选项.json",
+      "bytes": 114,
+      "mtime_ns": 1796444054048078000,
+      "expected": "fc6e93988c96890a1d5b1b83cf0aee0836b2e04b8bdd9f676bb9ef823ccd16d3",
+      "sha256": "fc6e93988c96890a1d5b1b83cf0aee0836b2e04b8bdd9f676bb9ef823ccd16d3",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box201_20261205_030334_3ymzosi2/record.log",
+      "bytes": 1077,
+      "mtime_ns": 1796444056462368000,
+      "expected": "b59e1e8f0203c69dd912e33bb82ab666cf009402a3ed05e0b73daad4b0e1640f",
+      "sha256": "b59e1e8f0203c69dd912e33bb82ab666cf009402a3ed05e0b73daad4b0e1640f",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box201_20261205_030334_3ymzosi2/本盒开始时系统UTC.txt",
+      "bytes": 33,
+      "mtime_ns": 1796444054637094000,
+      "expected": "8e3a226bbca1a056ffc2255a20765299fdb7f6a91605db423d526eb83fa23c46",
+      "sha256": "8e3a226bbca1a056ffc2255a20765299fdb7f6a91605db423d526eb83fa23c46",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261205_030335_363522/检查配置.json",
+      "bytes": 1222,
+      "mtime_ns": 1796443774110872000,
+      "expected": "be702dfeada90fad1b4fcfb1b412fe263d8d7abbb36e2bf220d5117966ad0d29",
+      "sha256": "be702dfeada90fad1b4fcfb1b412fe263d8d7abbb36e2bf220d5117966ad0d29",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261205_030335_363522/uwb_gnss_record.log",
+      "bytes": 1074,
+      "mtime_ns": 1796443775307796000,
+      "expected": "e235ad48c1acaafaff0acf92b1836e539e708f9e00b5a61c95989910827fd5e6",
+      "sha256": "e235ad48c1acaafaff0acf92b1836e539e708f9e00b5a61c95989910827fd5e6",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261205_030335_363522/uwb_gnss/metadata.yaml",
+      "bytes": 1500,
+      "mtime_ns": 1796443812478726000,
+      "expected": "52c46bc20f5a7f96d53f9f3971875f70b2bf7f9b4af0b1264df99359b683a39d",
+      "sha256": "52c46bc20f5a7f96d53f9f3971875f70b2bf7f9b4af0b1264df99359b683a39d",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261205_030335_363522/uwb_gnss/uwb_gnss_0.db3",
+      "bytes": 15028224,
+      "mtime_ns": 1796443813569532000,
+      "expected": "843f5849b59cf423630fb01a8d2674d86564ade7409fad7b40f597404088892f",
+      "sha256": "843f5849b59cf423630fb01a8d2674d86564ade7409fad7b40f597404088892f",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261205_030335_363522/imu_camera_record.log",
+      "bytes": 994,
+      "mtime_ns": 1796443774724143000,
+      "expected": "acf12e3fc23fa710cd5ceca0485dcf214270601940f3e85e46c5b06bf5760c4f",
+      "sha256": "acf12e3fc23fa710cd5ceca0485dcf214270601940f3e85e46c5b06bf5760c4f",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261205_030335_363522/检查结果.txt",
+      "bytes": 2434,
+      "mtime_ns": 1796443776527979000,
+      "expected": "457b02bd26957212702ca4fadd75fc15846daa89c009dcd4e12a8a53c615fe9f",
+      "sha256": "457b02bd26957212702ca4fadd75fc15846daa89c009dcd4e12a8a53c615fe9f",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261205_030335_363522/imu_camera/metadata.yaml",
+      "bytes": 995,
+      "mtime_ns": 1796443777136093000,
+      "expected": "78c49118fc5ca492289da4177ff801e46cbaa2d16e20a82a89218c3dd1e2da37",
+      "sha256": "78c49118fc5ca492289da4177ff801e46cbaa2d16e20a82a89218c3dd1e2da37",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261205_030335_363522/imu_camera/imu_camera_0.db3",
+      "bytes": 1248493568,
+      "mtime_ns": 1796443812151827000,
+      "expected": "e59d68170c58fc60831de4d35c5a67e6010dbaec13d1d163af862d8d9ac82b53",
+      "sha256": "e59d68170c58fc60831de4d35c5a67e6010dbaec13d1d163af862d8d9ac82b53",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261205_030335_363522/检查结果.json",
+      "bytes": 6386,
+      "mtime_ns": 1796443775922519000,
+      "expected": "cd58d0b08c70f644fb0d8212155e9966f64d5c12d36b288a29f54534c012db9d",
+      "sha256": "cd58d0b08c70f644fb0d8212155e9966f64d5c12d36b288a29f54534c012db9d",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box202_20261205_030334_wer8_kb4/本盒开始时系统UTC.txt",
+      "bytes": 33,
+      "mtime_ns": 1796443815528076000,
+      "expected": "b94b5346489144978c8ca9a2f50dadec96d8f67b691e1a21b533970bffba6348",
+      "sha256": "b94b5346489144978c8ca9a2f50dadec96d8f67b691e1a21b533970bffba6348",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box202_20261205_030334_wer8_kb4/安装程序版本.sha256",
+      "bytes": 985,
+      "mtime_ns": 1796443816161477000,
+      "expected": "7c08ece0c40d4f9abb7eb2ecebfe52afab45c2a501ed41a45ecc8000aaf2bdd1",
+      "sha256": "7c08ece0c40d4f9abb7eb2ecebfe52afab45c2a501ed41a45ecc8000aaf2bdd1",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box202_20261205_030334_wer8_kb4/选项.json",
+      "bytes": 114,
+      "mtime_ns": 1796443814920920000,
+      "expected": "2621940871b152489b2eabde67694306f9e405217544a4097b1310f76ef8c851",
+      "sha256": "2621940871b152489b2eabde67694306f9e405217544a4097b1310f76ef8c851",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box202_20261205_030334_wer8_kb4/main.pid",
+      "bytes": 6,
+      "mtime_ns": 1796443814307015000,
+      "expected": "99d6eda358f766f85daac17f8c9142d61943349b5fd65929bbe4a6610e1171b4",
+      "sha256": "99d6eda358f766f85daac17f8c9142d61943349b5fd65929bbe4a6610e1171b4",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box202_20261205_030334_wer8_kb4/record.log",
+      "bytes": 1077,
+      "mtime_ns": 1796443817357339000,
+      "expected": "7b058d4e9378f83f2f2010b8ee5d94a20524f8533f62925d1ff930a7a4af7aae",
+      "sha256": "7b058d4e9378f83f2f2010b8ee5d94a20524f8533f62925d1ff930a7a4af7aae",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box202_20261205_030334_wer8_kb4/gnss_uwb_配置文件副本.yaml",
+      "bytes": 240,
+      "mtime_ns": 1796443813724278000,
+      "expected": "8e57b7ea51514b8a707825236a4896f079c395b50d9edd4067b5ae9fb78941a2",
+      "sha256": "8e57b7ea51514b8a707825236a4896f079c395b50d9edd4067b5ae9fb78941a2",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box202_20261205_030334_wer8_kb4/保存结束.json",
+      "bytes": 17,
+      "mtime_ns": 1796443817964578000,
+      "expected": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+      "sha256": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box202_20261205_030334_wer8_kb4/停止请求.json",
+      "bytes": 30,
+      "mtime_ns": 1796443816747156000,
+      "expected": "eafc306cc6e30a6d136e77a1fd6d03150fb8ced50fab7424e4a9f827fd322bad",
+      "sha256": "eafc306cc6e30a6d136e77a1fd6d03150fb8ced50fab7424e4a9f827fd322bad",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box202_20261205_030334_wer8_kb4/操作结果.txt",
+      "bytes": 481,
+      "mtime_ns": 1796443818586343000,
+      "expected": "7aa3383dacf85b031f681f330030cb6598ee3382ac774f0fe92e9598ced525c5",
+      "sha256": "7aa3383dacf85b031f681f330030cb6598ee3382ac774f0fe92e9598ced525c5",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261205_030335_799572/imu_camera/imu_camera_0.db3",
+      "bytes": 1101279232,
+      "mtime_ns": 1796443628207962000,
+      "expected": "756f46c4e4822dacf737b5470c471e597bfe172c40c1415788002cffc9165884",
+      "sha256": "756f46c4e4822dacf737b5470c471e597bfe172c40c1415788002cffc9165884",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261205_030335_799572/imu_camera/metadata.yaml",
+      "bytes": 995,
+      "mtime_ns": 1796443628729285000,
+      "expected": "a3482b4a8237183359f48037fd62ea0736916ba2cf639224db7f1382560fc434",
+      "sha256": "a3482b4a8237183359f48037fd62ea0736916ba2cf639224db7f1382560fc434",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261205_030335_799572/检查配置.json",
+      "bytes": 1105,
+      "mtime_ns": 1796443608620903000,
+      "expected": "e57d99ab844ef103578b1cb9f771bc828aa947d758380d6a55a5f7d9e7274754",
+      "sha256": "e57d99ab844ef103578b1cb9f771bc828aa947d758380d6a55a5f7d9e7274754",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261205_030335_799572/uwb_gnss_record.log",
+      "bytes": 1074,
+      "mtime_ns": 1796443609229188000,
+      "expected": "6b58e19bc9bd0235fff4074437744b577faf57983df749ead80844782c26ac66",
+      "sha256": "6b58e19bc9bd0235fff4074437744b577faf57983df749ead80844782c26ac66",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261205_030335_799572/检查结果.txt",
+      "bytes": 2438,
+      "mtime_ns": 1796443611053282000,
+      "expected": "9967a118e68e08bd7a5ee395d6b55d712c35849410f25707eda883c7fb03cf59",
+      "sha256": "9967a118e68e08bd7a5ee395d6b55d712c35849410f25707eda883c7fb03cf59",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261205_030335_799572/imu_camera_record.log",
+      "bytes": 994,
+      "mtime_ns": 1796443609838562000,
+      "expected": "8ed6d274c7a0ec113c68a6b207fca5d99b4975b44934b9d946e84e5c19664842",
+      "sha256": "8ed6d274c7a0ec113c68a6b207fca5d99b4975b44934b9d946e84e5c19664842",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261205_030335_799572/uwb_gnss/uwb_gnss_0.db3",
+      "bytes": 15065088,
+      "mtime_ns": 1796443629588124000,
+      "expected": "a353ef4506125395fd98b0d7f5aa033548fb30aeaece1e475aa624238ac74b20",
+      "sha256": "a353ef4506125395fd98b0d7f5aa033548fb30aeaece1e475aa624238ac74b20",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261205_030335_799572/uwb_gnss/metadata.yaml",
+      "bytes": 1500,
+      "mtime_ns": 1796443629949711000,
+      "expected": "3044ede1a89b9ba2c8a36011e6ccf4971e15c6e05ad0ce95d224d267ca400bf9",
+      "sha256": "3044ede1a89b9ba2c8a36011e6ccf4971e15c6e05ad0ce95d224d267ca400bf9",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261205_030335_799572/检查结果.json",
+      "bytes": 6269,
+      "mtime_ns": 1796443610444910000,
+      "expected": "120e6c40e2ce594ced3ae8977471169c2ccdbde4eb1b2055acc8e64b42cb42e4",
+      "sha256": "120e6c40e2ce594ced3ae8977471169c2ccdbde4eb1b2055acc8e64b42cb42e4",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box203_20261205_030334_p6gm302a/安装程序版本.sha256",
+      "bytes": 715,
+      "mtime_ns": 1796443604355902000,
+      "expected": "6d6a185472b17e366c996574fd75507ea8376a8457da43d2f8ae310e014a05ae",
+      "sha256": "6d6a185472b17e366c996574fd75507ea8376a8457da43d2f8ae310e014a05ae",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box203_20261205_030334_p6gm302a/停止请求.json",
+      "bytes": 30,
+      "mtime_ns": 1796443606177953000,
+      "expected": "4bc7c31c540612ea54f12bb2ebfa8b14a5897aa6c60f4b72aad4696c32bc8db2",
+      "sha256": "4bc7c31c540612ea54f12bb2ebfa8b14a5897aa6c60f4b72aad4696c32bc8db2",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box203_20261205_030334_p6gm302a/gnss_uwb_配置文件副本.yaml",
+      "bytes": 239,
+      "mtime_ns": 1796443603137860000,
+      "expected": "67a70462b5562f6de3274a0b1b6a908bd3bd0d929d228bad47547d61e8aa4638",
+      "sha256": "67a70462b5562f6de3274a0b1b6a908bd3bd0d929d228bad47547d61e8aa4638",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box203_20261205_030334_p6gm302a/main.pid",
+      "bytes": 6,
+      "mtime_ns": 1796443603741733000,
+      "expected": "9877b7fbadcc1b6ea96702f16c7cdd3715b686728625e704443d1f298bf6ad3f",
+      "sha256": "9877b7fbadcc1b6ea96702f16c7cdd3715b686728625e704443d1f298bf6ad3f",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box203_20261205_030334_p6gm302a/操作结果.txt",
+      "bytes": 526,
+      "mtime_ns": 1796443608008574000,
+      "expected": "1e5e8346b412097c6a731b7b3d337a8f9a64ede525d720361bf69dc0075f7faa",
+      "sha256": "1e5e8346b412097c6a731b7b3d337a8f9a64ede525d720361bf69dc0075f7faa",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box203_20261205_030334_p6gm302a/本盒开始时系统UTC.txt",
+      "bytes": 33,
+      "mtime_ns": 1796443604960876000,
+      "expected": "59b9ab7d51206d31537fb6fbce025dd8593d5791185aae6bf6ac2aff2663e763",
+      "sha256": "59b9ab7d51206d31537fb6fbce025dd8593d5791185aae6bf6ac2aff2663e763",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box203_20261205_030334_p6gm302a/保存结束.json",
+      "bytes": 17,
+      "mtime_ns": 1796443606788845000,
+      "expected": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+      "sha256": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box203_20261205_030334_p6gm302a/record.log",
+      "bytes": 1127,
+      "mtime_ns": 1796443607400789000,
+      "expected": "5e1480c170e64effe83070ebb8424f072f8e90a6a6f75a3e3dbc8e7eedf3fa5c",
+      "sha256": "5e1480c170e64effe83070ebb8424f072f8e90a6a6f75a3e3dbc8e7eedf3fa5c",
+      "match": true
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/formal_start_box203_20261205_030334_p6gm302a/选项.json",
+      "bytes": 114,
+      "mtime_ns": 1796443605570328000,
+      "expected": "e74dd2ef09142670b3d6094b3eb90332548b395b61d88bbac06b696d35536f38",
+      "sha256": "e74dd2ef09142670b3d6094b3eb90332548b395b61d88bbac06b696d35536f38",
+      "match": true
+    }
+  ],
+  "all_matched": true,
+  "count": 54,
+  "bytes": 3695578267
+}

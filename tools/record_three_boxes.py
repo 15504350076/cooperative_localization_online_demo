@@ -4,6 +4,7 @@
 复用同目录的record_box_uwb_imu_livox.py，自动上传到202、203。
 三盒加载环境并就绪后由201统一放行，不依赖各盒日历相等；这不是硬件同步触发。
 要求201已能免交互SSH到192.168.2.202、192.168.2.203，且各盒驱动正在出数。
+--include-poses在201的UWB包中同时保存身份消息和融合位置，三盒传感器照常录制。
 """
 
 import argparse
@@ -32,13 +33,18 @@ def pack_results(root):
     return archive
 
 
-def command_for(box, worker, run_id, duration):
+def command_for(box, worker, run_id, duration, include_poses=False):
     """加载盒端环境，等待201放行，再启动原单盒录包程序。"""
     launch = shlex.join(["python3", "-u", str(worker), "--box-id", box,
                          "--run-id", run_id, "--duration", str(duration)])
+    pose_environment = ""
+    if include_poses:
+        launch += " --include-poses"
+        pose_environment = "source /home/firefly/zju_coop_ws/install/ros2-box/setup.bash\n"
     return ("set -e\nsource /opt/ros/humble/setup.bash\n"
             "source /home/firefly/imu_ws/install/setup.bash\n"
             "source /home/firefly/livox_ws/install/setup.bash\n"
+            f"{pose_environment}"
             f"printf '{READY}\\n'\n"
             'read -r -t 60 trigger\n[ "$trigger" = GO ]\nexec ' + launch)
 
@@ -47,6 +53,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--duration", type=float, default=180, help="录包秒数，默认180")
     parser.add_argument("--run-id", default=datetime.now().strftime("%Y%m%d_%H%M%S"))
+    parser.add_argument("--include-poses", action="store_true",
+                        help="在201同时录制/node/id和融合位置；三盒传感器照常录制")
     args = parser.parse_args()
     if args.duration <= 0 or not re.fullmatch(r"[A-Za-z0-9_-]+", args.run_id):
         parser.error("时长须大于0，实验编号只能含字母数字、下划线和横线")
@@ -70,7 +78,8 @@ def main():
     try:
         for box, host in HOSTS.items():
             logs[box] = root / f"box{box}.log"
-            command = command_for(box, REMOTE_SCRIPT if host else worker, args.run_id, args.duration)
+            command = command_for(box, REMOTE_SCRIPT if host else worker, args.run_id, args.duration,
+                                  include_poses=args.include_poses and box == "201")
             argv = SSH + [host, "bash -c " + shlex.quote(command)] if host else ["bash", "-c", command]
             with logs[box].open("wb") as output:
                 processes[box] = subprocess.Popen(argv, stdin=subprocess.PIPE, stdout=output,

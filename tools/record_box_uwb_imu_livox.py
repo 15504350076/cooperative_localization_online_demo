@@ -4,6 +4,7 @@
 三类数据使用不同的ROS 2发现范围，因此由三个rosbag2进程在同一时间窗口录制：
 UWB使用跨盒环境，IMU和Livox使用本盒环境，分别写入uwb、imu、livox子目录。
 脚本不会启动或停止驱动；结束后检查metadata并自动压缩。
+201可加--include-poses，在uwb子目录同时保存身份消息和融合位置。
 """
 
 from __future__ import annotations
@@ -26,8 +27,8 @@ IMU_TOPICS = ["/imu/raw"]
 LIVOX_TOPICS = ["/livox/lidar", "/livox/imu"]
 
 
-def livox_rmw() -> str:
-    """读取已运行 Livox 驱动的 RMW，避免脚本替驱动猜配置。"""
+def livox_rmw() -> str | None:
+    """读取驱动的RMW；空串表示沿用ROS默认值，None表示检查失败。"""
     result = subprocess.run(
         ["pgrep", "--newest", "--full", "/livox_ros_driver2_node( |$)"],
         text=True,
@@ -36,11 +37,13 @@ def livox_rmw() -> str:
     )
     pid = result.stdout.strip()
     if not pid:
-        return ""
+        print("错误：未找到正在运行的 Livox 驱动。先完成21.md的雷达启动和检查。")
+        return None
     try:
         values = Path(f"/proc/{pid}/environ").read_bytes().split(b"\0")
-    except OSError:
-        return ""
+    except OSError as error:
+        print(f"错误：无法读取 Livox 驱动（PID {pid}）的环境：{error}")
+        return None
     prefix = b"RMW_IMPLEMENTATION="
     for value in values:
         if value.startswith(prefix):
@@ -105,15 +108,18 @@ def main() -> int:
     parser.add_argument("--duration", type=float, default=10.0, help="录制秒数，默认10秒")
     parser.add_argument("--run-id", help="三盒共用的实验编号；省略则使用本盒日期")
     parser.add_argument("--output-dir", type=Path, default=Path("/home/firefly/sensor_test"))
+    parser.add_argument("--include-poses", action="store_true",
+                        help="仅201使用：在UWB包中同时保存/node/id和融合位置")
     args = parser.parse_args()
     if args.duration <= 0:
         parser.error("--duration 必须大于0")
     if args.run_id and not re.fullmatch(r"[A-Za-z0-9_-]+", args.run_id):
         parser.error("--run-id 只能包含字母、数字、下划线和横线")
+    if args.include_poses and args.box_id != "201":
+        parser.error("--include-poses 仅用于201参考盒")
 
     radar_rmw = livox_rmw()
-    if not radar_rmw:
-        print("错误：未找到正在运行的 Livox 驱动或其 RMW。先完成21.md的雷达启动和检查。")
+    if radar_rmw is None:
         return 2
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
@@ -127,8 +133,10 @@ def main() -> int:
     imu_log = (root / "imu_record.log").open("wb")
     livox_log = (root / "livox_record.log").open("wb")
 
+    uwb_topics = UWB_TOPICS + (["/node/id", "/cooperative_localization/poses_2d"]
+                             if args.include_poses else [])
     commands = [
-        (["ros2", "bag", "record", "--output", str(uwb_bag), *UWB_TOPICS],
+        (["ros2", "bag", "record", "--output", str(uwb_bag), *uwb_topics],
          env_for("0", "rmw_fastrtps_cpp"), uwb_log),
         (["ros2", "bag", "record", "--output", str(imu_bag), *IMU_TOPICS],
          env_for("1", "rmw_fastrtps_cpp"), imu_log),

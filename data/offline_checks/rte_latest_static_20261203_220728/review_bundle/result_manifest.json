@@ -1,0 +1,130 @@
+{
+  "replay_protocol.json": {
+    "bytes": 1115,
+    "sha256": "e643936a232f90ff9cc0fe73207c8ad1b6d670e9e965b82f6ff26bd3e116b857"
+  },
+  "rte_replay_summary.json": {
+    "bytes": 3562,
+    "sha256": "fdf2604ecc7267ad9f74a8f0f11931f147e589e95e7b668b652478c9213ec8a0"
+  },
+  "recorded_raw_window_spans.csv": {
+    "bytes": 1275506,
+    "sha256": "fcaa7eecf053cf4a76cf96567acfe5796aa85e28a99bbe8bbc8a835dcd8be2bf"
+  },
+  "rte_recorded_raw_output.csv": {
+    "bytes": 3092555,
+    "sha256": "240a5d7a8f4243156e39220ff861161fdd7de8f7c6c411c041f50daf6ddd1ca3"
+  },
+  "build_stage_2.log": {
+    "bytes": 725,
+    "sha256": "a0f185f4de56841dd427482b58b8114fe7e4c353d88df79b476744aa2cbc2273"
+  },
+  "run_pids.json": {
+    "bytes": 88,
+    "sha256": "b6c15da11953b8af33df9d738afc1076a09aafa83f00dbda1af7ea0e8616dba9"
+  },
+  "ideal_stationary_window_spans.csv": {
+    "bytes": 600862,
+    "sha256": "175a2a280cd270889135cd581de6ada6fed2f37312c5aa27b7ae0adf8ed10515"
+  },
+  "运行条件.md": {
+    "bytes": 1238,
+    "sha256": "4565a5e1f8f63255b56fe5f52f730fddf652717c50b0694b6d14ef3e86fe1bd7"
+  },
+  "run_results.json": {
+    "bytes": 201,
+    "sha256": "0774c1c256123e3e414d38d76dd8c619d482321bf571835b048d822af3d26905"
+  },
+  "RTE三盒静止回放补充核查_20261203.html": {
+    "bytes": 6738,
+    "sha256": "aaf307b37d231f7eb19cb2c0ed57a5131b84afa93b39458cc28d0ec99ccb3ec5"
+  },
+  "build_stage_4.log": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "run_controller.py": {
+    "bytes": 983,
+    "sha256": "eccf9bbe27c2df091d075e24713eb6212be0fb077c648c1498109eb0db630bca"
+  },
+  "build_status.json": {
+    "bytes": 2241,
+    "sha256": "23d1f80ee1ec0d5677ea02a05de4d3dcf0428d7d0d2387e3cef71e58e1b4f30a"
+  },
+  "rte_vs_gnss_ready_only.csv": {
+    "bytes": 177,
+    "sha256": "e1274c4491a354c3773dbf61ca8a872fc03ee0cc41fa5bc7efcaac4f96d7195c"
+  },
+  "build_stage_0.log": {
+    "bytes": 730,
+    "sha256": "42c43d48f8e4cefb0dec5c80fa8358b662dcff41d6dc8e6dba8bf9d3bcd3f02d"
+  },
+  "build_stage_1.log": {
+    "bytes": 12886,
+    "sha256": "4cb91da9a47e5f5a00ecc9d22597bf75bc008b9a4f7728ae5af0e35c45f54e7a"
+  },
+  "analyze_rte_latest.py": {
+    "bytes": 6012,
+    "sha256": "07f1be0d0f0d5693b16ae6c5f3f6fe8c13d4e8be0eb2cb49b0d17b8e35c0961b"
+  },
+  "build_controller.py": {
+    "bytes": 2261,
+    "sha256": "4be2b7b1e83a9481a49ceb7c2fef7a6e0150fbcbe7355ef515c84ec076a36b7e"
+  },
+  "static_observability_probe.json": {
+    "bytes": 293,
+    "sha256": "222d1682d6c968a5bd9f3120202958491c9ff95d6eece1a18f5011d7d4a52e2e"
+  },
+  "build_rte_addendum.py": {
+    "bytes": 11457,
+    "sha256": "dbd90126a5f4261bb9e206c53490d590e10ee2db2b198fbc0c7c1d4bb381fba9"
+  },
+  "prepare_rte_replay.py": {
+    "bytes": 3957,
+    "sha256": "b53e929910aa77e71073462282711cc6ccd4946b8f37a9615fcaf6e331b28e41"
+  },
+  "static_rte_observability_probe.cpp": {
+    "bytes": 1257,
+    "sha256": "e00714a72272fc1ca42aaa6b9d6cef079900f6b2b3df0bdaa909d28608bdeca3"
+  },
+  "build_stage_3.log": {
+    "bytes": 727,
+    "sha256": "744219902dc62cbbb3822bfa217f0664a14c3163c40eda19ac7783c0985cb47b"
+  },
+  "source_hashes_before.json": {
+    "bytes": 735,
+    "sha256": "a52c6c1c26643e05dd91c7c72b0e2ea8582a2c3073c24123410571f779caee7b"
+  },
+  "rte_ideal_stationary_output.csv": {
+    "bytes": 1554399,
+    "sha256": "7f241d7327a0ff4b9cd583c2c50f0c8c019a93ebeb0c2037810c49b85d649427"
+  },
+  "source_evidence/include/zju_coop/three_vehicle_rte_api.h": {
+    "bytes": 5127,
+    "sha256": "b5e501565f0daffe29ad576cd2c1e0331908a9d134dc8dd02065b08db386e370"
+  },
+  "source_evidence/include/zju_coop/relative_transform_api.h": {
+    "bytes": 6580,
+    "sha256": "976dfaf58cd45cfb17e12ffd2e58b5d2b5e6e1899fe89af88bfa290214b1c003"
+  },
+  "source_evidence/docs/参考/45_三车RTE初始化与IMU航位推算链路说明.md": {
+    "bytes": 5981,
+    "sha256": "0b2cdb84f2bf443715b49fff3031017cf58eb4c1d99e2ccfb088334d367c74ea"
+  },
+  "source_evidence/ros2/zju_coop_bringup/config/rte_fusion.yaml": {
+    "bytes": 763,
+    "sha256": "6b477b6b7a3439edce0ad842d6f64275d99411f3c7ac8aa43f9c0122424c27c1"
+  },
+  "source_evidence/src/rte/relative_transform.cpp": {
+    "bytes": 24785,
+    "sha256": "d9019e6b13617ccbac6d1fe24fdc5c994211959f2cfb9c40311338a4ca9ba35b"
+  },
+  "source_evidence/src/rte/three_vehicle_rte.cpp": {
+    "bytes": 28003,
+    "sha256": "355cb54b8c5b593bf55ea519c5d25dcd9042a84bfac10b7b7643fcced6cee857"
+  },
+  "source_evidence/tools/evaluate_rte.cpp": {
+    "bytes": 8761,
+    "sha256": "608e4cf57fe32813a283cfcde39e35ea0a3bfadc1444352f569dbc1d6092db04"
+  }
+}

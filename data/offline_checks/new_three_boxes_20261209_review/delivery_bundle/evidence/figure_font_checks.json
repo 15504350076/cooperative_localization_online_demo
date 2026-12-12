@@ -1,0 +1,6 @@
+{
+  "04_rte_persistence.pdf": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nCVKVVF+NotoSansCJKsc-Regular         CID Type 0C (OT)  Identity-H       yes yes yes     21  0\n",
+  "03_sampling_geometry.pdf": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nCVKVVF+NotoSansCJKsc-Regular         CID Type 0C (OT)  Identity-H       yes yes yes     15  0\n",
+  "02_range_consistency.pdf": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nCVKVVF+NotoSansCJKsc-Regular         CID Type 0C (OT)  Identity-H       yes yes yes     24  0\n",
+  "01_gnss_tracks.pdf": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nCVKVVF+NotoSansCJKsc-Regular         CID Type 0C (OT)  Identity-H       yes yes yes     15  0\n"
+}

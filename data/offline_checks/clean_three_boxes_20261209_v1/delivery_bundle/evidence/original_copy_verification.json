@@ -1,0 +1,138 @@
+{
+  "ok": true,
+  "original_files_rehashed": 431,
+  "original_bytes": 17479276748,
+  "algorithm_sources_unchanged": 55,
+  "independent_copied_databases_verified": 18,
+  "imu_databases_byte_identical": 9,
+  "all_retained_message_streams_identical": true,
+  "counts": [
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box201/imu_camera/imu_camera_0.db3",
+      "counts": {
+        "/imu/raw": 3569028
+      },
+      "verification": "Entire DB and metadata byte-identical to audited original; all messages retained."
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box201/uwb_gnss/uwb_gnss_0.db3",
+      "counts": {
+        "/uwb/range": 175412,
+        "/gnss/fix": 10706
+      }
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box202/imu_camera/imu_camera_0.db3",
+      "counts": {
+        "/imu/raw": 3568777
+      },
+      "verification": "Entire DB and metadata byte-identical to audited original; all messages retained."
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box202/uwb_gnss/uwb_gnss_0.db3",
+      "counts": {
+        "/uwb/range": 175505,
+        "/gnss/fix": 10707
+      }
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box203/imu_camera/imu_camera_0.db3",
+      "counts": {
+        "/imu/raw": 3568494
+      },
+      "verification": "Entire DB and metadata byte-identical to audited original; all messages retained."
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box203/uwb_gnss/uwb_gnss_0.db3",
+      "counts": {
+        "/uwb/range": 175307,
+        "/gnss/fix": 10706
+      }
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box201/imu_camera/imu_camera_0.db3",
+      "counts": {
+        "/imu/raw": 4875496
+      },
+      "verification": "Entire DB and metadata byte-identical to audited original; all messages retained."
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box201/uwb_gnss/uwb_gnss_0.db3",
+      "counts": {
+        "/uwb/range": 169716,
+        "/gnss/fix": 15258
+      }
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box202/imu_camera/imu_camera_0.db3",
+      "counts": {
+        "/imu/raw": 5085407
+      },
+      "verification": "Entire DB and metadata byte-identical to audited original; all messages retained."
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box202/uwb_gnss/uwb_gnss_0.db3",
+      "counts": {
+        "/uwb/range": 169799,
+        "/gnss/fix": 15259
+      }
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box203/imu_camera/imu_camera_0.db3",
+      "counts": {
+        "/imu/raw": 5085172
+      },
+      "verification": "Entire DB and metadata byte-identical to audited original; all messages retained."
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box203/uwb_gnss/uwb_gnss_0.db3",
+      "counts": {
+        "/uwb/range": 0,
+        "/gnss/fix": 5086
+      }
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box201/imu_camera/imu_camera_0.db3",
+      "counts": {
+        "/imu/raw": 4678438
+      },
+      "verification": "Entire DB and metadata byte-identical to audited original; all messages retained."
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box201/uwb_gnss/uwb_gnss_0.db3",
+      "counts": {
+        "/uwb/range": 139752,
+        "/gnss/fix": 14034
+      }
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box202/imu_camera/imu_camera_0.db3",
+      "counts": {
+        "/imu/raw": 4479249
+      },
+      "verification": "Entire DB and metadata byte-identical to audited original; all messages retained."
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box202/uwb_gnss/uwb_gnss_0.db3",
+      "counts": {
+        "/uwb/range": 135024,
+        "/gnss/fix": 13437
+      }
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box203/imu_camera/imu_camera_0.db3",
+      "counts": {
+        "/imu/raw": 4568088
+      },
+      "verification": "Entire DB and metadata byte-identical to audited original; all messages retained."
+    },
+    {
+      "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box203/uwb_gnss/uwb_gnss_0.db3",
+      "counts": {
+        "/uwb/range": 0,
+        "/gnss/fix": 4569
+      }
+    }
+  ],
+  "wall_s": 121.56970191933215
+}

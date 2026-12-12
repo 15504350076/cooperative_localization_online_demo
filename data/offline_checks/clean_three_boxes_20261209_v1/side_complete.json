@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "script": "flag_candidates.py",
+      "exit": 0
+    },
+    {
+      "script": "verify_originals_and_copies.py",
+      "exit": 0
+    }
+  ]
+}

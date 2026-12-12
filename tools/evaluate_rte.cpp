@@ -83,7 +83,7 @@ struct Local {
 
 int main(int argc,char** argv) {
   try {
-    if(argc!=3 && argc!=4) throw std::runtime_error("usage: evaluate_rte input.csv output.csv [window_seconds]");
+    if(argc<3 || argc>5) throw std::runtime_error("usage: evaluate_rte input.csv output.csv [window_seconds] [min_motion_span_m]");
     std::ifstream in(argv[1]); std::ofstream out(argv[2]);
     if(!in || !out) throw std::runtime_error("cannot open input/output");
     std::array<Local,3> local{Local(1),Local(2),Local(3)};
@@ -91,13 +91,19 @@ int main(int argc,char** argv) {
     for(int n=0;n<3;++n) config.node_ids[n]=n+1;
     // 与ROS rte_fusion.yaml相同的128样本/边、5秒窗、200ms解算间隔、质量门限。
     config.max_samples_per_edge=128; config.window_duration_ns=5000000000ULL;
-    if(argc==4) {
+    if(argc>=4) {
       const double seconds=std::stod(argv[3]);
       if(!std::isfinite(seconds) || seconds<1.0 || seconds>10.0)
         throw std::runtime_error("window_seconds must be between 1 and 10");
       config.window_duration_ns=static_cast<uint64_t>(seconds*1e9);
     }
     config.minimum_initialization_motion_span_m=10.0;
+    if(argc==5) {
+      const double span=std::stod(argv[4]);
+      if(!std::isfinite(span) || span<0.0)
+        throw std::runtime_error("min_motion_span_m must be nonnegative");
+      config.minimum_initialization_motion_span_m=span;
+    }
     config.solve_interval_ns=200000000;
     zju_coop_three_handle_rte_t* raw=nullptr; ok(zju_coop_three_create_rte(&config,&raw));
     std::unique_ptr<zju_coop_three_handle_rte_t,decltype(&zju_coop_three_destroy_rte)> rte(raw,zju_coop_three_destroy_rte);

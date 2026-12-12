@@ -1,0 +1,18 @@
+{
+  "reviewed_images": [
+    "02_imu_raw_one_second_means.png",
+    "03_current_source_replay_formation.png",
+    "01_uwb_raw_and_zoom.png"
+  ],
+  "checks": {
+    "chinese_labels_readable": true,
+    "no_label_or_data_clipping": true,
+    "panel_labels_aligned": true,
+    "legends_do_not_cover_key_events": true,
+    "all_three_canonical_nodes_visible": true,
+    "range_outliers_retained": true
+  },
+  "program_file_checks_exit": 0,
+  "pdf_fonts_embedded": true,
+  "note": "Figures 01 and 03 use rasterized dense scatter layers in PDF/SVG; PNG exports are 300 dpi."
+}

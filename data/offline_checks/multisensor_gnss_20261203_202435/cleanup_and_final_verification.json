@@ -1,0 +1,6 @@
+{
+  "all_15_source_snapshots_still_match": true,
+  "temporary_inspection_files_removed": 27,
+  "cleanup_scope": "explicit own temporary file whitelist only",
+  "report_exists": true
+}

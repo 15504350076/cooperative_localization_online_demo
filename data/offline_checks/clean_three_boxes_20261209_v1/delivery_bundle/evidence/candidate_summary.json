@@ -1,0 +1,65 @@
+{
+  "uwb_candidate_count": 543,
+  "uwb_by_batch": {
+    "A_1051": 221,
+    "B_1439": 128,
+    "C_1612": 194
+  },
+  "uwb_rule": "FLAG ONLY: +/-0.5s positive-range neighbors,>=3 each side; side medians within1m; deviation>max(3m,6*1.4826MAD). This is a descriptive heuristic, not a confirmed fault label.",
+  "imu_threshold_flag_count": 448,
+  "imu_by_box": {
+    "A_1051": {
+      "201": {
+        "accel_norm_over5g": 4,
+        "gyro_norm_over3rad_s": 0,
+        "union_rows_retained": 4
+      },
+      "202": {
+        "accel_norm_over5g": 16,
+        "gyro_norm_over3rad_s": 0,
+        "union_rows_retained": 16
+      },
+      "203": {
+        "accel_norm_over5g": 42,
+        "gyro_norm_over3rad_s": 51,
+        "union_rows_retained": 93
+      }
+    },
+    "B_1439": {
+      "201": {
+        "accel_norm_over5g": 31,
+        "gyro_norm_over3rad_s": 48,
+        "union_rows_retained": 79
+      },
+      "202": {
+        "accel_norm_over5g": 64,
+        "gyro_norm_over3rad_s": 0,
+        "union_rows_retained": 64
+      },
+      "203": {
+        "accel_norm_over5g": 29,
+        "gyro_norm_over3rad_s": 25,
+        "union_rows_retained": 54
+      }
+    },
+    "C_1612": {
+      "201": {
+        "accel_norm_over5g": 6,
+        "gyro_norm_over3rad_s": 0,
+        "union_rows_retained": 6
+      },
+      "202": {
+        "accel_norm_over5g": 8,
+        "gyro_norm_over3rad_s": 0,
+        "union_rows_retained": 8
+      },
+      "203": {
+        "accel_norm_over5g": 63,
+        "gyro_norm_over3rad_s": 63,
+        "union_rows_retained": 124
+      }
+    }
+  },
+  "imu_rule": "FLAG ONLY: norm(accel)>5g or norm(gyro)>3rad/s. Thresholds are descriptive, not hardware limits; all IMU rows remain.",
+  "auto_deleted_candidate_count": 0
+}

@@ -1,0 +1,22 @@
+{
+  "root": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo",
+  "output": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/clean_three_boxes_20261209_v1",
+  "copy_root": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1",
+  "batches": {
+    "A_1051": {
+      "201": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box201",
+      "202": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box202",
+      "203": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box203"
+    },
+    "B_1439": {
+      "201": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box201",
+      "202": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box202",
+      "203": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box203"
+    },
+    "C_1612": {
+      "201": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box201",
+      "202": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box202",
+      "203": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box203"
+    }
+  }
+}

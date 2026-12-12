@@ -1,0 +1,389 @@
+{
+  "copy_root": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1",
+  "databases": [
+    {
+      "batch": "A_1051",
+      "box": 201,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_025144_937169/imu_camera/imu_camera_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box201/imu_camera/imu_camera_0.db3",
+      "source_sha256": "dadbff35830bf0b24a1123fc6ace393c4c46bf71b17b9fd2398c8e7f8c3e5756",
+      "copy_sha256": "dadbff35830bf0b24a1123fc6ace393c4c46bf71b17b9fd2398c8e7f8c3e5756",
+      "before_counts": {
+        "/imu/raw": 3569028
+      },
+      "after_counts": {
+        "/imu/raw": 3569028
+      },
+      "deleted_rows": 0,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": null,
+      "separate_inode": true
+    },
+    {
+      "batch": "A_1051",
+      "box": 201,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_025144_937169/uwb_gnss/uwb_gnss_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box201/uwb_gnss/uwb_gnss_0.db3",
+      "source_sha256": "937f0f73e7f2c101f1d8359eff4cd5bcefbf9d7e3b7b5aeb27c5259aad98409b",
+      "copy_sha256": "a9931dd48438789932f3d4ae7290caa3b724bb0ce8918855042fe8aedee29daa",
+      "before_counts": {
+        "/uwb/range": 175428,
+        "/gnss/fix": 10707
+      },
+      "after_counts": {
+        "/uwb/range": 175412,
+        "/gnss/fix": 10706
+      },
+      "deleted_rows": 17,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": "3ef632e5c38532c5113c90119669a259ed76e9582377c6c7958e1ea03a6393f0",
+      "separate_inode": true
+    },
+    {
+      "batch": "A_1051",
+      "box": 202,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_025145_532237/imu_camera/imu_camera_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box202/imu_camera/imu_camera_0.db3",
+      "source_sha256": "d2a117715550816ae1ccabf4bfb664fee6d87126bef070dd9f67ec581b41dcaf",
+      "copy_sha256": "d2a117715550816ae1ccabf4bfb664fee6d87126bef070dd9f67ec581b41dcaf",
+      "before_counts": {
+        "/imu/raw": 3568777
+      },
+      "after_counts": {
+        "/imu/raw": 3568777
+      },
+      "deleted_rows": 0,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": null,
+      "separate_inode": true
+    },
+    {
+      "batch": "A_1051",
+      "box": 202,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_025145_532237/uwb_gnss/uwb_gnss_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box202/uwb_gnss/uwb_gnss_0.db3",
+      "source_sha256": "42dc60df7bab094f0ea4be75174b3dd2d3c9461fdaf32c2034b1eb51a624e12b",
+      "copy_sha256": "6f8670aa1cf6130535e622a6b1bd7beac6927be9b921786882d23f15200712b3",
+      "before_counts": {
+        "/uwb/range": 175521,
+        "/gnss/fix": 10708
+      },
+      "after_counts": {
+        "/uwb/range": 175505,
+        "/gnss/fix": 10707
+      },
+      "deleted_rows": 17,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": "8bac9c7253f36384b53aa6e011e66fcc5dbf3e777b314e1cc04690152013a2b1",
+      "separate_inode": true
+    },
+    {
+      "batch": "A_1051",
+      "box": 203,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_025145_739073/imu_camera/imu_camera_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box203/imu_camera/imu_camera_0.db3",
+      "source_sha256": "e1b5c9eeb56485e561dd99ccf750cb6f7005b5fae7776ee0e1c19483a7e48012",
+      "copy_sha256": "e1b5c9eeb56485e561dd99ccf750cb6f7005b5fae7776ee0e1c19483a7e48012",
+      "before_counts": {
+        "/imu/raw": 3568494
+      },
+      "after_counts": {
+        "/imu/raw": 3568494
+      },
+      "deleted_rows": 0,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": null,
+      "separate_inode": true
+    },
+    {
+      "batch": "A_1051",
+      "box": 203,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_025145_739073/uwb_gnss/uwb_gnss_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box203/uwb_gnss/uwb_gnss_0.db3",
+      "source_sha256": "2d827e6bf2892889aba0d6135590a6034cd6bfbd8dacfb40cbcb08233e1e6e33",
+      "copy_sha256": "7b485714d5e9861e9d80143cc5e3384a79a68cff2afacfa02d6396b0fe454ef6",
+      "before_counts": {
+        "/uwb/range": 175323,
+        "/gnss/fix": 10707
+      },
+      "after_counts": {
+        "/uwb/range": 175307,
+        "/gnss/fix": 10706
+      },
+      "deleted_rows": 17,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": "95859dc57c0a33f74150dea2aaf656511f7a7f24d3cde87ef76e11470fec5916",
+      "separate_inode": true
+    },
+    {
+      "batch": "B_1439",
+      "box": 201,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_063913_606560/imu_camera/imu_camera_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box201/imu_camera/imu_camera_0.db3",
+      "source_sha256": "82304165e0993f4c5bf7a333bd87c08fe8bc6ec17f620f8bf42f8da405e8d263",
+      "copy_sha256": "82304165e0993f4c5bf7a333bd87c08fe8bc6ec17f620f8bf42f8da405e8d263",
+      "before_counts": {
+        "/imu/raw": 4875496
+      },
+      "after_counts": {
+        "/imu/raw": 4875496
+      },
+      "deleted_rows": 0,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": null,
+      "separate_inode": true
+    },
+    {
+      "batch": "B_1439",
+      "box": 201,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_063913_606560/uwb_gnss/uwb_gnss_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box201/uwb_gnss/uwb_gnss_0.db3",
+      "source_sha256": "5bc1c621e605aad57a226893287b68bb3740a8c390f199c687607e3495ef0507",
+      "copy_sha256": "3dfe0000c040606623b8c1f9f77068e1f87a27e2b836e2e934dbbf5206f228dd",
+      "before_counts": {
+        "/uwb/range": 169722,
+        "/gnss/fix": 15258
+      },
+      "after_counts": {
+        "/uwb/range": 169716,
+        "/gnss/fix": 15258
+      },
+      "deleted_rows": 6,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": "dbe9351464ddfc82107b2994d84b298acf18e7c78c769aa092003914c415d117",
+      "separate_inode": true
+    },
+    {
+      "batch": "B_1439",
+      "box": 202,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_063914_525268/imu_camera/imu_camera_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box202/imu_camera/imu_camera_0.db3",
+      "source_sha256": "f4a7d762d3ebe6a7b540e2ac361309af79bf556154f9aa21a375bb022679f020",
+      "copy_sha256": "f4a7d762d3ebe6a7b540e2ac361309af79bf556154f9aa21a375bb022679f020",
+      "before_counts": {
+        "/imu/raw": 5085407
+      },
+      "after_counts": {
+        "/imu/raw": 5085407
+      },
+      "deleted_rows": 0,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": null,
+      "separate_inode": true
+    },
+    {
+      "batch": "B_1439",
+      "box": 202,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_063914_525268/uwb_gnss/uwb_gnss_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box202/uwb_gnss/uwb_gnss_0.db3",
+      "source_sha256": "9f83c5d246234443de3c63f568b71ecf533ee1e56965896cf41fb79b33c9c40a",
+      "copy_sha256": "9b2d780b15a9c3469a5dfd8638a799b28f9af5fcf8b1305f70e29b926d25988a",
+      "before_counts": {
+        "/uwb/range": 169805,
+        "/gnss/fix": 15259
+      },
+      "after_counts": {
+        "/uwb/range": 169799,
+        "/gnss/fix": 15259
+      },
+      "deleted_rows": 6,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": "1c5dfbd4b9e22697c0710980c8dca68f76d69a438b96b1d81ada68d90f66e7af",
+      "separate_inode": true
+    },
+    {
+      "batch": "B_1439",
+      "box": 203,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_063914_698110/imu_camera/imu_camera_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box203/imu_camera/imu_camera_0.db3",
+      "source_sha256": "960c70656b00383e58fee8bdf77b87de30ca6c4f00c85798ad7c2f43abf5dafe",
+      "copy_sha256": "960c70656b00383e58fee8bdf77b87de30ca6c4f00c85798ad7c2f43abf5dafe",
+      "before_counts": {
+        "/imu/raw": 5085172
+      },
+      "after_counts": {
+        "/imu/raw": 5085172
+      },
+      "deleted_rows": 0,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": null,
+      "separate_inode": true
+    },
+    {
+      "batch": "B_1439",
+      "box": 203,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_063914_698110/uwb_gnss/uwb_gnss_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box203/uwb_gnss/uwb_gnss_0.db3",
+      "source_sha256": "72f6f806aae7fe56215e7fd090e2843f48f7414d1c15db970769c8cf8c11d872",
+      "copy_sha256": "72f6f806aae7fe56215e7fd090e2843f48f7414d1c15db970769c8cf8c11d872",
+      "before_counts": {
+        "/uwb/range": 0,
+        "/gnss/fix": 5086
+      },
+      "after_counts": {
+        "/uwb/range": 0,
+        "/gnss/fix": 5086
+      },
+      "deleted_rows": 0,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": "60aef4d420bcca5ec11f6908db9a7f44344559f1c644de0c6860b7908dfe4ac2",
+      "separate_inode": true
+    },
+    {
+      "batch": "C_1612",
+      "box": 201,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_081210_641238/imu_camera/imu_camera_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box201/imu_camera/imu_camera_0.db3",
+      "source_sha256": "6158fb99448ea27ef241083c9a5b075173704704e9ac4c28d8cfa919e07d7107",
+      "copy_sha256": "6158fb99448ea27ef241083c9a5b075173704704e9ac4c28d8cfa919e07d7107",
+      "before_counts": {
+        "/imu/raw": 4678438
+      },
+      "after_counts": {
+        "/imu/raw": 4678438
+      },
+      "deleted_rows": 0,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": null,
+      "separate_inode": true
+    },
+    {
+      "batch": "C_1612",
+      "box": 201,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_081210_641238/uwb_gnss/uwb_gnss_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box201/uwb_gnss/uwb_gnss_0.db3",
+      "source_sha256": "572dceecedf4fd80e21def2be72d9591382de4ff9858049a2e830d6bb36a8645",
+      "copy_sha256": "89ed5aad3902408138375bfdf7873c4e89a8d952755a13df716610008346e377",
+      "before_counts": {
+        "/uwb/range": 139765,
+        "/gnss/fix": 14034
+      },
+      "after_counts": {
+        "/uwb/range": 139752,
+        "/gnss/fix": 14034
+      },
+      "deleted_rows": 13,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": "40d0980888449d5029089ef8060888ec2eb79148eedb4e5f7ded9b6c02922757",
+      "separate_inode": true
+    },
+    {
+      "batch": "C_1612",
+      "box": 202,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_081211_089678/imu_camera/imu_camera_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box202/imu_camera/imu_camera_0.db3",
+      "source_sha256": "7a54372efa77e9271c28381154f8f767616b1685929ce2f49e13a86a00677cc0",
+      "copy_sha256": "7a54372efa77e9271c28381154f8f767616b1685929ce2f49e13a86a00677cc0",
+      "before_counts": {
+        "/imu/raw": 4479249
+      },
+      "after_counts": {
+        "/imu/raw": 4479249
+      },
+      "deleted_rows": 0,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": null,
+      "separate_inode": true
+    },
+    {
+      "batch": "C_1612",
+      "box": 202,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_081211_089678/uwb_gnss/uwb_gnss_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box202/uwb_gnss/uwb_gnss_0.db3",
+      "source_sha256": "38edd34d8755b82b307ddf85142ef7878abfe8d8cf2727a4a5e8378bd3c4fb19",
+      "copy_sha256": "b3e32eb2e6385b0a98460783658de24bdea1fea950e4c698cbac2acb6ae266a0",
+      "before_counts": {
+        "/uwb/range": 135037,
+        "/gnss/fix": 13437
+      },
+      "after_counts": {
+        "/uwb/range": 135024,
+        "/gnss/fix": 13437
+      },
+      "deleted_rows": 13,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": "43cc29c834ae5a08d1c842a6d201f4cd3c6e40545061673b81906045ca618495",
+      "separate_inode": true
+    },
+    {
+      "batch": "C_1612",
+      "box": 203,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_081211_894779/imu_camera/imu_camera_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box203/imu_camera/imu_camera_0.db3",
+      "source_sha256": "d804f909459a8675d14e8914a1c2f5bf756089f9dbd14faad412786ab824e6cc",
+      "copy_sha256": "d804f909459a8675d14e8914a1c2f5bf756089f9dbd14faad412786ab824e6cc",
+      "before_counts": {
+        "/imu/raw": 4568088
+      },
+      "after_counts": {
+        "/imu/raw": 4568088
+      },
+      "deleted_rows": 0,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": null,
+      "separate_inode": true
+    },
+    {
+      "batch": "C_1612",
+      "box": 203,
+      "source_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_081211_894779/uwb_gnss/uwb_gnss_0.db3",
+      "copy_db": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box203/uwb_gnss/uwb_gnss_0.db3",
+      "source_sha256": "0c0639856a6451a5817e154a5ef3dcbb52025b43e26ab37b3986c73da6333cf4",
+      "copy_sha256": "0c0639856a6451a5817e154a5ef3dcbb52025b43e26ab37b3986c73da6333cf4",
+      "before_counts": {
+        "/uwb/range": 0,
+        "/gnss/fix": 4569
+      },
+      "after_counts": {
+        "/uwb/range": 0,
+        "/gnss/fix": 4569
+      },
+      "deleted_rows": 0,
+      "quick_check": "ok",
+      "retained_data_and_order_identical": true,
+      "retained_stream_sha256": "98dd4072811c3afcfc85e4e71b45a7cbbea2f1d4afbe74375de00e771537cc6f",
+      "separate_inode": true
+    }
+  ],
+  "rules": {
+    "UWB_NONFINITE_OR_NONPOSITIVE": "distance is not finite or distance<=0; unusable as a physical range.",
+    "CONFIRMED_65535CM_EVENT": "Only confirmed src2/dst3 rolling15056 Header1796799532094133203 value655.3499755859375; neighboring ranges and GNSS disagree by hundreds of metres. No general100m rejection rule.",
+    "GNSS_INVALID_FIX_OR_POSITION": "status<0 or nonfinite/out-of-domain latitude/longitude/altitude.",
+    "GNSS_COVARIANCE_FLAG_ONLY": "Finite valid position is retained byte-for-byte; nonfinite covariance is flagged and cannot directly supply filter weights.",
+    "IMU_POLICY": "All IMU messages retained, timestamps and raw data unchanged; >5g acceleration or >3rad/s gyro events are descriptive flags only."
+  },
+  "summary_by_batch": {
+    "A_1051": {
+      "UWB_NONFINITE_OR_NONPOSITIVE": 48,
+      "GNSS_INVALID_FIX_OR_POSITION": 3
+    },
+    "B_1439": {
+      "UWB_NONFINITE_OR_NONPOSITIVE": 10,
+      "CONFIRMED_65535CM_EVENT": 2
+    },
+    "C_1612": {
+      "UWB_NONFINITE_OR_NONPOSITIVE": 26
+    }
+  },
+  "deleted_message_instances": 89,
+  "unique_deleted_events": 36,
+  "retained_covariance_flag_instances": 15,
+  "unique_covariance_flag_events": 5
+}

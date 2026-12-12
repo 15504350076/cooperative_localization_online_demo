@@ -1,0 +1,38 @@
+{
+  "processed_minutes": 17.146656633333336,
+  "snapshot_rows": 20575,
+  "status_counts": {
+    "0": 3077,
+    "2": 1124,
+    "3": 16178,
+    "7": 196
+  },
+  "ready_rows": 0,
+  "corrections": 0,
+  "accepted_ranges": 26570,
+  "rejected_ranges": 280,
+  "initial_calibration": [
+    0,
+    0,
+    0
+  ],
+  "local_fault": [
+    0,
+    0,
+    0
+  ],
+  "at_10_minutes": {
+    "201": {
+      "local_inertial_displacement_m": 11718.976375185877,
+      "recorded_gnss_displacement_m": 0.0
+    },
+    "202": {
+      "local_inertial_displacement_m": 822.9625832132634,
+      "recorded_gnss_displacement_m": 0.7018077890237144
+    },
+    "203": {
+      "local_inertial_displacement_m": 16097.763760219228,
+      "recorded_gnss_displacement_m": 0.0
+    }
+  }
+}

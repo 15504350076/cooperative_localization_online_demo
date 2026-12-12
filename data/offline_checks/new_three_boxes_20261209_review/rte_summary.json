@@ -1,0 +1,363 @@
+{
+  "scope": "Six bounded diagnostics (startup60s and static-to-motion150s for each batch); not a full-record RTE run.",
+  "cases": {
+    "A_1051_startup_60s": {
+      "duration_s": 60.0,
+      "rows": 1201,
+      "excluded_probe_rows": 1,
+      "status_counts": {
+        "NO_ESTIMATE": 1201
+      },
+      "ready_rows": 0,
+      "max_corrections": 0,
+      "max_accepted_ranges": 2706,
+      "max_rejected_ranges": 453,
+      "max_active_edges": 3,
+      "locals": {
+        "201": {
+          "first_ready_s": 10.050041,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 201,
+            "0": 1000
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            -1.202119479134323,
+            1.088342659891444
+          ],
+          "max_displacement_from_first_local_m": 1.6216003999982729
+        },
+        "202": {
+          "first_ready_s": 10.050041,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 201,
+            "0": 1000
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            -1.0662788859432784,
+            -0.17952128612492008
+          ],
+          "max_displacement_from_first_local_m": 1.0812845060441838
+        },
+        "203": {
+          "first_ready_s": 10.000041,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 200,
+            "0": 1001
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            1.0175198402844243,
+            -0.23097201902515085
+          ],
+          "max_displacement_from_first_local_m": 1.0434053377978258
+        }
+      },
+      "gnss_matches": 0,
+      "gnss_metrics": null
+    },
+    "A_1051_transition_150s": {
+      "duration_s": 150.0,
+      "rows": 3001,
+      "excluded_probe_rows": 1,
+      "status_counts": {
+        "NO_ESTIMATE": 3001
+      },
+      "ready_rows": 0,
+      "max_corrections": 0,
+      "max_accepted_ranges": 6268,
+      "max_rejected_ranges": 893,
+      "max_active_edges": 3,
+      "locals": {
+        "201": {
+          "first_ready_s": 10.050052,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 201,
+            "0": 2800
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            92.78289016323093,
+            -13.423795367902326
+          ],
+          "max_displacement_from_first_local_m": 93.74892933978977
+        },
+        "202": {
+          "first_ready_s": 10.050052,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 201,
+            "0": 2800
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            95.9980962229664,
+            -6.278730311469314
+          ],
+          "max_displacement_from_first_local_m": 96.2032090947611
+        },
+        "203": {
+          "first_ready_s": 20.050104,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 200,
+            "3": 201,
+            "0": 2600
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            68.1095377199805,
+            20.514053008044833
+          ],
+          "max_displacement_from_first_local_m": 71.13181760502879
+        }
+      },
+      "gnss_matches": 0,
+      "gnss_metrics": null
+    },
+    "B_1439_startup_60s": {
+      "duration_s": 60.0,
+      "rows": 1201,
+      "excluded_probe_rows": 1,
+      "status_counts": {
+        "NO_ESTIMATE": 1201
+      },
+      "ready_rows": 0,
+      "max_corrections": 0,
+      "max_accepted_ranges": 1798,
+      "max_rejected_ranges": 302,
+      "max_active_edges": 3,
+      "locals": {
+        "201": {
+          "first_ready_s": 10.00048,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 200,
+            "0": 1001
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            7.190049737340954,
+            -1.7150247859980425
+          ],
+          "max_displacement_from_first_local_m": 7.39176063208383
+        },
+        "202": {
+          "first_ready_s": 10.00048,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 200,
+            "0": 1001
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            1.834042590328214,
+            0.4433887934197691
+          ],
+          "max_displacement_from_first_local_m": 1.8868772735045765
+        },
+        "203": {
+          "first_ready_s": 10.05048,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 201,
+            "0": 1000
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            1.490008459101319,
+            -0.4458433898068589
+          ],
+          "max_displacement_from_first_local_m": 1.5552842231682342
+        }
+      },
+      "gnss_matches": 0,
+      "gnss_metrics": null
+    },
+    "B_1439_transition_150s": {
+      "duration_s": 150.0,
+      "rows": 3001,
+      "excluded_probe_rows": 1,
+      "status_counts": {
+        "NO_ESTIMATE": 1889,
+        "UNOBSERVABLE": 252,
+        "RESIDUAL_REJECTED": 756,
+        "NOT_CONVERGED": 104
+      },
+      "ready_rows": 0,
+      "max_corrections": 0,
+      "max_accepted_ranges": 4342,
+      "max_rejected_ranges": 368,
+      "max_active_edges": 3,
+      "locals": {
+        "201": {
+          "first_ready_s": 10.000058,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 200,
+            "0": 2801
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            140.22283114337404,
+            -62.77128069920249
+          ],
+          "max_displacement_from_first_local_m": 153.63162452594602
+        },
+        "202": {
+          "first_ready_s": 10.050058,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 201,
+            "0": 2800
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            135.54174128119143,
+            5.094643079271235
+          ],
+          "max_displacement_from_first_local_m": 135.63745637333204
+        },
+        "203": {
+          "first_ready_s": 10.050058,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 201,
+            "0": 2800
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            261.2647622890722,
+            -145.2984621197713
+          ],
+          "max_displacement_from_first_local_m": 298.94969141500945
+        }
+      },
+      "gnss_matches": 0,
+      "gnss_metrics": null
+    },
+    "C_1612_startup_60s": {
+      "duration_s": 60.0,
+      "rows": 1201,
+      "excluded_probe_rows": 1,
+      "status_counts": {
+        "NO_ESTIMATE": 1201
+      },
+      "ready_rows": 0,
+      "max_corrections": 0,
+      "max_accepted_ranges": 1778,
+      "max_rejected_ranges": 306,
+      "max_active_edges": 3,
+      "locals": {
+        "201": {
+          "first_ready_s": 10.00042,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 200,
+            "0": 1001
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            0.1904436571384646,
+            -0.881341787238202
+          ],
+          "max_displacement_from_first_local_m": 0.9016829445412069
+        },
+        "202": {
+          "first_ready_s": 10.00042,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 200,
+            "0": 1001
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            1.8765950064841208,
+            0.2136988663126579
+          ],
+          "max_displacement_from_first_local_m": 1.8887233846766585
+        },
+        "203": {
+          "first_ready_s": 10.05042,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 201,
+            "0": 1000
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            3.786607642797262,
+            -1.5065449384740404
+          ],
+          "max_displacement_from_first_local_m": 4.075300877117213
+        }
+      },
+      "gnss_matches": 0,
+      "gnss_metrics": null
+    },
+    "C_1612_transition_150s": {
+      "duration_s": 150.0,
+      "rows": 3001,
+      "excluded_probe_rows": 1,
+      "status_counts": {
+        "NO_ESTIMATE": 3001
+      },
+      "ready_rows": 0,
+      "max_corrections": 0,
+      "max_accepted_ranges": 1829,
+      "max_rejected_ranges": 2521,
+      "max_active_edges": 1,
+      "locals": {
+        "201": {
+          "first_ready_s": 10.050068,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 201,
+            "0": 2800
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            170.10930247627235,
+            -9.629741663940719
+          ],
+          "max_displacement_from_first_local_m": 170.38165235232893
+        },
+        "202": {
+          "first_ready_s": 10.000068,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 200,
+            "0": 2801
+          },
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            204.97855753595286,
+            -3.26604248531879
+          ],
+          "max_displacement_from_first_local_m": 205.00457576121525
+        },
+        "203": {
+          "first_ready_s": null,
+          "first_fault_s": null,
+          "calibration_counts": {
+            "-1": 201,
+            "3": 2800
+          },
+          "final_calibration": 3,
+          "final_local_xy_m": [
+            0.0,
+            0.0
+          ],
+          "max_displacement_from_first_local_m": null
+        }
+      },
+      "gnss_matches": 0,
+      "gnss_metrics": null
+    }
+  }
+}

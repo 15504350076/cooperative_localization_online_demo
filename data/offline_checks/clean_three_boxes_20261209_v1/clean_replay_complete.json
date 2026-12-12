@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "case": "A_1051_transition_600s_gate1_clean",
+      "exit": 0,
+      "wall_s": 689.5938052958809
+    },
+    {
+      "case": "B_1439_transition_600s_gate1_clean",
+      "exit": 0,
+      "wall_s": 677.3088255790062
+    }
+  ]
+}

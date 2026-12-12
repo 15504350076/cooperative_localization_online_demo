@@ -1,0 +1,46 @@
+203 Livox服务绑定失败与单次重启检查修改说明
+日期：2026年11月27日
+
+依据：用户提供的start_livox.sh及systemctl status PID1060输出。
+仅更新问题记录与待执行步骤；未连接设备，未实际重启服务或修改程序、驱动、网络及授时配置。
+201 PTP故障保留为未解决。
+WorkingDirectory标准字段参考：https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#WorkingDirectory=
+
+具体位置与修改前后内容：
+--- docs/现场待处理问题_持续记录.txt（修改前）
++++ docs/现场待处理问题_持续记录.txt（修改后）
+@@ -43,7 +43,7 @@
+ 原三盒步骤、两盒完整采集步骤继续保留；临时绕开201雷达不等于故障修复。
+ 
+ 203的Livox检查环境与原完整录包环境需核对
+-状态：点云及内置IMU发布者未出现，PID1060对应的日志报雷达初始化失败；具体原因及录包方式待核对。
++状态：已查到livox.service启动日志中的bind failed；当前网络可达，等待单次重启Livox服务后的日志及两路消息验证。
+ 2026年11月27日，用户在203读取PID1060：ROS_LOCALHOST_ONLY=0；
+ 实际加载/opt/ros/humble/lib/librmw_fastrtps_cpp.so；未显式设置ROS_DOMAIN_ID。
+ 随后使用localhost=1并unset RMW检查，两路都显示未发现话题。
+@@ -71,9 +71,22 @@
+ 邻居项为192.168.1.177 dev eth0 lladdr ec:72:f7:4f:35:04 REACHABLE；
+ 该MAC属于本次查到的192.168.1.177邻居设备，不是203盒接入网口MAC。
+ 当前基本网络连通，点云与内置IMU话题仍未复核出数。
+-下一步在203只读查看start_livox.sh及当前Livox进程所属服务，确认其自启动与输出方式，
+-再确定只重启现有Livox驱动一次的操作；不重启或修改PTP，不额外拉起一份驱动。
+-驱动开机时网口尚未就绪是待验证的原因之一，不能因现在ping通就认定根因或已恢复。
++本轮自启动信息已查清：
++驱动由/etc/systemd/system/livox.service管理，服务已启用，当前active (running)。
++Main PID 784为start_livox.sh，子进程986为ros2 launch，1060为驱动节点；这是同一服务的进程链。
++start_livox.sh仅加载ROS与livox_ws环境，再运行ros2 launch livox_ros_driver2 msg_MID360s_launch.py。
++服务日志显示：successfully parse base config, counts: 1，随后bind failed，
++再出现Failed to init livox lidar sdk.与Init lds lidar fail!。
++已定位到初始化期间的网络绑定失败；日志未给出失败的具体地址、端口或系统错误码，根因仍待验证。
++同时存在WorkDirectory字段不识别的警告；标准字段为WorkingDirectory。
++该拼写问题记录反馈上交处理，目前没有依据将其直接认定为bind failed的原因。
++下一步在203未录包时执行一次sudo systemctl restart livox.service，等5秒，
++再读sudo journalctl -u livox.service -b -n 50 --no-pager，重点查看最后一次启动后的日志。
++检查终端加载ROS和livox_ws，使用域0、ROS_LOCALHOST_ONLY=0、rmw_fastrtps_cpp，
++分别用带超时的ros2 topic echo检查/livox/lidar和/livox/imu的header。
++以上为提供给用户的待执行步骤，尚未收到重启结果；不能提前记为已恢复。
++本操作只指定重启Livox服务，不操作PTP、不修改服务配置，也不手工再拉起启动脚本。
++驱动开机时网口尚未就绪仍是待验证原因之一，不能因现在ping通就认定根因或已恢复。
+ 保留设备方的Mid360s配置格式，不擅自改为其他型号示例的格式；不改网络或PTP配置。
+ 官方驱动参考：https://github.com/Livox-SDK/livox_ros_driver2/blob/master/src/lds_lidar.cpp
+ 官方初始化失败后的节点行为参考：https://github.com/Livox-SDK/livox_ros_driver2/blob/master/src/livox_ros_driver2.cpp

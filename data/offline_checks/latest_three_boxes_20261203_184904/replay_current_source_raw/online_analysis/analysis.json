@@ -1,0 +1,511 @@
+{
+  "topics": {
+    "/uwb/range": 32132,
+    "/cooperative_localization/poses_2d": 4984
+  },
+  "uwb": {
+    "receive_time": {
+      "count": 32132,
+      "start_ns": 1796295600942626630,
+      "end_ns": 1796296200239974101,
+      "duration_s": 599.297347471,
+      "backward_count": 0,
+      "duplicate_count": 0,
+      "period_ms": {
+        "count": 32131,
+        "min": 0.002886,
+        "max": 372.409604,
+        "mean": 18.651686765771373,
+        "median": 7.520039,
+        "std": 26.405020898923496
+      }
+    },
+    "header_time": {
+      "count": 32132,
+      "start_ns": 1796202306626331041,
+      "end_ns": 1796202906023545040,
+      "duration_s": 599.397213999,
+      "backward_count": 4259,
+      "duplicate_count": 0,
+      "period_ms": {
+        "count": 27872,
+        "min": 0.000418,
+        "max": 901.944845,
+        "mean": 21.922429690764925,
+        "median": 0.467565,
+        "std": 41.44127267993553
+      }
+    },
+    "receive_rate_hz": 53.614453886023284,
+    "receive_minus_header_ms": {
+      "count": 32132,
+      "min": 93294215.252306,
+      "max": 93295618.00272,
+      "mean": 93294231.69139902,
+      "median": 93294229.24783,
+      "std": 23.826996668592408
+    },
+    "directed_counts": {
+      "1->2": 5284,
+      "1->3": 5229,
+      "3->1": 5393,
+      "3->2": 5465,
+      "2->3": 5425,
+      "2->1": 5336
+    },
+    "directed_streams": {
+      "1->2": {
+        "count": 5284,
+        "receive_rate_hz": 8.815323515603653,
+        "receive_time": {
+          "count": 5284,
+          "start_ns": 1796295600942626630,
+          "end_ns": 1796296200239974101,
+          "duration_s": 599.297347471,
+          "backward_count": 0,
+          "duplicate_count": 0,
+          "period_ms": {
+            "count": 5283,
+            "min": 0.017422,
+            "max": 601.736192,
+            "mean": 113.43883162426653,
+            "median": 100.290314,
+            "std": 41.68637788469142
+          }
+        },
+        "header_time": {
+          "count": 5284,
+          "start_ns": 1796202306626331041,
+          "end_ns": 1796202906023545040,
+          "duration_s": 599.397213999,
+          "backward_count": 0,
+          "duplicate_count": 0,
+          "period_ms": {
+            "count": 5283,
+            "min": 0.130376,
+            "max": 602.15684,
+            "mean": 113.45773499886428,
+            "median": 100.209684,
+            "std": 41.51894517796645
+          }
+        },
+        "receive_minus_header_ms": {
+          "count": 5284,
+          "min": 93294215.359788,
+          "max": 93294490.62038,
+          "mean": 93294216.269415,
+          "median": 93294216.1400275,
+          "std": 4.046451746430247
+        }
+      },
+      "1->3": {
+        "count": 5229,
+        "receive_rate_hz": 8.726457185241793,
+        "receive_time": {
+          "count": 5229,
+          "start_ns": 1796295600942822740,
+          "end_ns": 1796296200040473599,
+          "duration_s": 599.097650859,
+          "backward_count": 0,
+          "duplicate_count": 0,
+          "period_ms": {
+            "count": 5228,
+            "min": 0.017534,
+            "max": 801.979055,
+            "mean": 114.59404186285387,
+            "median": 100.31116349999999,
+            "std": 43.9722634001229
+          }
+        },
+        "header_time": {
+          "count": 5229,
+          "start_ns": 1796202306626498167,
+          "end_ns": 1796202905824064276,
+          "duration_s": 599.197566109,
+          "backward_count": 0,
+          "duplicate_count": 0,
+          "period_ms": {
+            "count": 5228,
+            "min": 0.137084,
+            "max": 801.715435,
+            "mean": 114.61315342559296,
+            "median": 100.22107550000001,
+            "std": 43.949261666364755
+          }
+        },
+        "receive_minus_header_ms": {
+          "count": 5229,
+          "min": 93294215.252306,
+          "max": 93294316.324573,
+          "mean": 93294216.14188382,
+          "median": 93294216.065245,
+          "std": 1.4851555229802094
+        }
+      },
+      "2->1": {
+        "count": 5336,
+        "receive_rate_hz": 9.216049575377413,
+        "receive_time": {
+          "count": 5336,
+          "start_ns": 1796295621283394917,
+          "end_ns": 1796296200164829567,
+          "duration_s": 578.88143465,
+          "backward_count": 0,
+          "duplicate_count": 0,
+          "period_ms": {
+            "count": 5335,
+            "min": 0.003116,
+            "max": 1420.092014,
+            "mean": 108.50636075913776,
+            "median": 104.944318,
+            "std": 42.53931287224628
+          }
+        },
+        "header_time": {
+          "count": 5336,
+          "start_ns": 1796202326166159041,
+          "end_ns": 1796202905924900797,
+          "duration_s": 579.758741756,
+          "backward_count": 0,
+          "duplicate_count": 0,
+          "period_ms": {
+            "count": 5335,
+            "min": 0.203002,
+            "max": 700.642647,
+            "mean": 108.67080445285848,
+            "median": 100.209087,
+            "std": 34.02086504815337
+          }
+        },
+        "receive_minus_header_ms": {
+          "count": 5336,
+          "min": 93294223.466141,
+          "max": 93295159.818392,
+          "mean": 93294243.75566044,
+          "median": 93294241.7231535,
+          "std": 29.50015056902445
+        }
+      },
+      "2->3": {
+        "count": 5425,
+        "receive_rate_hz": 9.369793420169952,
+        "receive_time": {
+          "count": 5425,
+          "start_ns": 1796295621283350116,
+          "end_ns": 1796296200164842671,
+          "duration_s": 578.881492555,
+          "backward_count": 0,
+          "duplicate_count": 0,
+          "period_ms": {
+            "count": 5424,
+            "min": 0.004178,
+            "max": 884.188157,
+            "mean": 106.72593889288348,
+            "median": 104.914987,
+            "std": 37.581373373282965
+          }
+        },
+        "header_time": {
+          "count": 5425,
+          "start_ns": 1796202325665347396,
+          "end_ns": 1796202905925148133,
+          "duration_s": 580.259800737,
+          "backward_count": 0,
+          "duplicate_count": 0,
+          "period_ms": {
+            "count": 5424,
+            "min": 0.346211,
+            "max": 902.081167,
+            "mean": 106.98005175829645,
+            "median": 100.214962,
+            "std": 30.648018700773733
+          }
+        },
+        "receive_minus_header_ms": {
+          "count": 5425,
+          "min": 93294223.404704,
+          "max": 93295618.00272,
+          "mean": 93294245.87381549,
+          "median": 93294243.147101,
+          "std": 39.11086381395889
+        }
+      },
+      "3->1": {
+        "count": 5393,
+        "receive_rate_hz": 9.004101511631202,
+        "receive_time": {
+          "count": 5393,
+          "start_ns": 1796295601315294431,
+          "end_ns": 1796296200153500890,
+          "duration_s": 598.838206459,
+          "backward_count": 0,
+          "duplicate_count": 0,
+          "period_ms": {
+            "count": 5392,
+            "min": 0.038807,
+            "max": 500.742126,
+            "mean": 111.0604982305267,
+            "median": 100.99544499999999,
+            "std": 37.94221870166459
+          }
+        },
+        "header_time": {
+          "count": 5393,
+          "start_ns": 1796202307028621778,
+          "end_ns": 1796202905925497406,
+          "duration_s": 598.896875628,
+          "backward_count": 0,
+          "duplicate_count": 0,
+          "period_ms": {
+            "count": 5392,
+            "min": 3.433211,
+            "max": 501.146498,
+            "mean": 111.0713790111276,
+            "median": 100.220967,
+            "std": 36.85802067854319
+          }
+        },
+        "receive_minus_header_ms": {
+          "count": 5393,
+          "min": 93294223.113395,
+          "max": 93294364.30042,
+          "mean": 93294233.09903528,
+          "median": 93294230.65393,
+          "std": 8.40776327328014
+        }
+      },
+      "3->2": {
+        "count": 5465,
+        "receive_rate_hz": 9.124301264381733,
+        "receive_time": {
+          "count": 5465,
+          "start_ns": 1796295601315319147,
+          "end_ns": 1796296200155695158,
+          "duration_s": 598.840376011,
+          "backward_count": 0,
+          "duplicate_count": 0,
+          "period_ms": {
+            "count": 5464,
+            "min": 0.013646,
+            "max": 431.094094,
+            "mean": 109.5974333841508,
+            "median": 100.876009,
+            "std": 33.930498004663455
+          }
+        },
+        "header_time": {
+          "count": 5465,
+          "start_ns": 1796202307029049945,
+          "end_ns": 1796202905925677365,
+          "duration_s": 598.89662742,
+          "backward_count": 0,
+          "duplicate_count": 0,
+          "period_ms": {
+            "count": 5464,
+            "min": 2.702002,
+            "max": 400.891079,
+            "mean": 109.60772829795023,
+            "median": 100.231029,
+            "std": 31.947743730605584
+          }
+        },
+        "receive_minus_header_ms": {
+          "count": 5465,
+          "min": 93294223.120973,
+          "max": 93294364.160267,
+          "mean": 93294234.23344624,
+          "median": 93294231.971849,
+          "std": 8.424892815122085
+        }
+      }
+    },
+    "edge_counts": {
+      "1-2": 10620,
+      "1-3": 10622,
+      "2-3": 10890
+    },
+    "distance_m": {
+      "1-2": {
+        "count": 10620,
+        "min": 4.53000020980835,
+        "max": 7.380000114440918,
+        "mean": 4.738934093006587,
+        "median": 4.739999771118164,
+        "std": 0.09071799845241803
+      },
+      "1-3": {
+        "count": 10622,
+        "min": 2.9200000762939453,
+        "max": 3.569999933242798,
+        "mean": 3.1504434040543994,
+        "median": 3.140000104904175,
+        "std": 0.08661153468008825
+      },
+      "2-3": {
+        "count": 10890,
+        "min": 0.0,
+        "max": 3.359999895095825,
+        "mean": 2.9882938597594193,
+        "median": 2.9800000190734863,
+        "std": 0.05727846065295975
+      }
+    },
+    "invalid_distance_count": 2,
+    "unique_header_epoch_count": 32132,
+    "edge_count_per_epoch": {
+      "1": 32132
+    },
+    "complete_three_edge_epoch_count": 0
+  },
+  "poses": {
+    "receive_time": {
+      "count": 4984,
+      "start_ns": 1796295601619220039,
+      "end_ns": 1796296200155988339,
+      "duration_s": 598.5367683,
+      "backward_count": 0,
+      "duplicate_count": 0,
+      "period_ms": {
+        "count": 4983,
+        "min": 41.02888,
+        "max": 699.516344,
+        "mean": 120.11574720048164,
+        "median": 101.634014,
+        "std": 51.75349079307562
+      }
+    },
+    "header_time": {
+      "count": 4984,
+      "start_ns": 1796202307327707180,
+      "end_ns": 1796202905923274989,
+      "duration_s": 598.595567809,
+      "backward_count": 0,
+      "duplicate_count": 0,
+      "period_ms": {
+        "count": 4983,
+        "min": 97.563181,
+        "max": 701.515771,
+        "mean": 120.12754722235601,
+        "median": 100.21588,
+        "std": 51.05210125149628
+      }
+    },
+    "receive_rate_hz": 8.325303078962076,
+    "receive_minus_header_ms": {
+      "count": 4984,
+      "min": 93294226.024494,
+      "max": 93294294.100573,
+      "mean": 93294234.73062631,
+      "median": 93294232.6059965,
+      "std": 6.981495627717282
+    },
+    "frame_ids": [
+      "coop_ref_1_relative"
+    ],
+    "reference_node_ids": [
+      1
+    ],
+    "position_valid_frame_count": 4983,
+    "position_invalid_frame_count": 1,
+    "position_valid_ratio": 0.9997993579454254,
+    "yaw_valid_frame_count": 0,
+    "vehicles": {
+      "1": {
+        "x_m": {
+          "count": 4983,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0
+        },
+        "y_m": {
+          "count": 4983,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0
+        },
+        "yaw_rad": {
+          "count": 4984,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0
+        },
+        "position_valid_count": 4983,
+        "position_invalid_count": 1,
+        "yaw_valid_count": 0
+      },
+      "2": {
+        "x_m": {
+          "count": 4983,
+          "min": 4.53000020980835,
+          "max": 5.010000228881836,
+          "mean": 4.738895251620326,
+          "median": 4.739999771118164,
+          "std": 0.0851513044984635
+        },
+        "y_m": {
+          "count": 4983,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0
+        },
+        "yaw_rad": {
+          "count": 4984,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0
+        },
+        "position_valid_count": 4983,
+        "position_invalid_count": 1,
+        "yaw_valid_count": 0
+      },
+      "3": {
+        "x_m": {
+          "count": 4983,
+          "min": 2.246107673635245,
+          "max": 2.7964133283034105,
+          "mean": 2.475410909251296,
+          "median": 2.472729879674484,
+          "std": 0.07521982839024968
+        },
+        "y_m": {
+          "count": 4983,
+          "min": 1.6204587948331652,
+          "max": 2.2409912388947104,
+          "mean": 1.9484137278696014,
+          "median": 1.9470072511018304,
+          "std": 0.09310021681278088
+        },
+        "yaw_rad": {
+          "count": 4984,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0
+        },
+        "position_valid_count": 4983,
+        "position_invalid_count": 1,
+        "yaw_valid_count": 0
+      }
+    },
+    "output_to_input_message_ratio": 0.1551101705464957,
+    "output_header_epoch_count": 4984,
+    "matched_complete_input_epoch_count": 0,
+    "output_epoch_without_recorded_complete_input_count": 4984,
+    "complete_input_epoch_without_output_count": 0
+  },
+  "interpretation": {
+    "output_input_ratio_is_not_acceptance_ratio": true,
+    "receive_minus_header_is_clock_diagnostic_not_network_delay": true
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "started_unix": 1796295475.9343734,
+  "commands": [
+    {
+      "command": [
+        "cmake",
+        "-S",
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo",
+        "-B",
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/native_build",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DBUILD_TESTING=OFF",
+        "-DCMAKE_INSTALL_LIBDIR=lib",
+        "-DCMAKE_INSTALL_PREFIX=/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/sdk"
+      ],
+      "exit": 0
+    },
+    {
+      "command": [
+        "cmake",
+        "--build",
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/native_build",
+        "-j",
+        "4"
+      ],
+      "exit": 0
+    },
+    {
+      "command": [
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/native_build/zju_coop_self_check"
+      ],
+      "exit": 0
+    },
+    {
+      "command": [
+        "cmake",
+        "--install",
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/native_build"
+      ],
+      "exit": 0
+    },
+    {
+      "command": [
+        "colcon",
+        "--log-base",
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/colcon_log",
+        "build",
+        "--base-paths",
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/ros2/zju_coop_ros2",
+        "--build-base",
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/ros_build",
+        "--install-base",
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/ros_install",
+        "--packages-select",
+        "zju_coop_ros2",
+        "--executor",
+        "sequential",
+        "--cmake-args",
+        "-DZJU_COOP_SDK_ROOT=/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/sdk",
+        "-DBUILD_TESTING=OFF",
+        "-DCMAKE_BUILD_TYPE=Release"
+      ],
+      "exit": 0
+    }
+  ],
+  "source_hashes": {
+    "CMakeLists.txt": "8f2c542587415b0bddf054ac84b2604022d3a7f4307a019d5a65bb8b30eea235",
+    "include/zju_coop/c_api.h": "0451ff61bc9624316b8affa6ff98b9b04c024dc491def030c7655c1ca781a2a1",
+    "ros2/zju_coop_ros2/src/cooperative_fusion_node.cpp": "a32d7a0a1554aa6516ab6ebaea4ad9af75d12ca7265fcaf3cd4308399f9e31f3",
+    "ros2/zju_coop_ros2/CMakeLists.txt": "4fe2e3931df0eba88ee03278a010625a6914b228d84bafafb6f553fc4d8d226b",
+    "ros2/zju_coop_bringup/config/fusion.yaml": "7b8fe2dded7f99ca655ee3a5f006642de5062ccbba0f944272ded13e75f87ecd"
+  }
+}

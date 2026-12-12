@@ -1,0 +1,3 @@
+invalid argument
+Command exited with non-zero status 1
+elapsed=251.60 sec maxRSS=5104 KB

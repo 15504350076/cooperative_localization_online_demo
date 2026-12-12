@@ -1,0 +1,186 @@
+{
+  "imu_axes": "FLU = diag(1,-1,-1) times recorded FRD",
+  "orientation_input": "not read or used",
+  "imu": {
+    "201": {
+      "raw_count": 597680,
+      "first_ns": 1796202306484437000,
+      "last_ns": 1796202906028792000,
+      "common_raw_count": 596701,
+      "calibration_samples": 9991,
+      "derived_200hz_count": 119712,
+      "derived_rate_hz": 200.00155442228564
+    },
+    "202": {
+      "raw_count": 577209,
+      "first_ns": 1796202306612491000,
+      "last_ns": 1796202906290595000,
+      "common_raw_count": 576122,
+      "calibration_samples": 9437,
+      "derived_200hz_count": 119711,
+      "derived_rate_hz": 199.99963378230953
+    },
+    "203": {
+      "raw_count": 599451,
+      "first_ns": 1796202305673679000,
+      "last_ns": 1796202905168313000,
+      "common_raw_count": 598512,
+      "calibration_samples": 10000,
+      "derived_200hz_count": 119712,
+      "derived_rate_hz": 200.0011263857073
+    }
+  },
+  "common_start_ns": 1796202306612491000,
+  "calibration_end_ns": 1796202316612491000,
+  "common_end_ns": 1796202905168313000,
+  "calibration_duration_s": 10,
+  "uwb_seed": {
+    "source": "reference201 raw ranges during first common 10 seconds, positive values, no GNSS",
+    "distances_m": [
+      4.75,
+      3.140000104904175,
+      2.9800000190734863
+    ],
+    "position_m": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        4.75,
+        0.0,
+        0.0
+      ],
+      [
+        2.478073741591605,
+        1.9284063861210405,
+        0.0
+      ]
+    ],
+    "counts": {
+      "(1, 2)": 85,
+      "(1, 3)": 178,
+      "(2, 3)": 91
+    }
+  },
+  "resampling": "5 ms bins, interval-weighted rate means, timestamp of last original sample in bin. This preserves first-order rate integrals over the bins, not full coning/sculling preintegration.",
+  "event_order": "SDK experiment uses measurement-time ordering. Original received times remain in the raw input binary; this run models zero transport delay and does not test ROS/DDS.",
+  "input_files": [
+    {
+      "path": "inputs/imu_201_raw.bin",
+      "bytes": 38188864,
+      "sha256": "b6bdb44bba8d3841dc019d20a89843e8559950f29c999ff9c7802b43f1c38b64"
+    },
+    {
+      "path": "inputs/initialization.txt",
+      "bytes": 121,
+      "sha256": "191d8f45db37dddfd3feaf65d01e37124fe32500da4030efeb8ded2da8bd4473"
+    },
+    {
+      "path": "inputs/imu_202_calibration.bin",
+      "bytes": 603968,
+      "sha256": "61c6dc027a46cfc17ddf4dab3668165355d00a02f596dca3dd51c620b98571a1"
+    },
+    {
+      "path": "inputs/imu_203_200hz.bin",
+      "bytes": 7661568,
+      "sha256": "7792d58cc0b59e0954e64e09eba28a680810f3e20d87e5870e085162bd58bdf6"
+    },
+    {
+      "path": "inputs/ranges.bin",
+      "bytes": 1285280,
+      "sha256": "a26c3549207a1895e78b5c289310319a96c01e3e66e51623c780af9e95f4ff14"
+    },
+    {
+      "path": "inputs/imu_203_raw.bin",
+      "bytes": 38304768,
+      "sha256": "d239805827c2c84a50bc67c20ed399146b6765e2c3ecfd01bb97979746a0615b"
+    },
+    {
+      "path": "inputs/imu_203_calibration.bin",
+      "bytes": 640000,
+      "sha256": "b2fee30a47500e9b525d7cce2ae49d54e3a80fb389c7c5112ccd713571068127"
+    },
+    {
+      "path": "inputs/imu_201_200hz.bin",
+      "bytes": 7661568,
+      "sha256": "0a49ad213193c17f9df6cf2d56f854deeb724352d21279e8f915f2a9644d6edd"
+    },
+    {
+      "path": "inputs/imu_201_calibration.bin",
+      "bytes": 639424,
+      "sha256": "a691046600c498493ff5897852c861aee662b4ca551c4832af09bfba2346a9e4"
+    },
+    {
+      "path": "inputs/imu_202_raw.bin",
+      "bytes": 36871808,
+      "sha256": "99001b373577eca81da1fe47f90e451742c41dbc4fccc88b95e2f6e5abac3c70"
+    },
+    {
+      "path": "inputs/imu_202_200hz.bin",
+      "bytes": 7661504,
+      "sha256": "7671d31236f179300a31fa0e09281f0bb4aa43cf795ddfa002c13f4d351cdcb1"
+    }
+  ],
+  "elapsed_s": 11.943065404891968,
+  "aligned200": {
+    "method": "piecewise-linear integration over identical 5 ms windows; averaged gyro/specific-force rates at common window endpoints",
+    "equivalence_limit": "preserves the integrated rate per bin; does not include full coning/sculling preintegration",
+    "packet_receive_policy": "SDK experiments set receive_timestamp_ns equal to the derived measurement time (ideal zero transport delay), excluding transport/QoS from this estimator-only test",
+    "boxes": {
+      "201": {
+        "count": 119711,
+        "first_ns": 1796202306617491000,
+        "last_ns": 1796202905167491000,
+        "integral_sum_roundoff": {
+          "gyro_0": 0.0,
+          "gyro_1": 0.0,
+          "gyro_2": 0.0,
+          "accel_0": 0.0,
+          "accel_1": 0.0,
+          "accel_2": 0.0
+        },
+        "sha256": "817fddc6cd585d603e488f1f26a6ba789e376a717734de8b4e42c85a1dd03655"
+      },
+      "202": {
+        "count": 119711,
+        "first_ns": 1796202306617491000,
+        "last_ns": 1796202905167491000,
+        "integral_sum_roundoff": {
+          "gyro_0": 0.0,
+          "gyro_1": 0.0,
+          "gyro_2": 0.0,
+          "accel_0": 0.0,
+          "accel_1": 0.0,
+          "accel_2": 0.0
+        },
+        "sha256": "e2e7dfd333d4cfb343f9b3d71d2d108607649a1a1aa5df6bbbc948e15f77127a"
+      },
+      "203": {
+        "count": 119711,
+        "first_ns": 1796202306617491000,
+        "last_ns": 1796202905167491000,
+        "integral_sum_roundoff": {
+          "gyro_0": 0.0,
+          "gyro_1": 0.0,
+          "gyro_2": 0.0,
+          "accel_0": 0.0,
+          "accel_1": 0.0,
+          "accel_2": 0.0
+        },
+        "sha256": "6db8ded320c755104b823a761f3f561464a8a50a4c8e0bb6a749645bd60f3088"
+      }
+    }
+  },
+  "geometry_assumptions": {
+    "all_initial_node_z_m": 0,
+    "uwb_to_imu_lever_arm_m": [
+      0,
+      0,
+      0
+    ],
+    "measured_global_yaw_available": false,
+    "scope": "unmeasured conditional experiment assumptions, not device calibration"
+  }
+}

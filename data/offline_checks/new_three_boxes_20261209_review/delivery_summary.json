@@ -1,0 +1,8 @@
+{
+  "manifest_files": 175,
+  "zip_entries": 176,
+  "zip_bytes": 71256096,
+  "zip_sha256": "7f0464aeda896006147659fc306f2339f6563d769de4c5816efe38c7e3da9da9",
+  "total_main_imu": 39478149,
+  "total_own_gnss": 39693
+}

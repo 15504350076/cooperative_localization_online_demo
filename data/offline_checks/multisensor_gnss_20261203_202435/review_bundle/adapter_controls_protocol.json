@@ -1,0 +1,56 @@
+{
+  "ideal_control": {
+    "201": {
+      "gyro": [
+        0.00039560002920180636,
+        0.0016422980948451614,
+        -0.00035864651327187927
+      ],
+      "specific_force": [
+        0.19448674859070517,
+        0.28850855884124765,
+        9.800475597571678
+      ]
+    },
+    "202": {
+      "gyro": [
+        -0.0005664170892349432,
+        0.00013033792253822722,
+        8.235385181549618e-05
+      ],
+      "specific_force": [
+        -0.11523943485042518,
+        -0.4616668594395323,
+        9.795099172854279
+      ]
+    },
+    "203": {
+      "gyro": [
+        0.0011552934270459116,
+        0.0014716354433643476,
+        -0.0002751675184318158
+      ],
+      "specific_force": [
+        0.08630990844531111,
+        0.125057749068089,
+        9.805472726064878
+      ]
+    }
+  },
+  "jobs": [
+    {
+      "name": "raw_30s",
+      "pid": 4150401
+    },
+    {
+      "name": "ideal_30s",
+      "pid": 4150402
+    }
+  ],
+  "scope": "synthetic stationary input is an adapter smoke test only; never counted as recorded field performance",
+  "constant_range_control": {
+    "definition": "same event times, ranges set to exact distances of initial UWB seed; ideal stationary IMU only",
+    "result_path": "ideal_constant_range_control/fusion_aligned200_nominal_30s",
+    "purpose": "adapter and zero-innovation smoke check, not field performance"
+  }
+}

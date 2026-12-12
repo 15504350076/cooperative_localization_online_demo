@@ -1,0 +1,8 @@
+{
+  "manifest_files": 137,
+  "zip_bytes": 64531797,
+  "zip_sha256": "c91de027ed16c8f759283f51537868842ba1d4eb07103cd24de1349f7df551e7",
+  "copy_root": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1",
+  "deleted_instances": 89,
+  "unique_deleted_events": 36
+}

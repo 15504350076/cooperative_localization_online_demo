@@ -1,0 +1,283 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>三盒传感器采集全流程：检查、录包与收包</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#202c36;background:#f2f5f7;font:17px/1.8 "Microsoft YaHei",sans-serif}header{padding:24px 5%;background:#214964;color:white}header h1{margin:0;font-size:28px}header p{margin:8px 0 0}.layout{max-width:1500px;margin:auto;display:grid;grid-template-columns:245px minmax(0,1fr);gap:28px;padding:24px}nav{align-self:start;position:sticky;top:16px;background:white;padding:16px;border:1px solid #d5dfe6;border-radius:8px;max-height:94vh;overflow:auto}nav a{display:block;font-size:15px;padding:7px 0;line-height:1.5}main{min-width:0;background:white;padding:20px 30px;border:1px solid #d5dfe6;border-radius:8px}main>h1{display:none}h2{font-size:24px;border-bottom:2px solid #99b8ca;padding:12px 0 8px;margin:32px 0 16px;scroll-margin-top:20px}h3{font-size:20px;margin-top:24px;color:#214964}h4{font-size:18px}a{color:#126080}p{margin:12px 0}code{font:15px/1.65 Consolas,monospace;background:#edf2f5;padding:1px 4px}pre{overflow:auto;background:#172d3b;color:#f2f6f9;padding:18px;border-radius:6px}pre code{background:none;color:inherit;padding:0}table{border-collapse:collapse;width:100%;font-size:15px}th,td{border:1px solid #b7c7d1;padding:10px;vertical-align:middle}th{font-weight:bold;background:#f4f7f9}.table{overflow:auto;margin:16px 0}details{border:1px solid #b7c7d1;border-radius:6px;margin:14px 0;padding:0 18px}summary{font-weight:bold;cursor:pointer;padding:13px 0;color:#214964}button{font:inherit;padding:7px 13px;margin:8px 8px 8px 0;border:1px solid #8ba5b6;border-radius:4px;background:#fff;color:#214964;cursor:pointer}
+@media(max-width:850px){.layout{display:block;padding:12px}nav{position:static;margin-bottom:14px;max-height:none}main{padding:12px 16px}header h1{font-size:24px}}
+@media print{body{background:white;font-size:11pt}.layout{display:block;padding:0}nav,button{display:none}main{border:0;padding:0}header{background:white;color:black;padding:0}pre{white-space:pre-wrap;color:black;background:white;border:1px solid #999}td,th{font-size:10pt}}
+</style></head><body><header><h1>三盒传感器采集全流程：检查、录包与收包</h1><p>离线可用 · 按章节操作 · 问题点击展开</p></header><div class="layout"><nav><a href="#阅读顺序与哪些可以跳过">阅读顺序与哪些可以跳过</a><a href="#1-出发前准备首次已部署可跳过">1. 出发前准备【首次；已部署可跳过】</a><a href="#2-登录盒子本次上电或重连时">2. 登录盒子【本次上电或重连时】</a><a href="#3-启动前检查本次上电做一次">3. 启动前检查【本次上电做一次】</a><a href="#4-启动驱动只补起未运行的已运行跳过">4. 启动驱动【只补起未运行的；已运行跳过】</a><a href="#5-授时与时间检查本次上电或改配置后做一次">5. 授时与时间检查【本次上电或改配置后做一次】</a><a href="#6-各盒录10秒短包上电或配置变更后">6. 各盒录10秒短包【上电或配置变更后】</a><a href="#7-查看短包报告做了短包就看一次">7. 查看短包报告【做了短包就看一次】</a><a href="#8-开始正式录包每轮做">8. 开始正式录包【每轮做】</a><a href="#9-结束录制每轮确认保存提前结束才手动停">9. 结束录制【每轮确认保存；提前结束才手动停】</a><a href="#10-检查本轮保存结果每轮做">10. 检查本轮保存结果【每轮做】</a><a href="#11-打包并下载可多轮后集中做离场前完成">11. 打包并下载【可多轮后集中做；离场前完成】</a><a href="#12-下一轮与结束当天使用">12. 下一轮与结束当天使用</a><a href="#13-遇到问题再展开异常时正常可全部跳过">13. 遇到问题再展开【异常时；正常可全部跳过】</a><a href="#14-实测记录与历史资料按需查看">14. 实测记录与历史资料【按需查看】</a></nav><main><button onclick="document.querySelectorAll('details').forEach(x=>x.open=true)">展开全部排查</button><button onclick="document.querySelectorAll('details').forEach(x=>x.open=false)">收起全部排查</button><h1 id="三盒传感器采集全流程检查录包与收包">三盒传感器采集全流程：检查、录包与收包</h1><p>更新：2026年11月30日。建议打开同名HTML，左侧按阶段导航，故障处理点击展开。本文命令在盒子的SSH终端执行；Windows只负责SSH和文件传输。原35号正式录包步骤已接入第8～12节，正常操作只看本页。</p><p>本轮按用户确认恢复后，三盒已加载设备方同一新版，参数均为0，本机GNSS和测距均已收到，测距Header已到真实UTC。仍需关注201 IMU回退、201第三路缺帧、202第三路稀疏及部分接收缺段。具体数字和处理过程见第14节。</p><p><strong>不需要互联网就能完成登录、启动、录包和本地下载。</strong> 电脑与盒子、盒子之间的本地网络仍需连通；CORS在线差分另需互联网。</p><h2 id="阅读顺序与哪些可以跳过">阅读顺序与哪些可以跳过</h2><div class="table"><table><tr><th>标记</th><th>什么情况下做</th></tr><tr><td>首次准备</td><td>首次使用或文件缺失时；三盒程序已部署，正常可跳过第1节</td></tr><tr><td>本次上电做一次</td><td>上电后做第2～7节；设备、驱动或配置变更后再查，不每轮重复</td></tr><tr><td>每轮必做</td><td>正式录包的开始、结束保存确认、查看本轮报告</td></tr><tr><td>按需</td><td>只有写明的条件出现时才做，正常可跳过</td></tr><tr><td>异常时</td><td>第13节按现象展开，不整章照做</td></tr></table></div><p><strong>首次或重新上电：</strong> 第2节登录 → 第3节设备检查 → 第4节补起缺失驱动 → 第5节授时核对 → 第6节短包 → 第7节看报告 → 第8节开始正式录包 → 第9～10节停止和确认保存 → 第11节收包。</p><p><strong>同次上电继续下一轮：</strong> 设备、配置和传感器选择未变，上一轮已保存并检查、已知缺项或异常已有采集安排时，可直接从第8节开始。重启、换设备、改配置，或出现新的缺流/明显异常时，先回第3～7节复查。打包下载可多轮结束后集中做，离场前完成校验；不需要边录边传。</p><h2 id="1-出发前准备首次已部署可跳过">1. 出发前准备【首次；已部署可跳过】</h2><h3 id="11-调试电脑保存什么">1.1 调试电脑保存什么</h3><p>下载并解压“采集全流程_检查至收包_合并版_20261130.zip”。先打开docs目录下本页的HTML；docs/测试记录中有本次实测记录，deploy中有检查程序包。HTML使用本地文字和样式，不访问外部网站。</p><p>电脑不需要安装ROS2。ROS2、录包程序和数据都在盒端运行。Ubuntu开发环境和Win11 MobaXterm是两种电脑使用方式，不需要控制Windows桌面。</p><h3 id="12-盒端程序准备">1.2 盒端程序准备</h3><p><strong>201、202、203均已部署并实测，可以跳过上传和解压。</strong> 203使用同一程序，不加-c；部署完成不代替每轮出数检查。 在目标盒自己的SSH终端运行：</p><pre><code>ls -l /home/firefly/sensor_test/startup_check_20261130/preflight_box_sensors_20261130.py \
+  /home/firefly/sensor_test/startup_check_20261130/auto_select_pps_20261130.py
+python3 /home/firefly/sensor_test/startup_check_20261130/preflight_box_sensors_20261130.py -h
+python3 /home/firefly/sensor_test/startup_check_20261130/auto_select_pps_20261130.py -h</code></pre><p>短包入口帮助包含-b、-d、-s、-c；自动选源入口包含可省略的-b和等待时长-d。文件不存在时，用目标盒的MobaXterm SFTP上传deploy/startup_check_20261130.tar.gz到/home/firefly，再在该盒执行：</p><pre><code>mkdir -p /home/firefly/sensor_test
+tar -xzf /home/firefly/startup_check_20261130.tar.gz -C /home/firefly/sensor_test
+python3 /home/firefly/sensor_test/startup_check_20261130/preflight_box_sensors_20261130.py -h</code></pre><p>以后需补传程序时，在已经有三份程序的接入盒执行。下面示例从当前202发往203，REMOTE_BOX填目标盒，不能填当前盒自身；只复制三份程序，不复制历史资料包：</p><pre><code>REMOTE_BOX=203
+ssh firefly@192.168.2.$REMOTE_BOX &quot;mkdir -p /home/firefly/sensor_test/startup_check_20261130&quot;
+scp /home/firefly/sensor_test/startup_check_20261130/preflight_box_sensors_20261130.py \
+  /home/firefly/sensor_test/startup_check_20261130/record_box_uwb_imu_livox.py \
+  /home/firefly/sensor_test/startup_check_20261130/auto_select_pps_20261130.py \
+  firefly@192.168.2.$REMOTE_BOX:/home/firefly/sensor_test/startup_check_20261130/</code></pre><p>新程序单独放一个目录，原录包程序保留。解压若提示文件修改时间在未来，先看帮助能否运行，不为消除提示而修改时钟。</p><h2 id="2-登录盒子本次上电或重连时">2. 登录盒子【本次上电或重连时】</h2><h3 id="21-先登录电脑实际连接的那一盒">2.1 先登录电脑实际连接的那一盒</h3><p><strong>本轮电脑可直接登录202：在MobaXterm连接firefly@192.168.1.202。</strong> 无需把网线换到201或203。其他接入方式按下表选，正常使用不修改盒子IP或路由：</p><div class="table"><table><tr><th>接入方式</th><th>201</th><th>202</th><th>203</th></tr><tr><td>电脑网线连接该盒</td><td>192.168.1.201</td><td>192.168.1.202</td><td>192.168.1.203</td></tr><tr><td>电脑连接该盒Wi-Fi热点</td><td>aibox1，192.168.150.1</td><td>aibox2，192.168.150.2</td><td>aibox，192.168.150.1</td></tr></table></div><p>SSH用户均为firefly。201、203热点IP相同，先确认Wi-Fi名称。接入热点不改变盒间Mesh；大量文件传输尽量在录制结束后进行。</p><p>登录后执行：</p><pre><code>hostname -I</code></pre><p>输出包含末尾201、202或203，确认当前盒号。不能因为提示符都叫firefly@firefly就认为一直在同一盒。</p><h3 id="22-从接入盒通过自组网进入另外两盒">2.2 从接入盒通过自组网进入另外两盒</h3><p><strong>当前在202：</strong> 留在本窗口检查202；需要查201、203时，只选对应一条：</p><pre><code>ssh firefly@192.168.2.201</code></pre><pre><code>ssh firefly@192.168.2.203</code></pre><p>进入后再次执行hostname -I。完成目标盒操作，输入exit返回最初登录的202；不输入exit就仍在目标盒。电脑以后若接201或203，同样通过192.168.2.201/202/203访问其他盒，跳过自己。</p><p>每盒一个窗口最直观；一个窗口依次切换也可以。MobaXterm左侧SFTP文件栏属于最初连接的盒，本例为202，终端SSH进入201不会让文件栏一起切换。</p><p>提示账户密码时只输入密码，不粘贴命令。免交互认证失败不等于网络不通，可先用密码登录做单盒检查；自动总控另需免交互认证。哪盒未连接就记为未测，其他盒可照常采集。</p><h2 id="3-启动前检查本次上电做一次">3. 启动前检查【本次上电做一次】</h2><h3 id="31-在当前盒查询设备与空间">3.1 在当前盒查询设备与空间</h3><p><strong>在每个盒子自己的SSH终端执行下面整块，不需要先手动启动传感器：</strong></p><pre><code>hostname -I
+ip -br addr
+ls -l /dev/ttyS4 /dev/ttyS5 /dev/ttyS6
+df -h /home/firefly
+pgrep -af &#x27;[g]nss_uwb|[n]avcore|[l]ivox_ros_driver2_node|[v]4l2_to_yuv_ros2&#x27;</code></pre><ul><li>先确认当前盒号。201经自组网访问其他盒时，应有自组网口及192.168.2.201；没有就先检查自组网设备供电和USB连接。</li><li>ttyS4、ttyS5、ttyS6是车载IMU、UWB、GNSS使用的串口。串口文件存在仅说明系统提供了接口，实际传感器能否通信仍需启动后看消息。</li><li>df查看可用磁盘空间，留够本轮数据和打包空间。</li><li>pgrep查看哪些驱动已经运行，后面只启动尚未运行的。Livox和已设自启动的相机保持运行，不为做本节检查而停掉。</li></ul><p><strong>201、202还检查三路相机接口；203无相机，跳过下面一块：</strong></p><pre><code>ls -l /dev/video33 /dev/video42 /dev/video51</code></pre><p>相机接口存在后，仍要在短包里检查三路是否实际出图。上述命令只查询，不读取或占用传感器串口，不修改网络、驱动及授时配置。</p><p><strong>按需：</strong> 只有Mesh/USB设备未识别，或本轮需要5G联网时，再执行lsusb。正常离线录包不需要检查SIM卡或CORS。</p><h3 id="32-对照输出判断能否继续">3.2 对照输出，判断能否继续</h3><div class="table"><table><tr><th>检查项与命令</th><th>预期结果</th><th>异常表现与处理</th></tr><tr><td>盒号：hostname -I</td><td>201包含192.168.1.201或192.168.2.201；202、203对应末尾202、203。先确认当前登录的是哪盒</td><td>盒号不符就退出当前SSH，进入目标盒；多个IP正常，不要求所有网卡都连接</td></tr><tr><td>有线连接：ip -br addr</td><td>使用有线调试时，eth0有本盒192.168.1.xxx地址；没有使用的接口不要求连接</td><td>连接用的网口无地址或DOWN，先检查供电、网线及电脑网络设置</td></tr><tr><td>自组网：ip -br addr</td><td>通过Mesh连接其他盒时，各盒应有eth1及192.168.2.xxx地址。201为192.168.2.201</td><td>缺少eth1或对应地址，先检查Mesh模块供电和USB连接。USB网卡状态显示UNKNOWN时，继续看地址和实际SSH结果，不单凭UNKNOWN判故障</td></tr><tr><td>USB识别：lsusb</td><td>使用USB连接的模块有对应设备行；5G模块正常识别时可见Quectel或RM520相关信息。Mesh还需结合eth1检查</td><td>需要的USB模块未识别时检查供电及USB连接。IMU/UWB/GNSS走板载串口、雷达走网口、相机走MIPI，不要求它们出现在lsusb里；不按固定USB设备数量判断</td></tr><tr><td>串口：ls -l /dev/ttyS4 /dev/ttyS5 /dev/ttyS6</td><td>列出三个设备文件，没有No such file。S4供车载IMU使用，S5供UWB使用，S6供GNSS使用</td><td>缺文件就保留输出，请设备方核对。文件存在仅确认串口接口，实际通信到启动后检查</td></tr><tr><td>相机：ls -l /dev/video33 /dev/video42 /dev/video51</td><td>201、202列出三路对应接口，无No such file；203跳过</td><td>缺接口请设备方核对相机连接和设备映射。接口齐全仍需录短包确认三路都有图像</td></tr><tr><td>磁盘：df -h /home/firefly</td><td>看Avail列，可用空间大于本轮预计数据量；原包与压缩包同时保留时，还需留出压缩包空间</td><td>空间不足先收回已有数据，再按确认清单清理。不要直接删除程序、配置或来源不明目录</td></tr><tr><td>已有进程：pgrep -af ...</td><td>Livox自启动后应有livox_ros_driver2_node；201相机自启动后应有v4l2_to_yuv_ros2。UWB/GNSS、车载IMU、202手工相机若尚未启动，查不到属于本阶段正常情况</td><td>未运行的按后续步骤启动；已运行的不再重复启动。launch父进程和驱动子进程会分别占一行，多行不自动等于重复启动</td></tr></table></div><p><strong>能继续的状态：</strong> 本盒连接可用，本轮需要的设备接口齐全，磁盘空间足够；随后启动缺少的驱动。采用自组网联录时，还需从接入盒实际SSH进入各目标盒。没有自组网连接时可先做本盒检查，不把其他盒记为已通过。5G和公网仅在本轮需要CORS等联网功能时另查，不影响离线原始采集。</p><p>本节命令显示在终端，按表判断；第6节录短包后才生成“检查结果.txt”。需要留存本节时，用MobaXterm保存终端输出，不用反复录屏。</p><h2 id="4-启动驱动只补起未运行的已运行跳过">4. 启动驱动【只补起未运行的；已运行跳过】</h2><h3 id="41-各盒启动uwbgnss与车载imu">4.1 各盒启动UWB/GNSS与车载IMU</h3><p><strong>正常采集时，201、202、203各自在自己的SSH终端运行下面整块；缺席的盒子跳过。</strong> 已有进程会跳过启动，输出转到日志，终端仍能继续使用。若设备方正在修改授时或你刚改过pps_source，先做第3、5节只读检查，确认本轮参数安排后再启动；不让自动选源覆盖尚在调整的参数。</p><pre><code>hostname -I
+source /opt/ros/humble/setup.bash
+source /home/firefly/imu_ws/install/setup.bash
+export ROS_DOMAIN_ID=0 RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+mkdir -p /home/firefly/sensor_test/启动日志
+if pgrep -f &#x27;[g]nss_uwb_launch[.]py|/gnss_uwb( |$)&#x27; &gt;/dev/null; then
+  printf &#x27;UWB/GNSS已运行\n&#x27;
+else
+  nohup env ROS_LOCALHOST_ONLY=0 ros2 launch gnss_uwb gnss_uwb_launch.py &gt;&gt; /home/firefly/sensor_test/启动日志/gnss_uwb.log 2&gt;&amp;1 &lt;/dev/null &amp;
+fi
+if pgrep -f &#x27;[n]avcore_launch[.]py|/navcore( |$)&#x27; &gt;/dev/null; then
+  printf &#x27;车载IMU已运行\n&#x27;
+else
+  nohup env ROS_LOCALHOST_ONLY=1 ros2 launch navcore navcore_launch.py &gt;&gt; /home/firefly/sensor_test/启动日志/navcore.log 2&gt;&amp;1 &lt;/dev/null &amp;
+fi
+python3 /home/firefly/sensor_test/startup_check_20261130/auto_select_pps_20261130.py -d 10</code></pre><p>最后一行在原等待窗口内先等节点就绪，再检查新本机GNSS数据。旧版读取此后新追加且校验正确的RMC；设备方新版不再打印GNSS原句时，入口会按本盒node_id订阅新的有效GNSS定位。文件值为1且本机GNSS有效时，备份并改0，只重新加载UWB/GNSS；已是0不改、不重启。读取不到本机有效数据时保持原值，不直接断言没有卫星信号。</p><p>输出会注明保持原值、已经是0或已切到0，并保存pps_auto_box盒号_*.json。新版检查确认的是本机有效GNSS定位，JSON不会把消息Header冒充原句UTC。继续按第5节看实际UTC与逐流Header。没有收到消息时，可在停包状态用-d 30再检查；不必重复前面的启动。不后台监视、不自动切回1，不重启chrony/PTP、IMU或相机；录包中会拒绝切换。</p><p>这里UWB/GNSS用通信0，车载IMU用通信1；不用把当前终端统一改成某一个值。设置写在各启动命令里。之后查询消息时再按实际发布进程选环境。</p><p>查看最近输出，不要用一直刷新的tail -f占住终端：</p><pre><code>tail -n 12 /home/firefly/sensor_test/启动日志/gnss_uwb.log
+tail -n 8 /home/firefly/sensor_test/启动日志/navcore.log</code></pre><p>UWB/GNSS日志应有串口打开和采集循环信息，IMU应有NavCore Node has started。若提示串口打开失败，先看fuser占用，不再启动第二份。</p><h3 id="42-livox已自启动正常不手动启动">4.2 Livox已自启动【正常不手动启动】</h3><p>各盒执行：</p><pre><code>systemctl status livox --no-pager -l</code></pre><p>active只说明服务进程存在。后面的短包还要实际录到/livox/lidar、/livox/imu。已有服务时不再另执行start_livox.sh。本轮三盒均已收到雷达数据；202此前无话题的状态已恢复，每轮仍以短包为准。</p><h3 id="43-相机按盒号处理201自启202按需补起203跳过">4.3 相机按盒号处理【201自启，202按需补起，203跳过】</h3><p><strong>201：</strong> 默认相机服务自启动，查询即可。保持640×480、请求20帧/秒的现有NV12配置：</p><pre><code>systemctl status v4l2_to_yuv_ros2 --no-pager -l</code></pre><p><strong>202：</strong> 相机需要手动启动。下面是本次实际用过的三路JPEG入口，1280×720、请求20帧/秒、质量90。已有采集会跳过，不同时再开NV12：</p><pre><code>hostname -I
+source /opt/ros/humble/setup.bash
+source /home/firefly/imu_ws/install/setup.bash
+export ROS_DOMAIN_ID=0 ROS_LOCALHOST_ONLY=1 RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+CAM_FORMAT=jpeg
+CAM_QUALITY=90
+CAM_RUN=$(mktemp -d /home/firefly/sensor_test/camera202_$(date +%Y%m%d_%H%M%S)_XXXXXX)
+CAM_SUFFIX=
+CAM_EXTRA=()
+if [ &quot;$CAM_FORMAT&quot; = jpeg ]; then
+  CAM_SUFFIX=/compressed
+  CAM_EXTRA=(--jpeg-quality &quot;$CAM_QUALITY&quot;)
+fi
+CAM_TOPICS=(/box202/camera_video33/image_nv12${CAM_SUFFIX}
+            /box202/camera_video42/image_nv12${CAM_SUFFIX}
+            /box202/camera_video51/image_nv12${CAM_SUFFIX})
+if fuser /dev/video33 /dev/video42 /dev/video51 &gt;/dev/null 2&gt;&amp;1; then
+  printf &#x27;相机已有进程占用，先查看已有采集，不重复启动\n&#x27;
+else
+  cd &quot;$CAM_RUN&quot;
+  nohup /opt/v4l2_yuv_ros2_clean_20261128/Install/Bin/v4l2_to_yuv_ros2 \
+    --format &quot;$CAM_FORMAT&quot; &quot;${CAM_EXTRA[@]}&quot; \
+    /dev/video33 &quot;${CAM_TOPICS[0]}&quot; 1280 720 20 \
+    /dev/video42 &quot;${CAM_TOPICS[1]}&quot; 1280 720 20 \
+    /dev/video51 &quot;${CAM_TOPICS[2]}&quot; 1280 720 20 \
+    &gt; &quot;$CAM_RUN/camera.log&quot; 2&gt;&amp;1 &lt;/dev/null &amp;
+  CAM_PID=$!
+  printf &#x27;%s\n&#x27; &quot;$CAM_PID&quot; &gt; &quot;$CAM_RUN/publisher.pid&quot;
+  printf &#x27;本轮图像目录：%s\n&#x27; &quot;$CAM_RUN&quot;
+fi</code></pre><p>看到三条Publishing JPEG frames on以及first published frame说明已发布过图像，实际连续性仍看短包。需要原NV12时的切换用法保留在<a href="21_上交盒端传感器节点启动与可用性检查_精简执行版.html">21号第5.2节</a>。</p><p><strong>203：</strong> 未安装相机，本页全部相机步骤都跳过，短包命令不加-c。</p><h2 id="5-授时与时间检查本次上电或改配置后做一次">5. 授时与时间检查【本次上电或改配置后做一次】</h2><h3 id="51-各盒自己的ssh终端查询">5.1 各盒自己的SSH终端查询</h3><p>下面只查询，不改服务或时钟：</p><pre><code>hostname -I
+date -u
+grep -n &#x27;pps_source&#x27; /home/firefly/imu_ws/install/gnss_uwb/share/gnss_uwb/config/params.yaml
+systemctl is-active gpsd chrony ptp4l phc2sys
+chronyc tracking
+chronyc sources -v</code></pre><p>设备方此前说明：有有效GNSS时使用pps_source=0。本轮按用户确认恢复后，三盒文件均为0，实际运行同一新版UWB/GNSS，PPS新样本均恢复更新。核对时同时看来源标记、Reach、LastRx和参考时刻，不只看tracking仍写PPS。录包期间不操作授时服务。</p><h3 id="52-核对真实utc本次上电做一次同次采集不重复">5.2 核对真实UTC【本次上电做一次；同次采集不重复】</h3><p><strong>按需：旧版日志或定位质量排查时看下面一块；当前新版可直接看后面的GPSD查询。</strong> 旧版驱动可在当前盒查看原句日志。新版取消了逐条GNSS打印，可能只看到UWB模拟RMC；这不是GNSS无数据的判断依据。不直接打开/dev/ttyS6与驱动争用串口：</p><pre><code>tail -n 250 /home/firefly/sensor_test/启动日志/gnss_uwb.log | \
+  grep -E &#x27;Received GNSS line:.*(RMC|GGA)|Received UWB GNRMC&#x27; | tail -n 12</code></pre><p><strong>分清两种来源：</strong> Received GNSS line是GNSS接收机原句；Received UWB GNRMC是UWB模拟RMC。若没有这些行，先看第4节驱动日志实际输出位置，不把“日志里没有”当成接收机一定无数据。</p><div class="table"><table><tr><th>看哪部分</th><th>怎么读</th><th>用来判断什么</th></tr><tr><td>本机GNSS RMC的UTC、状态和日期</td><td>082735.00为UTC 08:27:35；301126为2026年11月30日；A有效、V无效</td><td>本机此刻有没有可用卫星时间</td></tr><tr><td>本机GNSS GGA的定位质量</td><td>经纬度后的质量字段：0无定位、1普通单点、4 RTK固定、5 RTK浮点</td><td>当前定位质量，普通定位不能当RTK固定解</td></tr><tr><td>UWB模拟RMC的时间和日期</td><td>同样读时间、日期；其中A是模拟报文状态</td><td>与真实GNSS原句分开保存</td></tr><tr><td>date -u、date +%s</td><td>当前盒系统日历和Unix秒</td><td>系统是否已经跟上目标时间</td></tr><tr><td>Header</td><td>录短包后看各路首末秒数与异常</td><td>传感器实际发布使用哪套时间</td></tr></table></div><p><strong>新版没有GNSS原句日志时：</strong> 先看自动入口是否收到本机有效定位，再用下面整块查询GPSD当前解码的时间。三盒本轮已实测可用，不需要安装gpspipe，不改服务或串口。</p><pre><code>hostname -I
+date -u
+python3 - &lt;&lt;&#x27;PY_GPSD&#x27;
+import socket,json
+with socket.create_connection((&#x27;127.0.0.1&#x27;,2947),timeout=3) as s:
+    s.sendall(b&#x27;?WATCH={&quot;enable&quot;:true,&quot;json&quot;:true};\n&#x27;)
+    with s.makefile(&#x27;r&#x27;) as stream:
+        for _ in range(20):
+            line=stream.readline()
+            if not line:break
+            item=json.loads(line)
+            if item.get(&#x27;class&#x27;)==&#x27;TPV&#x27;:
+                print(json.dumps({k:item.get(k) for k in (&#x27;class&#x27;,&#x27;time&#x27;,&#x27;mode&#x27;,&#x27;lat&#x27;,&#x27;lon&#x27;)},ensure_ascii=False))
+                break
+PY_GPSD</code></pre><p>已确认本机运行参数0时，time应为当天真实UTC，mode为2或3说明有位置解；GPSD这一条不是原始NMEA全文，不能仅凭它判为RTK固定。若参数1，GPSD可能收到UWB模拟RMC，不能当作真实卫星UTC。若连接失败或没有新数据，先按13.4、13.7查进程与新样本；只看旧日志A或旧位置不代表当前定位有效。</p><p>第6节录完后，再看报告中本盒GNSS与UWB的Header：处于同一时间范围说明数值时基接近；与真实UTC也对应，才能进一步确认日期/秒号校正。毫秒级采样同步另行评价。</p><p>201当前PTP两项inactive但雷达有数据，202、203两项active。服务状态和实际消息分别看，不再执行每轮PTP停止/启动三步；服务异常保留输出反馈陆工。</p><h3 id="53-查看选源结果自动入口已完成则跳过手改">5.3 查看选源结果【自动入口已完成则跳过手改】</h3><p><strong>正常采集优先用4.1启动块末尾的自动入口；它读取运行后新收到的本机原句，不是开机常驻服务。现场有人调整参数时，先保持其安排，不再重复运行自动切换。</strong> 下面保留手动方法，只有自动入口不存在或设备方要求手工核对时使用，不要两套都重复执行。 将来先看本盒原始RMC是否有完整日期、UTC和A状态，再决定切换。其他盒转来的有效GNSS不能替代这一步。</p><p>先在需要切换的那盒查询：</p><pre><code>hostname -I
+CFG=/home/firefly/imu_ws/install/gnss_uwb/share/gnss_uwb/config/params.yaml
+grep -n pps_source &quot;$CFG&quot;</code></pre><p><strong>已经是0：跳过下面修改块。仍为1且本机GNSS有效：</strong> 确认本盒没有录包，再执行下面整块。它备份原文件，只改这一项，然后重启UWB/GNSS加载；车载IMU、相机、Livox和PTP不重启。</p><pre><code>cp &quot;$CFG&quot; &quot;$CFG.before_pps0_$(date +%Y%m%d_%H%M%S)&quot;
+sed -i -E &#x27;s/^( *pps_source:) *1 *$/\1 0/&#x27; &quot;$CFG&quot;
+grep -n pps_source &quot;$CFG&quot;
+pkill -INT -f &#x27;/gnss_uwb( |$)&#x27;
+for N in $(seq 1 20); do
+  if ! pgrep -f &#x27;/gnss_uwb( |$)&#x27; &gt;/dev/null; then break; fi
+  sleep 0.5
+done
+if pgrep -f &#x27;/gnss_uwb( |$)&#x27; &gt;/dev/null; then
+  printf &#x27;原UWB/GNSS尚未退出，先检查，不重复启动\n&#x27;
+else
+  source /opt/ros/humble/setup.bash
+  source /home/firefly/imu_ws/install/setup.bash
+  nohup env ROS_DOMAIN_ID=0 ROS_LOCALHOST_ONLY=0 RMW_IMPLEMENTATION=rmw_fastrtps_cpp \
+    ros2 launch gnss_uwb gnss_uwb_launch.py \
+    &gt;&gt; /home/firefly/sensor_test/启动日志/gnss_uwb.log 2&gt;&amp;1 &lt;/dev/null &amp;
+fi</code></pre><p>随后重复第5.1、5.2节查询；等系统日期稳定再进入第6节。切换时可出现大幅前跳，过渡段与稳定段分开保存，录包期间不切时间源。</p><p>遇到系统正确、某路Header仍旧时按13.16核对实际运行版本；本轮三盒测距已恢复真实UTC。</p><p><strong>效果逐项确认：</strong> GNSS原句是真实UTC；系统时间有没有跟上；短包中UWB、车载IMU、Livox、图像分别处在哪个时基。不能只看到配置为0、chrony显示PPS或系统日期正确，就认定所有传感器已统一。</p><p>最新逐流结果看<a href="测试记录/三盒全传感器复查与现场处理记录_20261130_1628.html">本轮全传感器复查记录</a>。201本轮出现过文件值与运行值不一致，按13.17处理后已统一0；202/203本机出数已恢复，联合包仍可能漏掉某个来源，需逐项确认实际覆盖。</p><p><strong>以下为此前201长时间未校时的条件性恢复方法，仅在设备方或测试负责人确认后使用；当前三盒新样本已恢复，跳过：</strong></p><pre><code>sudo systemctl restart chrony
+chronyc sources -v
+date -u</code></pre><p>重启后需等新样本，日期稳定后重新录短包。不是每轮启动步骤，也不保证能解决其他原因的授时异常。</p><h3 id="54-断电复测说明仅计划重新上电时看">5.4 断电复测说明【仅计划重新上电时看】</h3><p>需要验证下次现场上电能否照常采集时，可以三盒一起断电再上电；<strong>先正常停止各盒录包、等保存完成，再断电。</strong> 电脑连接任一盒的网线可以保持，不要求每次重新插拔。</p><ol><li>上电后按第2节先登录电脑接入的盒，再经Mesh进入其余两盒；先做第3节设备/空间检查。缺eth1按13.1查Mesh供电和USB，不先改网络配置。</li><li>各盒执行4.1整块，补起未运行的UWB/GNSS、IMU，并自动判断是否切0；202按4.3启动原手动相机，201查自启相机，203跳过视觉。</li><li>等本机GNSS出现有效UTC，查看自动选择输出、系统日期和chrony新样本。首次10秒内未搜到星时，可在录包前重新运行自动入口，不在正式录制途中补跑。</li><li>日期稳定后，每盒按第6节录10秒短包，再根据第7节判断，再继续本页第8节正式录包。</li></ol><p>本次三盒冷启动已实际复测，结果见<a href="测试记录/三盒冷启动与自动选源复测_20261130_1503.html">完整记录</a>。当前状态以新短包为准：本轮202 IMU已到真实UTC，不再沿用此前开机计时的判断；测距时间处理待本机节点出数后再按13.16复核。 当前没有自动开机启动本检查工具的服务；它已经接入4.1启动命令，按手册执行即会自动判断一次。</p><h2 id="6-各盒录10秒短包上电或配置变更后">6. 各盒录10秒短包【上电或配置变更后】</h2><h3 id="61-环境加载前面同一终端已加载则跳过">6.1 环境加载【前面同一终端已加载则跳过】</h3><p>只有新开SSH或前面没加载环境时，才在当前盒执行：</p><pre><code>source /opt/ros/humble/setup.bash
+source /home/firefly/imu_ws/install/setup.bash
+source /home/firefly/livox_ws/install/setup.bash</code></pre><h3 id="62-按当前盒号选一条命令">6.2 按当前盒号选一条命令</h3><p><strong>201，包含三路图像：</strong></p><pre><code>python3 /home/firefly/sensor_test/startup_check_20261130/preflight_box_sensors_20261130.py -b 201 -d 10 -c</code></pre><p><strong>202，包含三路图像，已发布JPEG时自动优先选择JPEG：</strong></p><pre><code>python3 /home/firefly/sensor_test/startup_check_20261130/preflight_box_sensors_20261130.py -b 202 -d 10 -c</code></pre><p><strong>203，无相机：</strong></p><pre><code>python3 /home/firefly/sensor_test/startup_check_20261130/preflight_box_sensors_20261130.py -b 203 -d 10</code></pre><p>三条按盒号各选一条，不在同一盒全执行。-b指定当前盒，-d为秒数，-c加录相机；不录图像去掉-c。默认录UWB、车载IMU、Livox两路、GNSS。程序读取实际Livox通信环境，不要求你先猜RMW。</p><p>目录编号自动生成，不手工填写。按一次Ctrl+C可以提前结束，等待保存完毕；这里只停止本次录包，不停止驱动。原图10秒可能数百MB到约1GB，先看磁盘，不与正式录包重叠。</p><h3 id="63-单组对照仅缺流回退或频率异常时">6.3 单组对照【仅缺流、回退或频率异常时】</h3><p>只录IMU的对照命令如下；在202、203改为对应盒号：</p><pre><code>python3 /home/firefly/sensor_test/startup_check_20261130/preflight_box_sensors_20261130.py -b 201 -s imu -d 10</code></pre><p>只检查UWB和IMU，把-s imu换成-s uwb,imu。用于核对某路和降低检查负载，不表示其他传感器已通过。</p><h2 id="7-查看短包报告做了短包就看一次">7. 查看短包报告【做了短包就看一次】</h2><h3 id="71-打开最新报告">7.1 打开最新报告</h3><p>终端会打印完整目录。MobaXterm文件栏进入该目录打开“检查结果.txt”，或者执行下面两行；202、203将201改成对应盒号：</p><pre><code>CHECK_DIR=$(ls -dt /home/firefly/sensor_test/preflight_box201_* | head -n 1)
+cat &quot;$CHECK_DIR/检查结果.txt&quot;</code></pre><div class="table"><table><tr><th>文件</th><th>看什么</th></tr><tr><td>检查结果.txt</td><td>缺失话题、各流消息数、Header首末值、回退/重复与最大间隔</td></tr><tr><td>检查结果.json</td><td>同一统计的完整数字</td></tr><tr><td>检查配置.json</td><td>盒号、磁盘、服务及实际录包环境</td></tr><tr><td>uwb_gnss/、imu_camera/、livox/</td><td>本轮原始短包，原始消息保留</td></tr><tr><td>对应_record.log</td><td>无数据、保存不完整时查录包过程</td></tr></table></div><h3 id="72-按这个顺序判断">7.2 按这个顺序判断</h3><ol><li><strong>先看缺失话题。</strong> 需要的流长期为0时，先按第13节定位；不要只看服务active。</li><li><strong>再看条数和时间跨度。</strong> 车载IMU正常约1000条/秒，启动发现可能使短包覆盖不足设定时长。有回退时先分段，不能用整个首末跨度算频率。点云同时看每包点数，201本轮点云首三条为96点小包，不等于一帧完整扫描。</li><li><strong>再看消息头时间（Header）。</strong> 本脚本按原始写入顺序统计，不用录包接收时间判断同步。出现几千万秒前跳，先查是否跨启动校时；出现秒级回退则保留原包、分连续段处理。</li><li><strong>测距要查方向和保存在哪盒。</strong> 恢复后三盒本机测距均已收到且Header到真实UTC；某个联合包仍可能漏掉本机来源或只覆盖末尾几秒，需缩到UWB/GNSS单组复核，必要时用-d 30延长检查。各盒本地都录、一起收回，不假定201自动收齐；看到src_id=3不代表本盒2在发测距。</li><li><strong>GNSS先看本盒来源，再看定位质量。</strong> 201看node_id=1，202看2，203看3。其他盒转来的GNSS不代替本机。恢复后三盒均取得本机有效GNSS消息，GPSD显示当天UTC。新版不再打印逐条GGA时，不把标准位置状态直接当作RTK固定，RTK解状态另向设备方核对。</li></ol><p><strong>“所有流Header范围交集为0”先看原因：</strong> 某个来源只有1条消息时，首末跨度就是0，也会拉低总交集；有回退时范围交集也不代表整段连续同步。先分清本盒来源、有效连续段，再比较，不只盯总交集。</p><p>退出码0表示所选话题均已保存，仍需看本盒来源和质量；1表示有缺消息、Header格式或保存异常；2表示参数或盒号错误。少量异常按离线安排保留，大段缺失不能靠排序补回。</p><h3 id="73-接着正式录包">7.3 接着正式录包</h3><p>本轮需要的数据已收到、异常有处理安排后，直接往下做第8节。<strong>不再另开35号，不重启传感器，不重复前面的设备和授时检查。</strong> 旧21号、26号用于查完整设备说明及历史场次。</p><h2 id="8-开始正式录包每轮做">8. 开始正式录包【每轮做】</h2><p>第7节刚完成短包时，沿用同一盒的SSH终端。<strong>这里不再重启驱动、改参数、重复查授时或再录一次短包。</strong> 三盒旧录包程序保留，本流程继续用现有preflight入口录原生消息；程序名中的“短包”不限制正式时长。</p><p>先确认上一轮已经保存完成，空间够本轮数据及后续压缩包。仅继续下一轮时，执行下面两项即可；前面刚确认过可直接8.1：</p><pre><code>df -h /home/firefly
+pgrep -af &#x27;[r]os2 bag record|[p]reflight_box_sensors_20261130&#x27;</code></pre><p>仍有上一轮录制进程时，先按第9节确认和停止，不重复开始。201三路640×480 NV12、20帧/秒的图像上限约26.4MiB/秒，10分钟约15.4GiB，另加雷达、日志及压缩包空间；JPEG按短包体积估算。</p><h3 id="81-环境加载仅新开ssh换盒或此前没加载时">8.1 环境加载【仅新开SSH、换盒或此前没加载时】</h3><p>同一终端已做6.1时跳过这块。新开终端或SSH进入另一盒才执行：</p><pre><code>source /opt/ros/humble/setup.bash
+source /home/firefly/imu_ws/install/setup.bash
+source /home/firefly/livox_ws/install/setup.bash</code></pre><h3 id="82-选择盒号与传感器首次或本轮选择变化时">8.2 选择盒号与传感器【首次或本轮选择变化时】</h3><p>下面变量只设置当前盒本轮，不会远程切换盒子。同一盒只执行对应的一块。</p><h4 id="821-201uwbimulivoxgnss和三路图像">8.2.1 201：UWB、IMU、Livox、GNSS和三路图像</h4><pre><code>BOX=201
+SENSORS=uwb,imu,livox,gnss
+CAMERA_OPTION=(-c)</code></pre><p>201保持现有NV12发布，录包不会修改相机格式。</p><h4 id="822-202uwbimulivoxgnss和三路图像">8.2.2 202：UWB、IMU、Livox、GNSS和三路图像</h4><pre><code>BOX=202
+SENSORS=uwb,imu,livox,gnss
+CAMERA_OPTION=(-c)</code></pre><p>202本轮雷达已出数，包含Livox。以后某路暂时无数据时，先按本页复核；要暂不记录再从SENSORS中去掉对应项，并注明。相机已发布JPEG时优先录JPEG，不重复录NV12。</p><h4 id="823-203无相机">8.2.3 203：无相机</h4><pre><code>BOX=203
+SENSORS=uwb,imu,livox,gnss
+CAMERA_OPTION=()</code></pre><p>只在203已连接、驱动出数时执行。Livox按运行中驱动的实际通信环境录制，不改设备方配置。</p><p>只采IMU时用SENSORS=imu、CAMERA_OPTION=()；只采UWB和IMU用SENSORS=uwb,imu。未选择的流不会记录，不能把未选择等同于已检查通过。</p><h3 id="83-开始录制每轮做">8.3 开始录制【每轮做】</h3><p>沿用8.2设置的变量。示例最多600秒即10分钟，可按本轮安排改LIMIT_S；准备和静止时间也计入，运动结束即可提前停止。</p><pre><code>LIMIT_S=600
+SESSION_DIR=$(mktemp -d /home/firefly/sensor_test/formal_start_box${BOX}_$(date +%Y%m%d_%H%M%S)_XXXXXX)
+cp /home/firefly/imu_ws/install/gnss_uwb/share/gnss_uwb/config/params.yaml &quot;$SESSION_DIR/gnss_uwb_配置文件副本.yaml&quot;
+sha256sum /home/firefly/imu_ws/install/gnss_uwb/lib/gnss_uwb/gnss_uwb \
+  /home/firefly/imu_ws/install/navcore/lib/navcore/navcore &gt; &quot;$SESSION_DIR/安装程序版本.sha256&quot;
+date -u &gt; &quot;$SESSION_DIR/本盒开始时系统UTC.txt&quot;
+GNSS_LOG=/home/firefly/sensor_test/启动日志/gnss_uwb.log
+if [ -f &quot;$GNSS_LOG&quot; ]; then
+  stat -c %s &quot;$GNSS_LOG&quot; &gt; &quot;$SESSION_DIR/gnss_log_start_bytes.txt&quot;
+fi
+cd /home/firefly/sensor_test/startup_check_20261130
+nohup python3 -u -c &#x27;
+import signal
+from preflight_box_sensors_20261130 import main
+signal.signal(signal.SIGINT, signal.default_int_handler)
+code = main()
+print(f&quot;录制保存检查退出码：{code}&quot;, flush=True)
+raise SystemExit(code)
+&#x27; -b &quot;$BOX&quot; -s &quot;$SENSORS&quot; &quot;${CAMERA_OPTION[@]}&quot; -d &quot;$LIMIT_S&quot; \
+  &gt; &quot;$SESSION_DIR/record.log&quot; 2&gt;&amp;1 &lt;/dev/null &amp;
+printf &#x27;%s\n&#x27; &quot;$!&quot; &gt; &quot;$SESSION_DIR/main.pid&quot;
+printf &#x27;%s\n&#x27; &quot;$SESSION_DIR&quot; &gt; &quot;/home/firefly/sensor_test/formal_box${BOX}_最近.txt&quot;
+printf &#x27;盒%s启动记录：%s\n&#x27; &quot;$BOX&quot; &quot;$SESSION_DIR&quot;
+sleep 3
+tail -n 10 &quot;$SESSION_DIR/record.log&quot;</code></pre><p>只启动录包，不重启传感器。启动块明确设置INT信号处理，让后台程序也能按下面的命令正常停包；不修改原程序。</p><h3 id="84-确认已经开始写包每轮做">8.4 确认已经开始写包【每轮做】</h3><pre><code>DATA_DIR=$(sed -n &quot;s/^盒${BOX}检查目录：//p&quot; &quot;$SESSION_DIR/record.log&quot; | head -n 1)
+printf &#x27;本轮原始数据：%s\n&#x27; &quot;$DATA_DIR&quot;
+for LOG in &quot;$DATA_DIR&quot;/*_record.log; do
+  printf &#x27;%s\n&#x27; &quot;$LOG&quot;
+  tail -n 6 &quot;$LOG&quot;
+done</code></pre><p>应打印本轮目录，各录包日志出现Recording等开始信息。尚未出现目录就稍候再看record.log，报错按第13节对应项排查。不要只看到后台PID就认为已经录到数据。</p><p>每盒确认开始后再采集运动段。本轮从202接入，一个窗口可先启动202，再SSH进入201、203分别启动；切换盒子不影响前一盒后台录制。各盒存在启动先后差，离线按原始消息头共同区间配对，不当作硬件同时触发。</p><h2 id="9-结束录制每轮确认保存提前结束才手动停">9. 结束录制【每轮确认保存；提前结束才手动停】</h2><h3 id="91-找回本轮仅新开或重新登录ssh时">9.1 找回本轮【仅新开或重新登录SSH时】</h3><p>同一终端仍有BOX和SESSION_DIR时，跳过本小节，直接9.2。新开SSH才运行下面一块，BOX改成当前盒号；这不是手填试验编号。</p><pre><code>hostname -I
+BOX=201
+SESSION_DIR=$(cat &quot;/home/firefly/sensor_test/formal_box${BOX}_最近.txt&quot;)</code></pre><p>找回的是本盒最近一轮目录，不影响其他盒。</p><h3 id="92-查看是否已经结束每轮做">9.2 查看是否已经结束【每轮做】</h3><pre><code>MAIN_PID=$(cat &quot;$SESSION_DIR/main.pid&quot;)
+ps -p &quot;$MAIN_PID&quot; -o pid,stat,args
+tail -n 8 &quot;$SESSION_DIR/record.log&quot;</code></pre><p>已经到上限，日志打印“录制保存检查退出码”时，跳过停止命令，直接第10节。仍在录制时，ps应是本页的Python采集进程；需要提前结束才执行9.3，不照抄旧PID。</p><h3 id="93-提前停止仅仍在录制且运动已结束时">9.3 提前停止【仅仍在录制、且运动已结束时】</h3><pre><code>kill -INT &quot;$MAIN_PID&quot;
+tail -f &quot;$SESSION_DIR/record.log&quot;</code></pre><p>看到“录制保存检查退出码”后，停止和保存检查已结束，再按Ctrl+C退出tail查看。<strong>真正停包的是kill -INT；在tail里按Ctrl+C只结束查看。</strong></p><p>保存缓存和统计报告可能需要等待，尤其是大包。持续没有退出码时，可另开同盒终端看对应_record.log及磁盘；不要反复kill或拔电。</p><p>各参与盒都分别确认，不会互相代停。关闭SSH不停止后台录制；盒子正常供电时到上限会自动结束。断电不能代替停包。</p><h2 id="10-检查本轮保存结果每轮做">10. 检查本轮保存结果【每轮做】</h2><h3 id="101-查看本轮报告">10.1 查看本轮报告</h3><pre><code>DATA_DIR=$(sed -n &quot;s/^盒${BOX}检查目录：//p&quot; &quot;$SESSION_DIR/record.log&quot; | head -n 1)
+cat &quot;$DATA_DIR/检查结果.txt&quot;</code></pre><div class="table"><table><tr><th>看什么</th><th>怎么判断</th></tr><tr><td>是否保存完成</td><td>主日志打印退出码；报告“未正常保存的bag”为无；子目录有metadata.yaml</td></tr><tr><td>录到了哪些流</td><td>先看报告各流计数；详细元信息只在10.2按需查看</td></tr><tr><td>时间连续性</td><td>回退、重复、最大间隔；原序保留供离线分段，不改Header</td></tr><tr><td>测距位置</td><td>看src_id/target_id对应的方向及保存盒；本盒src_id应实际出现；203即使报告退出码0，也可能只收到201测距，收回各盒本地包并逐项确认</td></tr><tr><td>GNSS参考</td><td>按本盒node_id确认来源，再看位置有效性和原始GGA；本轮201新原句为普通单点，202/203节点恢复后重新核对，不能用远端位置代替本机</td></tr><tr><td>UTC换算</td><td>对照GNSS原始RMC、UWB模拟RMC及Header；切0后部分流已到真实UTC，UWB/IMU等仍需逐路看，不能只比总交集</td></tr><tr><td>三路图像</td><td>分别看条数和间隔，不把有进程当三路都有图</td></tr><tr><td>空间</td><td>除原始包和压缩包，还需考虑错误日志增长</td></tr></table></div><p>退出码0表示选中话题有消息且保存完整，仍需逐项看本盒来源、有效覆盖时长、较大回退和缺段；若本机某路只覆盖20秒包的最后1～3秒，先按第6.3节单组复核或延长到30秒，不能当作整段通过。1可能是缺某路消息，不等于其他数据全空。结合“缺少消息的话题”和“未正常保存的bag”判断。保存异常时保留数据库和日志，不自动删除。</p><h3 id="102-包详情与体积按需报告异常或估算空间时">10.2 包详情与体积【按需：报告异常或估算空间时】</h3><p>入口已经完成保存检查。正常不必再逐包执行ros2 bag info；需要对照时才执行：</p><pre><code>source /opt/ros/humble/setup.bash
+for BAG in &quot;$DATA_DIR&quot;/*/metadata.yaml; do
+  ros2 bag info &quot;$(dirname &quot;$BAG&quot;)&quot;
+done
+du -sh &quot;$DATA_DIR&quot;
+df -h /home/firefly</code></pre><h3 id="103-保存额外时间信息按需授时排查或离线时间核对">10.3 保存额外时间信息【按需：授时排查或离线时间核对】</h3><p><strong>正常可跳过本小节，不影响原始传感器包的保存。</strong> 8.3已保存开始时的配置、安装程序版本、系统UTC及日志起始位置，这里不再覆盖。录制结束后在同一盒执行，提取实际有的原句；新版可能只有UWB模拟RMC，不把旧GNSS日志补进来：</p><pre><code>GNSS_LOG=/home/firefly/sensor_test/启动日志/gnss_uwb.log
+if [ -f &quot;$SESSION_DIR/gnss_log_start_bytes.txt&quot; ] &amp;&amp; [ -f &quot;$GNSS_LOG&quot; ]; then
+  START_BYTE=$(cat &quot;$SESSION_DIR/gnss_log_start_bytes.txt&quot;)
+  tail -c +$((START_BYTE + 1)) &quot;$GNSS_LOG&quot; | \
+    grep -E &#x27;Received GNSS line:.*(RMC|GGA)|Received UWB GNRMC&#x27; \
+    &gt; &quot;$SESSION_DIR/GNSS_UWB原始时间与定位报文.txt&quot;
+fi</code></pre><p>新版另保存一条GPSD解码的UTC读数；先确认第5节已核对本机运行参数为0。下面在当前盒同一终端执行，不改服务，也不生成持续增长的后台日志：</p><pre><code>python3 - &lt;&lt;&#x27;PY_GPSD&#x27; &gt; &quot;$SESSION_DIR/GPSD_UTC核对.jsonl&quot;
+import socket,json
+with socket.create_connection((&#x27;127.0.0.1&#x27;,2947),timeout=3) as s:
+    s.sendall(b&#x27;?WATCH={&quot;enable&quot;:true,&quot;json&quot;:true};\n&#x27;)
+    with s.makefile(&#x27;r&#x27;) as stream:
+        for _ in range(20):
+            line=stream.readline()
+            if not line:break
+            item=json.loads(line)
+            if item.get(&#x27;class&#x27;)==&#x27;TPV&#x27;:
+                print(json.dumps({k:item.get(k) for k in (&#x27;class&#x27;,&#x27;time&#x27;,&#x27;mode&#x27;,&#x27;lat&#x27;,&#x27;lon&#x27;)},ensure_ascii=False))
+                break
+PY_GPSD
+cat &quot;$SESSION_DIR/GPSD_UTC核对.jsonl&quot;</code></pre><p>这些文件随下面的启动记录目录一并打包。它用于核对真实UTC、模拟报文和定位质量；消息Header仍以原包为准。提取到执行此命令时为止，可能包含停包后追加的几秒；离线按实际消息区间选取。若期间换过日志文件，起始偏移不再适用，单独保留对应新旧日志并注明。</p><h2 id="11-打包并下载可多轮后集中做离场前完成">11. 打包并下载【可多轮后集中做；离场前完成】</h2><h3 id="111-在数据所在盒执行">11.1 在数据所在盒执行</h3><p>沿用第10节DATA_DIR和SESSION_DIR，确认本轮录包已结束后再执行。若新开SSH，先按9.1找回目录，再执行第10节开头两行；不用重录：</p><pre><code>tar -czf &quot;$DATA_DIR.tar.gz&quot; -C /home/firefly/sensor_test \
+  &quot;$(basename &quot;$DATA_DIR&quot;)&quot; &quot;$(basename &quot;$SESSION_DIR&quot;)&quot;
+sha256sum &quot;$DATA_DIR.tar.gz&quot; &gt; &quot;$DATA_DIR.tar.gz.sha256&quot;
+printf &#x27;下载这两个文件：\n%s\n%s\n&#x27; &quot;$DATA_DIR.tar.gz&quot; &quot;$DATA_DIR.tar.gz.sha256&quot;</code></pre><p>压缩可能暂时无输出，等命令返回；JPEG不一定再明显压小。原包和压缩包同时保留，不自动删除原数据。</p><h3 id="112-用mobaxterm下载">11.2 用MobaXterm下载</h3><p>本轮MobaXterm直连202，左侧SFTP显示202文件；202的包可直接下载，201、203的包按下一节先中转到202。电脑接其他盒时，文件栏同样只对应最初连接的盒。出现覆盖提示时先核对名字，同名旧数据另存，不默认覆盖。</p><h3 id="113-电脑只连接一盒时中转其他盒的包">11.3 电脑只连接一盒时，中转其他盒的包</h3><p><strong>在最初登录的202盒SSH终端执行。</strong> 若刚才已进入201或203，先exit返回202，用hostname -I确认。REMOTE_BOX填数据所在盒201或203，提示处粘贴该盒第10节的DATA_DIR：</p><pre><code>REMOTE_BOX=201
+read -r -p &#x27;粘贴目标盒DATA_DIR完整路径：&#x27; SRC_DIR
+mkdir -p &quot;/home/firefly/sensor_test/收回${REMOTE_BOX}&quot;
+scp &quot;firefly@192.168.2.${REMOTE_BOX}:${SRC_DIR}.tar.gz&quot; \
+    &quot;firefly@192.168.2.${REMOTE_BOX}:${SRC_DIR}.tar.gz.sha256&quot; \
+    &quot;/home/firefly/sensor_test/收回${REMOTE_BOX}/&quot;</code></pre><p>要收203，把REMOTE_BOX改成203，再执行一次。认证提示时输入目标账户密码；手动中转不要求免交互。文件收回202后，从左侧SFTP的收回201/收回203文件夹下载。以后电脑改接其他盒，就在最初登录的接入盒中转，REMOTE_BOX填其余数据所在盒。</p><p>scp失败时，原包仍在数据所在盒；连接恢复后继续收包，不为传输失败重录。认证或网络问题按13.1、13.2排查。</p><p>可用电脑PowerShell的Get-FileHash或Ubuntu的sha256sum核对SHA256数字。确认下载可读后，再单独讨论清理。</p><h2 id="12-下一轮与结束当天使用">12. 下一轮与结束当天使用</h2><p>继续下一轮时，驱动保持运行，不每轮重启PTP。确认上一轮停止且空间够，同一终端且传感器选择未变时，直接重复8.3和8.4；新开终端先做8.1、8.2，自动另建目录，不覆盖上一轮。</p><p>结束当天先完成停包、保存及收包。录包结束不代表后台传感器已停；需要停驱动时按13.15相应设备停止步骤处理。旧三盒总控的-s停包方式不适用于本页；这里-s是选择传感器。</p><h2 id="13-遇到问题再展开异常时正常可全部跳过">13. 遇到问题再展开【异常时；正常可全部跳过】</h2><p>先做与本次现象对应的一项，不用把所有恢复命令都运行。<strong>每项都列出排查、预期、处理和复测；“待设备方修复”会写明核查哪一段、提供哪些文件。没有正常数据时，不把服务active当作已经恢复。</strong></p><p>除13.14明确标为电脑命令外，下面在问题盒自己的SSH执行。进入某盒后先执行一次下面整块；BOX改为当前盒201、202或203，换盒后重新设置。CHECKER只是检查程序路径的简写，检查本身不重启驱动：</p><pre><code>hostname -I
+BOX=202
+CHECKER=/home/firefly/sensor_test/startup_check_20261130/preflight_box_sensors_20261130.py
+source /opt/ros/humble/setup.bash
+source /home/firefly/imu_ws/install/setup.bash
+source /home/firefly/livox_ws/install/setup.bash</code></pre><details><summary>13.1 自组网缺eth1，去其他盒超时或No route to host</summary><p><strong>执行位置：</strong> 当前接入盒的SSH。本例电脑连202；若排查201的Mesh，先登录201。</p><p><strong>排查命令：</strong></p><pre><code>hostname -I
+ip -br addr
+ip route get 192.168.2.201
+ip route get 192.168.2.202
+ip route get 192.168.2.203
+lsusb
+journalctl -k -b -n 25 --no-pager</code></pre><p><strong>正常结果：</strong> 本盒有eth1和192.168.2.盒号，去另两盒走eth1；到本盒自己的地址显示local正常。接口显示UNKNOWN但能实际SSH不算故障。</p><p><strong>处理方法：</strong> 缺eth1：检查Mesh模块供电、USB连接，重新插拔该模块USB后再查；此前201出现USB -71，插拔/重新上电后曾恢复。网口已有地址但目标仍不通：确认目标盒及其Mesh上电，再直接SSH。不要先改路由或IP。仍未恢复可电脑直连目标盒检查，本盒采集照常保存。</p><p><strong>处理后复测：</strong> 从接入盒运行ssh firefly@192.168.2.目标盒号，登录后hostname -I能确认目标；失败时保留路由和内核输出。</p></details><details><summary>13.2 能连接但报Permission denied或询问私钥口令</summary><p><strong>执行位置：</strong> 连接发起盒。下面第一块仅适用于201已有load_agent.sh的情况；当前从202连接时可直接密码SSH。</p><p><strong>排查命令：</strong></p><pre><code>ssh firefly@192.168.2.202</code></pre><p>上面成功会进入202；先exit返回发起盒。<strong>只有发起盒是201且要检查其既有SSH代理时，才执行下一块；从203手动密码登录不用执行：</strong></p><pre><code>. &quot;$HOME/.ssh/load_agent.sh&quot;
+ssh-add -l
+ssh -o BatchMode=yes -o ConnectTimeout=8 firefly@192.168.2.202 hostname -I</code></pre><p><strong>正常结果：</strong> 手动SSH可登录；需要自动总控时，BatchMode命令也能直接输出目标IP。</p><p><strong>处理方法：</strong> Enter passphrase是发起盒私钥口令；用户名@IP的password是目标账户密码。只输入对应密码，不把命令粘贴进去。201代理未加载时运行上面后半块；203没有该脚本时不要照抄，先用密码逐盒操作。密码登录成功而BatchMode失败属于认证未就绪，不能判为Mesh不通，也不用重新生成私钥。</p><p><strong>处理后复测：</strong> 先退出目标盒回到发起盒，再试一次目标SSH；本轮可先完成单盒录制，自动总控等免交互认证通过再使用。</p></details><details><summary>13.3 SSH断开、盒子断电，如何判断上一轮有没有保存</summary><p><strong>执行位置：</strong> 重新登录原来录制的那盒；不是只看电脑当前连接盒。</p><p><strong>排查命令：</strong></p><pre><code>hostname -I
+cat /proc/sys/kernel/random/boot_id
+pgrep -af &#x27;[p]reflight_box_sensors|[r]os2 bag record&#x27;
+ls -dt /home/firefly/sensor_test/preflight_box${BOX}_* | head -n 3</code></pre><p><strong>正常结果：</strong> 正常结束的目录有检查结果.txt及各bag的metadata.yaml；是否还在录制以进程和本轮日志为准。</p><p><strong>处理方法：</strong> 只是SSH断开、后台进程仍在：按9.1找回本盒最近启动目录，发INT并等待保存，不再新开一份。boot_id变化表示盒子重启过：保留中断目录和数据库；缺元数据不能称保存完整，目录不存在就记为未保存。不要用断电代替停止，不自动删除中断包。</p><p><strong>处理后复测：</strong> 在具体目录运行ros2 bag info 目录/imu_camera等实际存在的bag；能显示消息数和时长再记为可读。重新采集另建目录，不覆盖旧包。</p></details><details><summary>13.4 UWB/GNSS或车载IMU没有进程</summary><p><strong>执行位置：</strong> 需要启动的本盒SSH，先完成设备接口检查。</p><p><strong>排查命令：</strong></p><pre><code>pgrep -af &#x27;[g]nss_uwb_launch[.]py|/gnss_uwb( |$)|[n]avcore_launch[.]py|/navcore( |$)&#x27;
+fuser -v /dev/ttyS4 /dev/ttyS5 /dev/ttyS6
+tail -n 12 /home/firefly/sensor_test/启动日志/gnss_uwb.log
+tail -n 8 /home/firefly/sensor_test/启动日志/navcore.log</code></pre><p><strong>正常结果：</strong> navcore占S4，gnss_uwb占S5/S6，各只有一份有效节点；没启动前fuser无输出正常。</p><p><strong>处理方法：</strong> 接口存在且没有对应进程时，在本盒执行下面整块；它会跳过已有驱动。串口被其他进程占用时先核对占用者，不直接杀陌生程序。</p><pre><code>mkdir -p /home/firefly/sensor_test/启动日志
+if ! pgrep -f &#x27;[g]nss_uwb_launch[.]py|/gnss_uwb( |$)&#x27; &gt;/dev/null; then
+  nohup env ROS_DOMAIN_ID=0 ROS_LOCALHOST_ONLY=0 RMW_IMPLEMENTATION=rmw_fastrtps_cpp \
+    ros2 launch gnss_uwb gnss_uwb_launch.py \
+    &gt;&gt; /home/firefly/sensor_test/启动日志/gnss_uwb.log 2&gt;&amp;1 &lt;/dev/null &amp;
+fi
+if ! pgrep -f &#x27;[n]avcore_launch[.]py|/navcore( |$)&#x27; &gt;/dev/null; then
+  nohup env ROS_DOMAIN_ID=0 ROS_LOCALHOST_ONLY=1 RMW_IMPLEMENTATION=rmw_fastrtps_cpp \
+    ros2 launch navcore navcore_launch.py \
+    &gt;&gt; /home/firefly/sensor_test/启动日志/navcore.log 2&gt;&amp;1 &lt;/dev/null &amp;
+fi</code></pre><p>这里仅补起进程，不改pps_source。正常采集需要自动选源时再执行4.1最后一行；有人正在调整授时时先不执行。启动日志有Node has started仅表示进程已启动，继续按下面复测实际出数。</p><p><strong>处理后复测：</strong> 执行python3 &quot;$CHECKER&quot; -b &quot;$BOX&quot; -s uwb,imu,gnss -d 10；报告应有本机IMU、本机GNSS，以及本轮确实存在的测距边。</p></details><details><summary>13.5 有UWB话题，但本盒测距未录到</summary><p><strong>执行位置：</strong> 测距缺失的盒先执行；再到实际有测距的盒执行同一块，BOX随当前盒设置。</p><p><strong>排查命令：</strong></p><pre><code>python3 &quot;$CHECKER&quot; -b &quot;$BOX&quot; -s uwb,gnss -d 15
+CHECK_DIR=$(ls -dt /home/firefly/sensor_test/preflight_box${BOX}_* | head -n 1)
+cat &quot;$CHECK_DIR/检查结果.txt&quot;
+tail -n 30 &quot;$CHECK_DIR/uwb_gnss_record.log&quot;</code></pre><p><strong>正常结果：</strong> 看/uwb/range各行的src_id→target_id，不只看总Count。看到3→1说明该条由3发起，不证明本盒2在发测距。</p><p><strong>处理方法：</strong> 先查本机gnss_uwb是否运行。未运行按13.4处理；正在由设备方调整时，保留现场、不擅自补起。进程已运行且单组有、联合包漏了，再保留两包核查接收/发现过程。本轮恢复前203报告退出码为0，但UWB/GNSS全部来自201，并不表示当时203本机已出数。各盒本地录、全部收回，按src_id和node_id判断。</p><p><strong>处理后复测：</strong> 重录10～15秒，列清每盒保存的测距方向和条数；需要的三条无向边在收回的数据中能找到，再做三盒队形分析。</p></details><details><summary>13.6 雷达服务active但没有数据，或出现bind失败</summary><p><strong>执行位置：</strong> 问题雷达所在盒。203的ROS通信为0/Fast DDS，201/202为1/CycloneDDS；检查程序自动读取实际进程环境。</p><p><strong>排查命令：</strong></p><pre><code>systemctl status livox --no-pager -l
+journalctl -u livox -b -n 35 --no-pager
+cat /home/firefly/livox_ws/install/livox_ros_driver2/share/livox_ros_driver2/config/MID360s_config.json
+ip -br addr
+ss -ulnp
+python3 &quot;$CHECKER&quot; -b &quot;$BOX&quot; -s livox -d 10</code></pre><p><strong>正常结果：</strong> 实际录到/livox/lidar和/livox/imu；配置host_ip对应本盒网口，lidar_configs中的ip是雷达地址。点云/IMU均无大段缺失，不能只凭active或Init success。</p><p><strong>处理方法：</strong> 先按配置中的雷达IP运行ping -I eth0 -c 3 -W 1 雷达IP；不通先查雷达供电、连接和地址，能ping也不代表SDK已成功。</p><p>若明确出现bind failed/Init lds lidar fail且没有话题，陆工既有恢复方法如下。<strong>当前有正常数据时跳过；先停止录包。三块按顺序分开执行，不同时开两份驱动。</strong></p><p>A．在问题盒停止原服务，等命令返回，再确认旧驱动已退出（历史203停止曾约90秒）：</p><pre><code>sudo systemctl stop livox
+pgrep -af &#x27;[l]ivox_ros_driver2_node|[r]os2 launch livox_ros_driver2&#x27;</code></pre><p>B．只有上一步已无旧驱动时，才在同盒前台启动，观察输出：</p><pre><code>cd /home/firefly/livox_ws
+bash start_livox.sh</code></pre><p>出现两路发布并有数据后，按Ctrl+C结束这一份，等它完全退出。若仍失败，保留终端输出交陆工，不改PTP/网卡配置。</p><p>C．确认前台进程已退出后，交回原服务：</p><pre><code>sudo systemctl start livox
+systemctl status livox --no-pager -l</code></pre><p><strong>处理后复测：</strong> 再执行上面的-s livox -d 10，检查两路消息和最大间隔；仍无数据时附配置、ping、服务日志和短包日志反馈。202本次已恢复出数，203有数据但曾有约1.9秒缺段，均保留实际结果。</p></details><details><summary>13.7 切时间源后日期大跳，或系统还停在旧日期</summary><p><strong>执行位置：</strong> 发生校时问题的本盒；确保没有正在录制。</p><p><strong>排查命令：</strong></p><pre><code>date -u
+grep -n pps_source /home/firefly/imu_ws/install/gnss_uwb/share/gnss_uwb/config/params.yaml
+chronyc tracking
+chronyc sources -v
+journalctl -u chrony -b -n 20 --no-pager</code></pre><p><strong>正常结果：</strong> 本机GNSS有效时，参数0与第5.3节一致；新样本持续更新，系统日期跟随GNSS，随后稳定。</p><p><strong>处理方法：</strong> 刚切0有大幅前跳：保留过渡段，等新样本和日期稳定后重新录短包，不在跳变时正式长录。参数仍1且本机RMC A：按5.3备份、改0并只重载gnss_uwb；已0不重复改。本次201在GPSD已收到真UTC而系统长时间未跟上时，经确认仅重启chrony一次、约47秒后校正；该操作只用于已确认的异常，不每轮执行，命令在5.3。源表为空或本机RMC V时，先查GNSS输入，不反复重启。</p><p><strong>处理后复测：</strong> 再次date -u、chronyc sources -v，并录10秒短包逐流检查Header；系统日期对了但IMU/UWB仍旧，转13.16，不能继续靠重启chrony解决设备时间。</p></details><details><summary>13.8 IMU出现秒级或更大回退</summary><p><strong>执行位置：</strong> 出现异常的本盒，保持原驱动和授时状态，不在录包中重启。</p><p><strong>排查命令：</strong></p><pre><code>python3 &quot;$CHECKER&quot; -b &quot;$BOX&quot; -s imu -d 15
+CHECK_DIR=$(ls -dt /home/firefly/sensor_test/preflight_box${BOX}_* | head -n 1)
+cat &quot;$CHECK_DIR/检查结果.txt&quot;
+PID=$(pgrep -n -f &#x27;/navcore( |$)&#x27;)
+ps -p &quot;$PID&quot; -o pid,lstart,args
+tail -n 30 /home/firefly/sensor_test/启动日志/navcore.log
+for LOG in /home/firefly/.ros/log/navcore_&quot;$PID&quot;_*.log /home/firefly/.ros/log/navcore_node_&quot;$PID&quot;_*.log; do
+  if [ -f &quot;$LOG&quot; ]; then tail -n 20 &quot;$LOG&quot;; fi
+done</code></pre><p><strong>正常结果：</strong> 当前连续段Header递增，回退/零时间为0；约1000条/秒以实际连续Header跨度判断。</p><p><strong>处理方法：</strong> 单录无退、联合包有退：保存两包作为对照，不宣称已修好或直接定为资源不足。单录也退：保留原始顺序及异常前后Header，核对当前PID日志，不拿历史告警冒充当前证据。本轮201出现3241.999秒回退，随后864条处于较早时间，再恢复当前时间；另一次回退1.999001秒。原包与navcore原日志前后值一致，不能归因为录包修改了Header。15秒单录14489条无回退，只能说明该窗有可用连续段。离线标记回退开始、较早时间段及恢复点，选连续段；不能全包排序后直接积分，也不要把54分钟回退说成丢了54分钟数据。具体样本与处理见本轮记录。</p><p><strong>处理后复测：</strong> 再录稳定联合短包，比较同盒单录与联合的回退次数、最大回退和间隔；即便后续一窗正常，也保留原异常记录。</p></details><details><summary>13.9 联合包IMU条数太少，怎样区分启动发现与持续缺失</summary><p><strong>执行位置：</strong> IMU条数偏少的本盒。</p><p><strong>排查命令：</strong></p><pre><code>python3 &quot;$CHECKER&quot; -b &quot;$BOX&quot; -s imu -d 15
+CHECK_DIR=$(ls -dt /home/firefly/sensor_test/preflight_box${BOX}_* | head -n 1)
+cat &quot;$CHECK_DIR/检查结果.txt&quot;
+ros2 bag info &quot;$CHECK_DIR/imu_camera&quot;
+fuser -v /dev/ttyS4
+df -h /home/firefly</code></pre><p><strong>正常结果：</strong> 有一份navcore占用S4；短包有持续IMU，连续段条数与Header跨度相称。</p><p><strong>处理方法：</strong> 单录正常：再录联合包，比较条数、实际跨度和间隔，不能把一次订阅计数偏低说成硬件低频。单录也很少或为0：看imu_camera_record.log是否订阅成功、串口是否由正确进程占用、磁盘是否能写；缺驱动按4.1补起，已有驱动不再启动第二份。本次201曾从292条恢复到单录7605、再联合8351条，原因未唯一确定，故不擅自改采样率。</p><p><strong>处理后复测：</strong> 单录与联合各保留一份报告；持续缺失仍存在时把两次配置、日志和原包交陆工，而不是只报一句“频率低”。</p></details><details><summary>13.10 第三路相机为0或稀疏，能否先保留其他数据</summary><p><strong>执行位置：</strong> 仅201、202；203没有相机，整个条目跳过。</p><p><strong>排查命令：</strong></p><pre><code>ls -l /dev/video33 /dev/video42 /dev/video51
+fuser -v /dev/video33 /dev/video42 /dev/video51
+pgrep -af &#x27;[v]4l2_to_yuv_ros2&#x27;
+journalctl -k -b -n 30 --no-pager
+python3 &quot;$CHECKER&quot; -b &quot;$BOX&quot; -s imu -c -d 15</code></pre><p><strong>正常结果：</strong> 三路设备有正确采集进程，三路均收到图像；分别看条数与最大间隔。画面没有物体不会自然导致消息停止。</p><p><strong>处理方法：</strong> 无采集进程：201先查相机服务，202执行4.3已有JPEG启动块。有进程但第三路稀疏：查看内核MIPI CRC/ECC/size err和采集日志；201看journalctl -u v4l2_to_yuv_ros2 -b -n 20 --no-pager，202看当前camera.log。先保存前两路和第三路现有帧，稀疏程度记入本轮，不因这一项丢弃整包；没有确认前不改排线、分辨率或驱动。日志和对照短包交廖工核查三路并发链路，MIPI现象尚未定位到具体硬件。</p><p><strong>处理后复测：</strong> 同一格式/分辨率下重新录15秒，逐路比较条数和最大间隔。201本轮仍为0；202恢复后第三路98张、最大间隔约1.65秒。一次非零不等于持续稳定。</p></details><details><summary>13.11 磁盘一直减少，如何判断是数据还是日志</summary><p><strong>执行位置：</strong> 空间下降的本盒，先查询，不清理。</p><p><strong>排查命令：</strong></p><pre><code>df -h /home/firefly
+du -h -d 1 /home/firefly/sensor_test | sort -h | tail -n 10
+ls -lh /var/log/syslog /var/log/kern.log
+sleep 10
+ls -lh /var/log/syslog /var/log/kern.log</code></pre><p><strong>正常结果：</strong> 可用空间够原包、压缩包及日志；两次日志大小能看出是否持续快速增长。</p><p><strong>处理方法：</strong> 主要是录包：先正常停止、打包下载并校验，再按明确确认的清单清旧副本，不删正在写入的包或任何程序。主要是日志：保存少量故障样本后处理，不直接rm共享日志。本次201已按授权临时过滤两类MIPI重复普通日志，journal仍保留原始错误；检查规则及恢复方法见下方维护说明。202/203没有自动套用此规则，日志增长不等于获准清理。</p><p><strong>处理后复测：</strong> 处理后再用相同的10秒对照和df检查；确认原传感器程序仍运行并录短包。<a href="测试记录/201_MIPI重复日志临时过滤与清理_20261130.html">201日志维护与恢复</a>。</p></details><details><summary>13.12 JPEG有qf_min/qf_max警告，如何判断是否采到</summary><p><strong>执行位置：</strong> 202的SSH；201只有切到JPEG时才按实际情况使用。</p><p><strong>排查命令：</strong></p><pre><code>pgrep -af &#x27;[v]4l2_to_yuv_ros2&#x27;
+python3 &quot;$CHECKER&quot; -b &quot;$BOX&quot; -s imu -c -d 10
+CHECK_DIR=$(ls -dt /home/firefly/sensor_test/preflight_box${BOX}_* | head -n 1)
+cat &quot;$CHECK_DIR/检查结果.txt&quot;
+ros2 bag info &quot;$CHECK_DIR/imu_camera&quot;</code></pre><p><strong>正常结果：</strong> 报告及bag中有三路CompressedImage，已知历史短包的JPEG能正常解码；实际图像是否损坏仍需查看图像，不只凭Count。</p><p><strong>处理方法：</strong> 只是qf范围警告、三路仍持续发布：本次设备编码器回落到默认范围1～99，继续保留数据，不把警告直接判编码失败。若没有图、无法解码或进程退出：保留当前camera.log、原始JPEG短包和运行参数，交廖工核查编码；不同时再开一份NV12进程争用设备。</p><p><strong>处理后复测：</strong> 重录10秒检查三路条数，收回后实际打开图像确认；报告程序不自动证明每张图都可解码，坏帧保留样本。</p></details><details><summary>13.13 GNSS无定位、只有其他盒消息，或想作为RTK参考</summary><p><strong>执行位置：</strong> 先在待查GNSS的本盒执行；BOX与实际盒号一致。</p><p><strong>排查命令：</strong></p><pre><code>python3 &quot;$CHECKER&quot; -b &quot;$BOX&quot; -s gnss -d 10
+CHECK_DIR=$(ls -dt /home/firefly/sensor_test/preflight_box${BOX}_* | head -n 1)
+cat &quot;$CHECK_DIR/检查结果.txt&quot;
+tail -n 250 /home/firefly/sensor_test/启动日志/gnss_uwb.log | grep -E &#x27;Received GNSS line:.*(RMC|GGA)&#x27; | tail -n 8</code></pre><p><strong>正常结果：</strong> 本机node_id为盒号减200；本机RMC有UTC、日期及A，GGA质量至少不是0。普通单点质量1，RTK固定/浮点分别4/5。</p><p><strong>处理方法：</strong> 只有node_id属于其他盒：本机仍没验证通过，检查本机gnss_uwb日志和天线。RMC V/GGA0：先检查GNSS天线连接及无遮挡接收条件，留出搜星时间，再复测；不因此安装新服务或改时钟。203此前曾为这一类；本轮驱动未运行，先恢复出数，不直接判为无信号。质量1已有普通位置可继续采原始数据；要做RTK参考还需有效差分输入，交设备方确认RTCM到接收机及解状态，不能把status=0直接当厘米级真值。</p><p><strong>处理后复测：</strong> 本机定位有效后再按5.3决定时间源；GNSS录制、授时、RTK质量是三项检查，分别记录。</p></details><details><summary>13.14 电脑换接另一盒后，原SSH地址连不上</summary><p><strong>执行位置：</strong> 先在Win11 PowerShell或MobaXterm本地终端执行，以下不是盒端命令。</p><p><strong>排查命令：</strong></p><pre><code>ping 192.168.1.202
+ssh firefly@192.168.1.202</code></pre><p><strong>正常结果：</strong> 网线当前接202时能登录202；进入后hostname -I包含192.168.1.202，再通过192.168.2.201/203访问另外两盒。</p><p><strong>处理方法：</strong> 电脑接201或203时把上述地址末尾对应改掉；热点连接用第2节表格里的SSID和地址。原201地址不通不等于201坏了，先确认实际接入位置。本轮已用202入口访问三盒成功，不需要重新配置Mesh。终端切到其他盒后，MobaXterm左侧文件栏仍属于最初连接的盒子会话。</p><p><strong>处理后复测：</strong> 登录后hostname -I确认盒号；从接入盒分别SSH另外两盒，能进哪盒就记哪盒已连接。</p></details><details><summary>13.15 怎样结束查看、停录包和停后台节点</summary><p><strong>执行位置：</strong> 在相应进程实际所在盒执行。先分清你要停的是查看、录包还是驱动。</p><p><strong>排查命令：</strong></p><pre><code>hostname -I
+pgrep -af &#x27;[p]reflight_box_sensors|[r]os2 bag record|[n]avcore_launch[.]py|[g]nss_uwb_launch[.]py&#x27;
+systemctl is-active livox v4l2_to_yuv_ros2</code></pre><p><strong>正常结果：</strong> Ctrl+C退出tail只结束查看；录包结束后有报告和metadata。是否停了驱动以进程查询为准，不以关闭窗口为准。</p><p><strong>处理方法：</strong> 前台短包：Ctrl+C一次，等保存完。本页第8～11节后台录包先在录制盒读取保存的主PID：</p><pre><code>SESSION_DIR=$(cat &quot;/home/firefly/sensor_test/formal_box${BOX}_最近.txt&quot;)
+MAIN_PID=$(cat &quot;$SESSION_DIR/main.pid&quot;)
+ps -p &quot;$MAIN_PID&quot; -o pid,stat,args
+tail -n 8 &quot;$SESSION_DIR/record.log&quot;</code></pre><p>若日志已打印退出码，直接检查保存结果。<strong>只有ps仍是本轮采集Python、且尚未结束时，执行下一块：</strong></p><pre><code>kill -INT &quot;$MAIN_PID&quot;
+tail -f &quot;$SESSION_DIR/record.log&quot;</code></pre><p>看到退出码后按Ctrl+C只退出tail查看，不再kill。不要pkill所有Python。</p><p>确实结束传感器使用、要停手动后台UWB/IMU时，先停录包，再在本盒执行：</p><pre><code>pkill -INT -f &#x27;/navcore( |$)&#x27;
+pkill -INT -f &#x27;/gnss_uwb( |$)&#x27;</code></pre><p>201相机确实需要停止时，在201运行：</p><pre><code>sudo systemctl stop v4l2_to_yuv_ros2</code></pre><p>202本次相机是手动单进程三路。先从pgrep输出确认采集PID，再在202按提示填入该PID并发送INT：</p><pre><code>pgrep -af &#x27;[v]4l2_to_yuv_ros2&#x27;
+read -r -p &#x27;填入刚确认的202手动相机PID：&#x27; CAM_PID
+kill -INT &quot;$CAM_PID&quot;</code></pre><p>上述普通后台UWB/GNSS、IMU向实际节点发INT；nohup启动的launch可能忽略INT。自启动服务不能只杀子进程，否则可能自动重启。正常换下一轮采集可保持驱动运行，不需要停相机、Livox或授时服务。</p><p><strong>处理后复测：</strong> 重复本条查询：想停的进程确实消失，未要求停止的传感器仍运行；原包已正常保存后再退出SSH。</p></details><details><summary>13.16 系统日期正确，但某路Header仍旧</summary><p><strong>执行位置：</strong> 时间异常的盒子SSH；只查，不自行替换设备方驱动。</p><p><strong>排查命令：</strong></p><pre><code>date -u
+CFG=/home/firefly/imu_ws/install/gnss_uwb/share/gnss_uwb/config/params.yaml
+grep -n pps_source &quot;$CFG&quot;
+pgrep -af &#x27;[g]nss_uwb_launch[.]py|/gnss_uwb( |$)|[n]avcore_launch[.]py|/navcore( |$)&#x27;
+sha256sum /home/firefly/imu_ws/install/gnss_uwb/lib/gnss_uwb/gnss_uwb /home/firefly/imu_ws/install/navcore/lib/navcore/navcore
+python3 &quot;$CHECKER&quot; -b &quot;$BOX&quot; -s uwb,imu,gnss -d 10</code></pre><p><strong>正常结果：</strong> 本机来源确实出数，各路Header采用已确认的时间基准。只看到其他盒转来的消息、只有正确系统日期，都不足以判断本机这一路正常。</p><p><strong>处理方法：</strong> 本机节点未运行，先按13.4恢复后再测；若现场仍由设备方调整，先保留输出。节点运行但UWB仍为模拟日期，核对实际版本和时间处理。此前实际二进制检查确认202旧版缺少201在GNSS模式下使用系统时间的分支；本轮设备方已将三盒磁盘程序更新为同一11e902f3...版本。恢复运行新版后，三盒实测测距Header已到真实UTC，旧版差异不再作为当前故障。不直接复制整盒配置。</p><p>IMU使用设备帧里的时间。此前202为开机计时，但本轮已到真实UTC；变化原因未确定，不继续把历史开机时间当成当前故障。若新短包又出现旧时间，再核对GNSS/PPS到IMU/MCU链路；不能用发布时刻覆盖设备采样时间来掩盖差异。</p><p><strong>处理后复测：</strong> 设备方处理后再录10秒，确认本机UWB、GNSS、IMU各自的Header和来源。原始程序/配置、新旧短包及本轮环境分别保留。<a href="../data/field_support_20261130/troubleshooting_manual_20261130_143031/202仍用模拟时基的原因与处理.txt">此前202版本核查</a>是历史依据，不代替新包结果。</p></details><details><summary>13.17 配置文件改了，但运行参数没有跟着变</summary><p><strong>执行位置：</strong> 参数有疑问的盒子SSH。</p><p><strong>排查命令：</strong></p><pre><code>CFG=/home/firefly/imu_ws/install/gnss_uwb/share/gnss_uwb/config/params.yaml
+grep -n -E &#x27;node_id|uwb_id|pps_source&#x27; &quot;$CFG&quot;
+stat -c &#x27;配置修改时间：%y&#x27; &quot;$CFG&quot;
+PID=$(pgrep -n -f &#x27;/gnss_uwb( |$)&#x27;)
+if [ -n &quot;$PID&quot; ]; then
+  ps -p &quot;$PID&quot; -o pid,lstart,args
+else
+  printf &#x27;%s\n&#x27; &#x27;本机UWB/GNSS未运行&#x27;
+fi
+tail -n 20 /home/firefly/sensor_test/启动日志/gnss_uwb.log</code></pre><p><strong>正常结果：</strong> 已确认使用的配置、启动时加载的参数和实际消息相符。文件修改后，旧进程不会因此自动重新加载。</p><p><strong>处理方法：</strong> 本轮初查201文件为1、节点实际0；当时全网仅一个gnss_uwb节点，ROS参数查询得到0。用户确认后，已备份并将文件统一0、重新加载新版。不能只看文件宣布已经切到1，也不为核查而重新启动。多盒节点同名时，跨盒ROS参数查询可能选到其他盒，不能单靠这一条确定本机值。先确认文件修改时间、进程启动时间、运行文件实际SHA及当前日志，再按本轮确认的方法加载。磁盘文件更新也不代表旧进程已加载它；用/proc/PID/exe核对实际运行文件。</p><p><strong>处理后复测：</strong> 确认参数加载完成后，重新读新本机原句并录10秒短包，比较本机UWB/GNSS及IMU Header；把文件值与已加载值分别记录。</p></details><h2 id="14-实测记录与历史资料按需查看">14. 实测记录与历史资料【按需查看】</h2><p>最新：<a href="测试记录/三盒全传感器复查与现场处理记录_20261130_1628.html">三盒全传感器复查与现场处理记录</a>。含逐盒20秒统计、本机与远端来源、原始Header、201回退事件、15秒单流对照、每个问题的处理与复测方法，以及哪些处理尚未执行。</p><p>此前的<a href="测试记录/三盒冷启动与自动选源复测_20261130_1503.html">冷启动记录</a>、<a href="测试记录/203有效GNSS与三盒授时差异核查_20261130.html">203有效GNSS与三盒授时差异核查</a>保留为历史。当前判断以本轮新包为准。</p><p>需要重新生成本页及实测记录的HTML时，在本机Ubuntu工程根目录执行：</p><pre><code>python3 tools/build_startup_check_guide_20261130.py</code></pre></main></div><script>
+let before=[];window.addEventListener('beforeprint',()=>{before=[...document.querySelectorAll('details')].map(x=>x.open);document.querySelectorAll('details').forEach(x=>x.open=true)});window.addEventListener('afterprint',()=>document.querySelectorAll('details').forEach((x,i)=>x.open=before[i]||false));
+</script></body></html>

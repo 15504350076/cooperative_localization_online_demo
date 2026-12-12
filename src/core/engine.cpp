@@ -52,18 +52,9 @@ EngineConfig Engine::validate_config(EngineConfig config) {
     throw std::invalid_argument("engine node count exceeds resource limit");
   }
   const std::size_t nonreference_count = node_count - 1U;  // 进入相对状态向量的非参考节点数。
-  if (nonreference_count >
-      std::numeric_limits<std::size_t>::max() / 4U) {
-    throw std::invalid_argument("engine state dimension overflows");
-  }
   const std::size_t state_dimension = nonreference_count * 4U;  // UWB-only每节点x/y/vx/vy联合维数。
   if (state_dimension > config.max_state_dimension) {
     throw std::invalid_argument("engine state dimension exceeds limit");
-  }
-  if (node_count > 1U &&
-      node_count >
-          std::numeric_limits<std::size_t>::max() / (node_count - 1U)) {
-    throw std::invalid_argument("engine edge count overflows");
   }
   const std::size_t edge_count =  // 固定节点完全图中需要预注册的无向边数。
       node_count * (node_count - 1U) / 2U;
@@ -169,22 +160,6 @@ ImuProcessingResult Engine::push_imu(const ImuPacket& packet) {
   return inertial_filter_->push_imu(packet);
 }
 
-bool Engine::structurally_valid(const RangePacket& packet) const {
-  return packet.valid && packet.from_node != packet.to_node &&
-         known_nodes_.count(packet.from_node) != 0U &&
-         known_nodes_.count(packet.to_node) != 0U &&
-         std::isfinite(packet.range_m) && packet.range_m > 0.0 &&
-         std::isfinite(packet.range_std_m) && packet.range_std_m > 0.0;
-}
-
-bool Engine::packet_is_nlos(const RangePacket& packet) const {
-  return packet.nlos_flag ||
-         (packet.has_nlos_probability &&
-          std::isfinite(static_cast<double>(packet.nlos_probability)) &&
-          static_cast<double>(packet.nlos_probability) >=
-              config_.degradation.nlos_probability_threshold);
-}
-
 std::size_t Engine::DirectedLinkHash::operator()(
     const DirectedLinkKey& link) const noexcept {
   const std::size_t from_hash =  // 有向链路发送端编号的基础散列。
@@ -259,7 +234,9 @@ RangeProcessingResult Engine::push_range(const RangePacket& packet) {
   time_sync_faults_.erase(result.edge);
 
   // 阶段2：所有到达量测都进入质量窗口，包括无效/NLOS数据，避免只统计好数据。
-  const bool valid_for_filter = structurally_valid(packet);  // 是否允许进入数值滤波更新。
+  const bool valid_for_filter =
+      packet.valid && std::isfinite(packet.range_m) && packet.range_m > 0.0 &&
+      std::isfinite(packet.range_std_m) && packet.range_std_m > 0.0;
   monitor_.record(result.edge, packet.timestamp_ns, valid_for_filter,
                   packet.nlos_flag, packet.has_nlos_probability,
                   static_cast<double>(packet.nlos_probability));
@@ -292,9 +269,13 @@ RangeProcessingResult Engine::push_range(const RangePacket& packet) {
     return result;
   }
   const bool downweighted =  // 原始NLOS或状态机要求是否触发协方差放大。
-                            packet_is_nlos(packet) ||
-                             result.action == FusionAction::kUseDownweighted ||
-                             result.action == FusionAction::kTrialRecovery;
+      packet.nlos_flag ||
+      (packet.has_nlos_probability &&
+       std::isfinite(static_cast<double>(packet.nlos_probability)) &&
+       static_cast<double>(packet.nlos_probability) >=
+           config_.degradation.nlos_probability_threshold) ||
+      result.action == FusionAction::kUseDownweighted ||
+      result.action == FusionAction::kTrialRecovery;
   const double covariance_scale =  // 本次数值更新实际采用的测距协方差倍率。
       downweighted ? config_.degradation.nlos_covariance_scale : 1.0;
   // 阶段4：默认惯性路径与兼容仅测距路径二选一，绝不同时更新两套在线状态。

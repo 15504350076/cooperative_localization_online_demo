@@ -1,0 +1,54 @@
+{
+  "largest_gaps": [
+    {
+      "after_index": "1488705",
+      "previous_header_ns": "1796441623419319000",
+      "next_header_ns": "1796441671150536000",
+      "header_gap_ms": "47731.217",
+      "record_gap_ms": "47731.878801",
+      "gnss_inside": 48,
+      "own_uwb_inside": 610
+    },
+    {
+      "after_index": "804641",
+      "previous_header_ns": "1796440826067926000",
+      "next_header_ns": "1796440865892167000",
+      "header_gap_ms": "39824.241",
+      "record_gap_ms": "39825.17959",
+      "gnss_inside": 39,
+      "own_uwb_inside": 576
+    },
+    {
+      "after_index": "1207903",
+      "previous_header_ns": "1796441285495604000",
+      "next_header_ns": "1796441318836786000",
+      "header_gap_ms": "33341.182",
+      "record_gap_ms": "33341.729779",
+      "gnss_inside": 33,
+      "own_uwb_inside": 487
+    },
+    {
+      "after_index": "376906",
+      "previous_header_ns": "1796440264128598000",
+      "next_header_ns": "1796440295427783000",
+      "header_gap_ms": "31299.185",
+      "record_gap_ms": "31299.085117",
+      "gnss_inside": 31,
+      "own_uwb_inside": 553
+    },
+    {
+      "after_index": "1897204",
+      "previous_header_ns": "1796442157751586000",
+      "next_header_ns": "1796442188706709000",
+      "header_gap_ms": "30955.123",
+      "record_gap_ms": "30955.33245",
+      "gnss_inside": 31,
+      "own_uwb_inside": 383
+    }
+  ],
+  "record_minus_header_gap_ms": {
+    "min": -0.35977900000034424,
+    "median": 0.4784030000009807,
+    "max": 1.1660979999996925
+  }
+}

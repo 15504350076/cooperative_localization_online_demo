@@ -1,0 +1,899 @@
+[
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_022023_518379",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_022023_518379/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 9221
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_022023_518379/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 423,
+          "/gnss/fix": 25
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_022216_866002",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_022216_866002/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 329866
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_022216_866002/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 17355,
+          "/gnss/fix": 990
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_022755_973617",
+    "reported_return_codes": [
+      -6,
+      -6
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_022755_973617/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 1199093
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": false,
+        "metadata_counts_match": null
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_022755_973617/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 57491,
+          "/gnss/fix": 3591
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": false,
+        "metadata_counts_match": null
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_025144_937169",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_025144_937169/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 3569028
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_025144_937169/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 175428,
+          "/gnss/fix": 10707
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_063709_612152",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_063709_612152/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 9011
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_063709_612152/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 285,
+          "/gnss/fix": 23
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_063913_606560",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_063913_606560/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 4875496
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_063913_606560/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 169722,
+          "/gnss/fix": 15258
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_081130_876872",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_081130_876872/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 9532
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_081130_876872/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/gnss/fix": 23,
+          "/uwb/range": 301
+        },
+        "types": {
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition",
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_081210_641238",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_081210_641238/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 4678438
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_081210_641238/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 139765,
+          "/gnss/fix": 14034
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_022023_970680",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_022023_970680/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 9599
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_022023_970680/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 484,
+          "/gnss/fix": 28
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_022218_087228",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_022218_087228/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 329107
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_022218_087228/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 17399,
+          "/gnss/fix": 987
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_022756_576851",
+    "reported_return_codes": [
+      -6,
+      -6
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_022756_576851/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 1198872
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": false,
+        "metadata_counts_match": null
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_022756_576851/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 57506,
+          "/gnss/fix": 3589
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": false,
+        "metadata_counts_match": null
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_025145_532237",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_025145_532237/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 3568777
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_025145_532237/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 175521,
+          "/gnss/fix": 10708
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_063710_538944",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_063710_538944/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 9258
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_063710_538944/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 335,
+          "/gnss/fix": 28
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_063914_525268",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_063914_525268/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 5085407
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_063914_525268/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 169805,
+          "/gnss/fix": 15259
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_081133_118806",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_081133_118806/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 9683
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_081133_118806/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 335,
+          "/gnss/fix": 29
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_081211_089678",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_081211_089678/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 4479249
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_081211_089678/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 135037,
+          "/gnss/fix": 13437
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_022024_233526",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_022024_233526/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 9495
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_022024_233526/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 357,
+          "/gnss/fix": 24
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_022218_248637",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_022218_248637/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 328788
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_022218_248637/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 17252,
+          "/gnss/fix": 981
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_022756_398081",
+    "reported_return_codes": [
+      -6,
+      -6
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_022756_398081/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 1199085
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": false,
+        "metadata_counts_match": null
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_022756_398081/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 57411,
+          "/gnss/fix": 3590
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": false,
+        "metadata_counts_match": null
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_025145_739073",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_025145_739073/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 3568494
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_025145_739073/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 175323,
+          "/gnss/fix": 10707
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_063710_640091",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [
+      "/uwb/range"
+    ],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_063710_640091/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 9063
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_063710_640091/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 0,
+          "/gnss/fix": 9
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_063833_740400",
+    "reported_return_codes": [
+      0
+    ],
+    "reported_missing_topics": [
+      "/uwb/range"
+    ],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_063833_740400/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/gnss/fix": 19,
+          "/uwb/range": 0
+        },
+        "types": {
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition",
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_063914_698110",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [
+      "/uwb/range"
+    ],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_063914_698110/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 5085172
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_063914_698110/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 0,
+          "/gnss/fix": 5086
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_081132_838639",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [
+      "/uwb/range"
+    ],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_081132_838639/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 9481
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_081132_838639/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 0,
+          "/gnss/fix": 9
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  },
+  {
+    "directory": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_081211_894779",
+    "reported_return_codes": [
+      0,
+      0
+    ],
+    "reported_missing_topics": [
+      "/uwb/range"
+    ],
+    "databases": [
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_081211_894779/imu_camera/imu_camera_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/imu/raw": 4568088
+        },
+        "types": {
+          "/imu/raw": "sensor_msgs/msg/Imu"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      },
+      {
+        "path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box203_20261209_081211_894779/uwb_gnss/uwb_gnss_0.db3",
+        "quick_check": "ok",
+        "counts": {
+          "/uwb/range": 0,
+          "/gnss/fix": 4569
+        },
+        "types": {
+          "/uwb/range": "cooperative_interfaces/msg/UwbRange",
+          "/gnss/fix": "cooperative_interfaces/msg/GnssPosition"
+        },
+        "metadata_present": true,
+        "metadata_counts_match": true
+      }
+    ]
+  }
+]

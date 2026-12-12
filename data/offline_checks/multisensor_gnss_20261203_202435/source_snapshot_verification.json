@@ -1,0 +1,21 @@
+{
+  "matched_count": 15,
+  "all_matched": true,
+  "current_sha256": {
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/include/zju_coop/c_api.h": "0451ff61bc9624316b8affa6ff98b9b04c024dc491def030c7655c1ca781a2a1",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/src/core/cooperative_inertial_ekf.cpp": "5c1f76c112aad76c91c14be20a9a6346d4543ed2b015841e3a893ac50e32e051",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/src/core/cooperative_inertial_ekf.hpp": "9cfc224cedeb1bef3b057bb1f1d282eff5ff08f9e8905825319741ae504da297",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/src/core/engine.cpp": "61c2cf8298df4c8d21a0c2e1475ba71ec6843d03985ea14a8f50fab57cd56165",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/src/core/gnss_reference.cpp": "f248d304516cf867dc3e0b4942a28a9596068728deecda6a587a4b775bfbcc7f",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/ros2/zju_coop_ros2/src/local_inertial_node.cpp": "d744487b5ce6c7a9a8cef43e86075b46f6c3a8b907a77a50b35a93986070c53b",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/ros2/zju_coop_ros2/src/cooperative_fusion_node.cpp": "a32d7a0a1554aa6516ab6ebaea4ad9af75d12ca7265fcaf3cd4308399f9e31f3",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/ros2/zju_coop_bringup/config/vehicle_1.yaml": "a6324698eb5b8fe97249b637415baa5b346e1fecb705e98676508d6f1ebe3194",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/ros2/zju_coop_bringup/config/vehicle_2.yaml": "4de2c4e3dce08790025fe3309b52aaada4d4a64ff652b9f05e8fba4c46b0130e",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/ros2/zju_coop_bringup/config/vehicle_3.yaml": "9ae4f1c50d4236a328169d9133625908432891d89508760c8427f6ee08eb166c",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/ros2/zju_coop_ros2/src/imu_input_transform.hpp": "e3410015718cf636bf127ccd96164221a272468f6fc56d066cdf17abf5967c90",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/tools/analyze_gnss_bag.py": "6befbe67fa4006819f91e471fb0d15dd332b72ac29971fe71358d7c9d5a1d018",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/tools/validate_imu_static_initialization.py": "380ac645555366c0928de7b23029b50466c76b4f62a394fcb909994dfed42f5a",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/docs/\u53c2\u8003/14_GNSS\u521d\u59cb\u5316\u4e0eRTK\u76f8\u5bf9\u771f\u503c\u63a5\u53e3\u8bf4\u660e.md": "14d7ebbf5510ff724a8e5e57e1f6daabd7c42eff108b2e88f0adf8df118dcf87",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/AGENTS.md": "7dd10fa8d5012fbd994e137faf12070fc269ec91da46e59f0f3dc9ffaa3ca759"
+  }
+}

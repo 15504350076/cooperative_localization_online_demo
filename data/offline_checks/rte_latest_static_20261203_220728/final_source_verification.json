@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "rte_sources_unchanged": 7,
+  "previous_source_snapshots_unchanged": 15,
+  "core_sdk_matches_previous_replay": true,
+  "own_temporary_files_removed": 17
+}

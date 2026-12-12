@@ -1,0 +1,34 @@
+{
+  "hashes": {
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/AGENTS.md": "7dd10fa8d5012fbd994e137faf12070fc269ec91da46e59f0f3dc9ffaa3ca759",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/src/core/engine.cpp": "61c2cf8298df4c8d21a0c2e1475ba71ec6843d03985ea14a8f50fab57cd56165",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/src/core/inertial_eskf15.cpp": "7b519813be7fd4f65c1612defec6442470dc280ed71e0095fd8d11c9b5087108",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/src/core/cooperative_inertial_ekf.cpp": "5c1f76c112aad76c91c14be20a9a6346d4543ed2b015841e3a893ac50e32e051",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/include/zju_coop/c_api.h": "0451ff61bc9624316b8affa6ff98b9b04c024dc491def030c7655c1ca781a2a1",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/sdk/lib/libzju_coop.so": "dc0f7160a9472aa4dc3c1841a1001286830b81bb631c9344123dd0b54493b6e4",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/multisensor_gnss_20261203_202435/replay_imu_uwb_final": "0cf766b95cf56a215850782764de051c230e7ff433c07f23b036f0c3cc39b7a2",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/install/ros2-uwb-online/zju_coop_ros2/lib/zju_coop_ros2/zju_cooperative_fusion_node": "d156637b7c506987f5eee120a7c19e8832f154d3f5e19f013c93f4207e09a3d9"
+  },
+  "figures_qa": {
+    "gnss_figure_layout_audit.json": {
+      "01_uwb_gnss_distance_comparison": [],
+      "02_gnss_coordinate_quantization": []
+    },
+    "fusion_figure_layout_audit.json": []
+  },
+  "pdf_fonts": {
+    "02_gnss_coordinate_quantization.pdf": {
+      "exit": 0,
+      "output": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nCVKVVF+NotoSansCJKsc-Regular         CID Type 0C (OT)  Identity-H       yes yes yes     15  0\n"
+    },
+    "03_imu_uwb_conditional_replay.pdf": {
+      "exit": 0,
+      "output": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nCVKVVF+NotoSansCJKsc-Regular         CID Type 0C (OT)  Identity-H       yes yes yes     15  0\n"
+    },
+    "01_uwb_gnss_distance_comparison.pdf": {
+      "exit": 0,
+      "output": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nCVKVVF+NotoSansCJKsc-Regular         CID Type 0C (OT)  Identity-H       yes yes yes     18  0\n"
+    }
+  },
+  "compile_log": ""
+}

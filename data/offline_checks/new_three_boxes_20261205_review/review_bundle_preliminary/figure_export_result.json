@@ -1,0 +1,18 @@
+{
+  "plot_exit": 0,
+  "file_check_exit": 0,
+  "pdf_fonts": {
+    "01_gnss_motion.pdf": {
+      "exit": 0,
+      "stdout": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nCVKVVF+NotoSansCJKsc-Regular         CID Type 0C (OT)  Identity-H       yes yes yes     15  0\n"
+    },
+    "03_sampling_and_geometry.pdf": {
+      "exit": 0,
+      "stdout": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nCVKVVF+NotoSansCJKsc-Regular         CID Type 0C (OT)  Identity-H       yes yes yes     15  0\n"
+    },
+    "02_uwb_gnss_consistency.pdf": {
+      "exit": 0,
+      "stdout": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nCVKVVF+NotoSansCJKsc-Regular         CID Type 0C (OT)  Identity-H       yes yes yes     21  0\n"
+    }
+  }
+}

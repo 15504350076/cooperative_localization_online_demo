@@ -1,0 +1,33 @@
+{
+  "compile_exit": 0,
+  "compile_stderr": "",
+  "cases": {
+    "nominal": {
+      "pid": 4147420,
+      "yaw_rad": [
+        0,
+        0,
+        0
+      ]
+    },
+    "rotated": {
+      "pid": 4147421,
+      "yaw_rad": [
+        0,
+        1.5707963267948966,
+        -1.5707963267948966
+      ]
+    }
+  },
+  "executable_sha256": "0cf766b95cf56a215850782764de051c230e7ff433c07f23b036f0c3cc39b7a2",
+  "sdk_library_sha256": "dc0f7160a9472aa4dc3c1841a1001286830b81bb631c9344123dd0b54493b6e4",
+  "gnss_used_in_filter": false,
+  "assumptions": [
+    "initial yaw unmeasured; two fixed cases selected before GNSS comparison",
+    "initial velocity zero from stationary protocol",
+    "initial positions from first common 10s UWB",
+    "initial roll/pitch and gyro bias from first common 10s raw IMU",
+    "accel bias zero and SDK default noise parameters",
+    "common 200Hz derived inputs; ideal zero transport delay"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "scope": "bounded startup/continuous-motion diagnostics using unchanged official evaluator, not a full57min RTE performance claim",
+  "cases": {
+    "startup_prefix": {
+      "duration_s": 180.0,
+      "rows": 3601,
+      "excluded_probe_rows": 1,
+      "status_counts": {
+        "NO_ESTIMATE": 3601
+      },
+      "ready": 0,
+      "max_corrections": 0,
+      "locals": {
+        "201": {
+          "ever_ready": true,
+          "first_ready_s": 10.050353201,
+          "first_fault_s": null,
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            86.92174303976849,
+            21.277565944086174
+          ]
+        },
+        "202": {
+          "ever_ready": true,
+          "first_ready_s": 10.000353201,
+          "first_fault_s": null,
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            -12.052843050472292,
+            16.326680466210036
+          ]
+        },
+        "203": {
+          "ever_ready": true,
+          "first_ready_s": 10.050353201,
+          "first_fault_s": 117.951086201,
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            15.338876518578793,
+            -10.547798003036274
+          ]
+        }
+      },
+      "gnss_matches": 0,
+      "gnss_metrics": null
+    },
+    "longest_motion_interval": {
+      "duration_s": 218.318238,
+      "rows": 4368,
+      "excluded_probe_rows": 1,
+      "status_counts": {
+        "NO_ESTIMATE": 4368
+      },
+      "ready": 0,
+      "max_corrections": 0,
+      "locals": {
+        "201": {
+          "ever_ready": false,
+          "first_ready_s": null,
+          "first_fault_s": null,
+          "final_calibration": 3,
+          "final_local_xy_m": [
+            0.0,
+            0.0
+          ]
+        },
+        "202": {
+          "ever_ready": false,
+          "first_ready_s": null,
+          "first_fault_s": null,
+          "final_calibration": 3,
+          "final_local_xy_m": [
+            0.0,
+            0.0
+          ]
+        },
+        "203": {
+          "ever_ready": true,
+          "first_ready_s": 70.050409,
+          "first_fault_s": null,
+          "final_calibration": 0,
+          "final_local_xy_m": [
+            -132.98361147297297,
+            -466.97469553498456
+          ]
+        }
+      },
+      "gnss_matches": 0,
+      "gnss_metrics": null
+    }
+  },
+  "runs": [
+    {
+      "case": "startup_prefix",
+      "exit": 0
+    },
+    {
+      "case": "longest_motion_interval",
+      "exit": 0
+    }
+  ]
+}

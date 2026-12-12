@@ -1,0 +1,1 @@
+{"ok":true,"rate":"200hz","yaw_case":"nominal","imu_count":18000,"range_count":1436,"accepted_ranges":680,"frames":299,"valid_frames":0,"wall_s":9.3419864490000002,"simulation_s":30,"imu_dispositions":{"0":3,"1":17997},"range_dispositions":{"0":680,"1":582,"6":174}}

@@ -1,0 +1,57 @@
+201空包完整SSH记录补充核查：改动前后对照
+日期：2026年11月27日
+
+1. 文件：data/uwb_imu_livox_v201_20240626_043726/本轮检查结果.txt
+   位置：原末尾之后，新增第五节“收到201完整SSH记录后的补充确认”。
+   改动前：没有完整终端上下文；仅凭空包无法区分未启动驱动或通信环境问题。
+   改动后：用户确认本轮未先启动；SSH记录中未执行驱动启动、PTP三步和出数检查，
+   直接运行单盒录包。另记录手动包未上传、203可访问、202未接入和融合未运行。
+   明确不能把该结论推广为Livox未自启，Livox两路仍需独立验证。
+   新增内容全文见该文件第五节；此前四节原文未改。
+
+2. 文件：data/uwb_imu_livox_v201_20240626_043726/本轮数据核查.json
+   位置：新增顶层字段user_confirmed_context。
+   改动前：没有用户确认和SSH全过程记录字段。
+   改动后：记录原话、附件位置、缺失准备步骤、手动脚本未部署、203 SSH成功、
+   融合未运行，以及Livox具体空包原因尚未确认。
+
+原始数据库、metadata.yaml、录包日志和算法/录包脚本均未改动。
+
+新增第五节原文：
+五、收到201完整SSH记录后的补充确认（2026年11月27日）
+
+用户明确确认本轮未先启动传感器。完整SSH记录中，完成SSH登录、尝试解压
+不存在的手动录包部署包、查看帮助、查询未运行的融合节点后，就执行了单盒录包。
+本份记录没有gnss_uwb/navcore启动、PTP三步和实际消息检查的执行过程。
+因此本轮确实漏掉了录包前的驱动启动与出数检查；先补这些步骤，再录短包。
+
+完整终端记录中还有：
+1. three_boxes_recorder_manual_20261121.tar.gz未上传，解压失败；
+   手动总控脚本也不存在。已有单盒脚本可以独立使用，这不要求先部署三盒手动总控。
+2. 201可以免交互访问192.168.2.203；202当前没有接入，No route to host符合现场设备情况。
+3. 浙大融合节点没有运行；这不妨碍原始传感器采集，也不是四类数据全空的原因。
+4. Livox按既定方案上电自启。用户确认未手动启动UWB/IMU，
+   不等于已经确定Livox未运行；仍需分别检查/livox/lidar和/livox/imu能否收到消息。
+
+下一轮顺序：201、203各启动UWB/GNSS和车载IMU -> 确认UWB授时日志推进 ->
+两盒各执行已规定的PTP三步 -> 检查本盒IMU和两路Livox、201上的1—3测距 ->
+分别录10秒短包 -> 消息数非零后再录正式运动段。
+GNSS参考和三路图像按需并行另录。
+
+新增JSON字段完整内容：
+{
+  "user_confirmed_context": {
+    "confirmed_on": "2026-11-27",
+    "user_statement": "这次确实是因为我没启动",
+    "ssh_record": "/home/pdq/.codex/attachments/0be7206e-5e05-46a6-878e-cc5c23f65e14/已粘贴的文本.txt",
+    "missed_pre_recording_steps": [
+      "gnss_uwb/navcore启动与实际出数检查",
+      "PTP三步执行与Livox消息检查"
+    ],
+    "manual_recorder_archive_present": false,
+    "manual_recorder_script_present": false,
+    "ssh_201_to_203_confirmed": true,
+    "fusion_process_present_in_record": false,
+    "livox_data_failure_specific_cause_confirmed": false
+  }
+}

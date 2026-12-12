@@ -1,0 +1,239 @@
+{
+  "source_rules": [
+    {
+      "file": "src/rte/three_vehicle_rte.cpp",
+      "first_line": 184,
+      "last_line": 204,
+      "text": "bool has_initialization_motion(const zju_coop_three_handle_rte_t& h, uint64_t now,\n                              double minimum_span_m) {\n  double largest_span = 0.0;\n  for (const auto& poses : h.poses) {\n    if (poses.size() < 2) continue;\n    double min_x = std::numeric_limits<double>::infinity();\n    double max_x = -std::numeric_limits<double>::infinity();\n    double min_y = std::numeric_limits<double>::infinity();\n    double max_y = -std::numeric_limits<double>::infinity();\n    std::size_t count = 0;\n    for (const auto& pose : poses) {\n      if (!fresh(pose.time, now, h.config.window_duration_ns, h.config.max_epoch_skew_ns)) continue;\n      min_x = std::min(min_x, pose.position.x());\n      max_x = std::max(max_x, pose.position.x());\n      min_y = std::min(min_y, pose.position.y());\n      max_y = std::max(max_y, pose.position.y());\n      ++count;\n    }\n    if (count >= 2) largest_span = std::max(largest_span, std::hypot(max_x - min_x, max_y - min_y));\n  }\n  return largest_span >= minimum_span_m;"
+    },
+    {
+      "file": "src/rte/three_vehicle_rte.cpp",
+      "first_line": 271,
+      "last_line": 276,
+      "text": "      !at_time(h.poses[j], packet.timestamp_ns, h.config.max_epoch_skew_ns, b)) return ZJU_COOP_PROCESSING_HELD;\n  const Vector3 from = a.position + a.orientation * Eigen::Map<const Vector3>(h.config.antenna_lever_arms_body_m + 3 * i);\n  const Vector3 to = b.position + b.orientation * Eigen::Map<const Vector3>(h.config.antenna_lever_arms_body_m + 3 * j);\n  if (h.initialized && std::abs((h.transforms[j].point(to) - h.transforms[i].point(from)).norm() - packet.range_m) >\n      h.config.max_range_innovation_m) return ZJU_COOP_PROCESSING_REJECTED;\n  zju_coop_sample_rte_t sample;"
+    },
+    {
+      "file": "src/rte/three_vehicle_rte.cpp",
+      "first_line": 330,
+      "last_line": 352,
+      "text": "    if (!samples.empty() && fresh(samples.back().time, now, h.config.range_timeout_ns, h.config.max_epoch_skew_ns)) ++out.active_edges;\n  }\n  for (int pass = 0; pass < 3; ++pass)\n    for (int e = 0; e < 3; ++e) {\n      const auto& samples = h.edges[e].samples;\n      if (samples.empty() || !fresh(samples.back().time, now, h.config.range_timeout_ns, h.config.max_epoch_skew_ns)) continue;\n      const int i = kEdges[e][0], j = kEdges[e][1];\n      reachable[i] = reachable[j] = reachable[i] || reachable[j];\n    }\n  uint64_t common = std::numeric_limits<uint64_t>::max();\n  bool nodes_fresh = true;\n  for (const auto& poses : h.poses) {\n    if (poses.empty()) { nodes_fresh = false; common = 0; break; }\n    common = std::min(common, poses.back().time);\n    nodes_fresh = nodes_fresh && fresh(poses.back().time, now, h.config.node_timeout_ns, h.config.max_epoch_skew_ns);\n  }\n  out.timestamp_ns = common;\n  if (h.initialized && (!nodes_fresh || !reachable[1] || !reachable[2])) out.status = ZJU_COOP_RTE_STALE;\n  std::array<Pose, 3> aligned;\n  if (common) {\n    for (int i = 0; i < 3; ++i)\n      if (!at_time(h.poses[i], common, h.config.max_epoch_skew_ns, aligned[i])) {\n        if (h.initialized) out.status = ZJU_COOP_RTE_STALE;"
+    },
+    {
+      "file": "src/rte/three_vehicle_rte.cpp",
+      "first_line": 453,
+      "last_line": 460,
+      "text": "  if (std::abs(orientation.norm() - 1) > 1e-3 || (!poses.empty() && s->timestamp_ns <= poses.back().time)) return ZJU_COOP_INVALID_ARGUMENT;\n  try {\n    Pose pose{s->timestamp_ns, Eigen::Map<const Vector3>(s->position_enu_m), orientation.normalized(),\n              Eigen::Map<const Vector3>(s->velocity_enu_mps)};\n    if (h->config.planar) { pose.position.z() = 0; pose.velocity.z() = 0; }\n    poses.push_back(pose);\n    if (poses.size() > 4 * h->config.max_samples_per_edge) poses.pop_front();\n    return ZJU_COOP_OK;"
+    }
+  ],
+  "cases": {
+    "A_1051_transition_600s_gate1": {
+      "all_local_nodes_ever_ready": true,
+      "any_local_fault": false,
+      "snapshots": [
+        {
+          "elapsed_s": "90.000776999999999",
+          "status": "1",
+          "state_timestamp_ns": "1796785630032947000",
+          "corrections": "241",
+          "active_edges": "3",
+          "accepted_ranges": "3300",
+          "rejected_ranges": "917",
+          "prediction_minus_measured_m": {
+            "12": -0.08703253115728593,
+            "23": -0.1159570928077418
+          }
+        },
+        {
+          "elapsed_s": "120.000986",
+          "status": "1",
+          "state_timestamp_ns": "1796785660033104000",
+          "corrections": "389",
+          "active_edges": "3",
+          "accepted_ranges": "4812",
+          "rejected_ranges": "918",
+          "prediction_minus_measured_m": {
+            "12": -0.05982887240502066,
+            "13": -0.10303867780810094,
+            "23": -0.02674448479109426
+          }
+        },
+        {
+          "elapsed_s": "150.00119599999999",
+          "status": "2",
+          "state_timestamp_ns": "1796785690033261000",
+          "corrections": "531",
+          "active_edges": "3",
+          "accepted_ranges": "6238",
+          "rejected_ranges": "923",
+          "prediction_minus_measured_m": {
+            "12": 0.14720558086484026,
+            "13": 0.27422307556864745,
+            "23": -0.2007668431645797
+          }
+        },
+        {
+          "elapsed_s": "200.001544",
+          "status": "6",
+          "state_timestamp_ns": "1796785740033526000",
+          "corrections": "595",
+          "active_edges": "0",
+          "accepted_ranges": "7446",
+          "rejected_ranges": "2080",
+          "prediction_minus_measured_m": {
+            "12": 38.31414506987064,
+            "13": 37.15699862586398,
+            "23": 8.788953061028355
+          }
+        },
+        {
+          "elapsed_s": "300.00223899999997",
+          "status": "6",
+          "state_timestamp_ns": "1796785840034062000",
+          "corrections": "595",
+          "active_edges": "0",
+          "accepted_ranges": "7446",
+          "rejected_ranges": "6274",
+          "prediction_minus_measured_m": {
+            "12": 715.32991426965,
+            "13": 669.8348663253208,
+            "23": 461.07206036869167
+          }
+        },
+        {
+          "elapsed_s": "500.00359300000002",
+          "status": "6",
+          "state_timestamp_ns": "1796786040035106000",
+          "corrections": "595",
+          "active_edges": "0",
+          "accepted_ranges": "7446",
+          "rejected_ranges": "14782",
+          "prediction_minus_measured_m": {
+            "12": 8885.880222045655,
+            "13": 9106.466593424768,
+            "23": 4256.676679258889
+          }
+        },
+        {
+          "elapsed_s": "599.00412800000004",
+          "status": "6",
+          "state_timestamp_ns": "1796786139035612000",
+          "corrections": "595",
+          "active_edges": "0",
+          "accepted_ranges": "7446",
+          "rejected_ranges": "19518",
+          "prediction_minus_measured_m": {
+            "12": 19815.163323488254,
+            "13": 19713.20500038219,
+            "23": 8528.950404370104
+          }
+        }
+      ],
+      "max_first150s_5s_bbox_span_m": 6.410033650624297
+    },
+    "B_1439_transition_600s_gate1": {
+      "all_local_nodes_ever_ready": true,
+      "any_local_fault": false,
+      "snapshots": [
+        {
+          "elapsed_s": "90.001071999999994",
+          "status": "1",
+          "state_timestamp_ns": "1796799421033970000",
+          "corrections": "308",
+          "active_edges": "3",
+          "accepted_ranges": "2544",
+          "rejected_ranges": "441",
+          "prediction_minus_measured_m": {
+            "12": 0.39896235229066335,
+            "13": -0.2251923646624121,
+            "23": 0.5187524925682805
+          }
+        },
+        {
+          "elapsed_s": "120.00122",
+          "status": "6",
+          "state_timestamp_ns": "1796799451033127000",
+          "corrections": "376",
+          "active_edges": "0",
+          "accepted_ranges": "2897",
+          "rejected_ranges": "897",
+          "prediction_minus_measured_m": {
+            "12": 9.910588029776054,
+            "13": 32.32390848770483,
+            "23": 34.44143638739441
+          }
+        },
+        {
+          "elapsed_s": "150.00143",
+          "status": "6",
+          "state_timestamp_ns": "1796799481034306000",
+          "corrections": "376",
+          "active_edges": "0",
+          "accepted_ranges": "2897",
+          "rejected_ranges": "1813",
+          "prediction_minus_measured_m": {
+            "12": 58.521614793423126,
+            "13": 156.45109808229546,
+            "23": 128.18757778021921
+          }
+        },
+        {
+          "elapsed_s": "200.00173000000001",
+          "status": "6",
+          "state_timestamp_ns": "1796799531034606000",
+          "corrections": "376",
+          "active_edges": "0",
+          "accepted_ranges": "2897",
+          "rejected_ranges": "3584",
+          "prediction_minus_measured_m": {
+            "12": 186.96007292389706,
+            "13": 527.1361940419341,
+            "23": 468.68474719114033
+          }
+        },
+        {
+          "elapsed_s": "300.002342",
+          "status": "6",
+          "state_timestamp_ns": "1796799631035218000",
+          "corrections": "376",
+          "active_edges": "0",
+          "accepted_ranges": "2897",
+          "rejected_ranges": "6640",
+          "prediction_minus_measured_m": {
+            "12": 729.3745514051086,
+            "13": 2173.2689042176835,
+            "23": 2307.263049275047
+          }
+        },
+        {
+          "elapsed_s": "500.00356499999998",
+          "status": "6",
+          "state_timestamp_ns": "1796799831036794000",
+          "corrections": "376",
+          "active_edges": "0",
+          "accepted_ranges": "2897",
+          "rejected_ranges": "12716",
+          "prediction_minus_measured_m": {
+            "12": 4527.434747166021,
+            "13": 9150.274790068786,
+            "23": 10935.878681947435
+          }
+        },
+        {
+          "elapsed_s": "599.00416900000005",
+          "status": "6",
+          "state_timestamp_ns": "1796799930037234000",
+          "corrections": "376",
+          "active_edges": "0",
+          "accepted_ranges": "2897",
+          "rejected_ranges": "15906",
+          "prediction_minus_measured_m": {
+            "12": 8844.017421043625,
+            "23": 18247.84646772114
+          }
+        }
+      ],
+      "max_first150s_5s_bbox_span_m": 30.86408924791975
+    }
+  },
+  "snapshot_reconstruction_note": "5s spans and predicted pair distances are reconstructed from20Hz evaluator snapshots; they are diagnostics, not additional localization outputs or exact per-packet rejection reasons."
+}

@@ -1,0 +1,15 @@
+{
+  "01_uwb_raw_and_zoom": [
+    [
+      "WARN",
+      "以下文字可能超出画布被裁切：['距离（米）', '自三盒首条本机测距起的消息时间（秒）']。跑 finalize_figure(fig) 或导出时 bbox_inches='tight' 兜底；标题/标签过长可换行或缩短。"
+    ]
+  ],
+  "02_imu_raw_one_second_means": [
+    [
+      "WARN",
+      "以下文字可能超出画布被裁切：['角速度（毫弧度/秒）', '自本盒首条 IMU 消息起的时间（秒）']。跑 finalize_figure(fig) 或导出时 bbox_inches='tight' 兜底；标题/标签过长可换行或缩短。"
+    ]
+  ],
+  "03_current_source_replay_formation": []
+}

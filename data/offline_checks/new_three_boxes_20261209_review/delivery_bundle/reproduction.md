@@ -1,0 +1,11 @@
+# 20261209三盒数据分析重现说明
+
+原始数据与输入目录由evidence/config.json指定。正式三轮与短测/异常包分别列入evidence/recording_inventory.json。
+
+算法源码和消息定义来自原Ubuntu工程，哈希见algorithm_source_snapshot.json及source_before.json。SDK在独立目录以Release构建，三个自检通过。纯UWB调用公开SDK，未模拟DDS到达过程。ROS自定义消息解码需加载原工程three-box-analysis的ROS环境。
+
+执行顺序：audit_controller.py（本地哈希/SQLite及原始IMU解码）、evaluate_main.py与geometry_and_phases.py（每轮）、supplement_quality.py、rte_batch_controller.py、summarize_rte.py。单参数副本evaluate_rte_gate1.cpp仅将10m门槛改为1m；rte_extended_controller.py固定此值，将A/B片段延至600s；summarize_variants.py统计READY覆盖及卫导边长对照。rte_protocol.json、gate1_protocol.json、rte_extended_protocol.json给出片段边界、输入计数与假设。
+
+输入中的IMU仅含时间、角速度与比力，FRD转FLU；GNSS只作片段选择及留出对照。局部初始航向独立置零，速度置零，高度相等、杆臂为零为未测假设。原始IMU二进制和RTE输入CSV保留在Ubuntu分析目录，其体积较大，未重复收入交付压缩包；可依脚本从原包生成。CSV/JSON逐项统计均收入本包，GNSS协方差NaN保留，未填零。
+
+所有指标按报告所列口径解释：距离一致性不等于绝对位置真值误差，READY状态不等于全程可用；内部UWB拟合残差不等于外部定位精度。

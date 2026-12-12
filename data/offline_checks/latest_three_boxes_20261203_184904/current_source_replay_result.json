@@ -1,0 +1,51 @@
+{
+  "started_unix": 1796295591.5620499,
+  "mode": "current_source_default_uwb_only",
+  "ros_domain_id": 88,
+  "localhost_only": 1,
+  "commands": {
+    "fusion": [
+      "ros2",
+      "launch",
+      "zju_coop_bringup",
+      "uwb_only.launch.py",
+      "domain_id:=88",
+      "fusion_config:=/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/ros2/zju_coop_bringup/config/fusion.yaml"
+    ],
+    "recorder": [
+      "ros2",
+      "bag",
+      "record",
+      "--output",
+      "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/replay_current_source_raw",
+      "/uwb/range",
+      "/cooperative_localization/poses_2d"
+    ],
+    "player": [
+      "ros2",
+      "bag",
+      "play",
+      "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/uwb_gnss",
+      "--topics",
+      "/uwb/range",
+      "--delay",
+      "3"
+    ]
+  },
+  "playback_rate": 1.0,
+  "source_bag": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/uwb_gnss",
+  "hashes": {
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/ros_install/zju_coop_ros2/lib/zju_coop_ros2/zju_cooperative_fusion_node": "553a66b046f4c7ee2b2a5e0e4c2fe6d974a2893123dbea4ec86edd769019481e",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/ros_install/zju_coop_ros2/lib/libzju_coop.so": "dc0f7160a9472aa4dc3c1841a1001286830b81bb631c9344123dd0b54493b6e4",
+    "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/ros2/zju_coop_bringup/config/fusion.yaml": "7b8fe2dded7f99ca655ee3a5f006642de5062ccbba0f944272ded13e75f87ecd"
+  },
+  "player_exit": 0,
+  "recorder_exit": 0,
+  "fusion_exit": 0,
+  "ok": true,
+  "finished_unix": 1796296202.7339659,
+  "wall_duration_s": 611.1719160079956,
+  "controller_reported_ok": false,
+  "metadata_path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/replay_current_source_raw/metadata.yaml",
+  "validation_note": "Validated actual recorder directory and all process exits; original wrapper used an old directory name for its metadata check."
+}

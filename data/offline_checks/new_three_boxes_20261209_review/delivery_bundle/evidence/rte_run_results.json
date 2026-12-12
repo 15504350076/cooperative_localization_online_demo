@@ -1,0 +1,32 @@
+[
+  {
+    "case": "B_1439_startup_60s",
+    "exit": 0,
+    "wall_s": 35.38427289528772
+  },
+  {
+    "case": "A_1051_startup_60s",
+    "exit": 0,
+    "wall_s": 38.83360937284306
+  },
+  {
+    "case": "A_1051_transition_150s",
+    "exit": 0,
+    "wall_s": 102.8730344697833
+  },
+  {
+    "case": "C_1612_startup_60s",
+    "exit": 0,
+    "wall_s": 34.805378486867994
+  },
+  {
+    "case": "B_1439_transition_150s",
+    "exit": 0,
+    "wall_s": 104.57584019377828
+  },
+  {
+    "case": "C_1612_transition_150s",
+    "exit": 0,
+    "wall_s": 64.24313161801547
+  }
+]

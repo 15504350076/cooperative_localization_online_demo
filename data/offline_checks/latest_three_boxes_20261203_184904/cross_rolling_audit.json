@@ -1,0 +1,779 @@
+{
+  "same_rolling_unmatched_count": 12,
+  "all_match_within_10ms": true,
+  "records": [
+    {
+      "frame_index": 97,
+      "stamp_ns": 1796202319651535087,
+      "rolling": 42147,
+      "matches_recorded_input_within_10ms": true,
+      "edge_details": {
+        "(1, 2)": {
+          "reconstructed_m": 4.710000038146973,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 494,
+              "record_ns": 1796202319651869923,
+              "stamp_ns": 1796202319651535087,
+              "src": 1,
+              "dst": 2,
+              "rolling": 42147,
+              "distance_m": 4.710000038146973
+            }
+          ]
+        },
+        "(1, 3)": {
+          "reconstructed_m": 3.089999914169312,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 495,
+              "record_ns": 1796202319667191295,
+              "stamp_ns": 1796202319653892773,
+              "src": 3,
+              "dst": 1,
+              "rolling": 42146,
+              "distance_m": 3.0899999141693115
+            }
+          ]
+        },
+        "(2, 3)": {
+          "reconstructed_m": 2.9900000095367427,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 496,
+              "record_ns": 1796202319667271795,
+              "stamp_ns": 1796202319654181815,
+              "src": 3,
+              "dst": 2,
+              "rolling": 42146,
+              "distance_m": 2.990000009536743
+            }
+          ]
+        }
+      }
+    },
+    {
+      "frame_index": 1325,
+      "stamp_ns": 1796202469651190320,
+      "rolling": 43644,
+      "matches_recorded_input_within_10ms": true,
+      "edge_details": {
+        "(1, 2)": {
+          "reconstructed_m": 4.679999828338623,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 8889,
+              "record_ns": 1796202469651458947,
+              "stamp_ns": 1796202469651190320,
+              "src": 1,
+              "dst": 2,
+              "rolling": 43644,
+              "distance_m": 4.679999828338623
+            }
+          ]
+        },
+        "(1, 3)": {
+          "reconstructed_m": 3.230000019073486,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 8890,
+              "record_ns": 1796202469667272345,
+              "stamp_ns": 1796202469653599866,
+              "src": 3,
+              "dst": 1,
+              "rolling": 43643,
+              "distance_m": 3.2300000190734863
+            }
+          ]
+        },
+        "(2, 3)": {
+          "reconstructed_m": 2.9700000286102304,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 8894,
+              "record_ns": 1796202469677314205,
+              "stamp_ns": 1796202469653469421,
+              "src": 2,
+              "dst": 3,
+              "rolling": 43644,
+              "distance_m": 2.9700000286102295
+            }
+          ]
+        }
+      }
+    },
+    {
+      "frame_index": 1559,
+      "stamp_ns": 1796202497507861676,
+      "rolling": 43922,
+      "matches_recorded_input_within_10ms": true,
+      "edge_details": {
+        "(1, 2)": {
+          "reconstructed_m": 4.670000076293945,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 10481,
+              "record_ns": 1796202497508203220,
+              "stamp_ns": 1796202497507861676,
+              "src": 1,
+              "dst": 2,
+              "rolling": 43922,
+              "distance_m": 4.650000095367432
+            },
+            {
+              "box": 201,
+              "message_id": 10483,
+              "record_ns": 1796202497523459538,
+              "stamp_ns": 1796202497508704578,
+              "src": 2,
+              "dst": 1,
+              "rolling": 43921,
+              "distance_m": 4.690000057220459
+            }
+          ]
+        },
+        "(1, 3)": {
+          "reconstructed_m": 3.180000066757202,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 10482,
+              "record_ns": 1796202497508287221,
+              "stamp_ns": 1796202497508091220,
+              "src": 1,
+              "dst": 3,
+              "rolling": 43922,
+              "distance_m": 3.180000066757202
+            }
+          ]
+        },
+        "(2, 3)": {
+          "reconstructed_m": 2.9800000190734868,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 10484,
+              "record_ns": 1796202497523537706,
+              "stamp_ns": 1796202497509198957,
+              "src": 2,
+              "dst": 3,
+              "rolling": 43921,
+              "distance_m": 2.9800000190734863
+            }
+          ]
+        }
+      }
+    },
+    {
+      "frame_index": 1750,
+      "stamp_ns": 1796202519652074111,
+      "rolling": 44143,
+      "matches_recorded_input_within_10ms": true,
+      "edge_details": {
+        "(1, 2)": {
+          "reconstructed_m": 4.670000076293945,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 11769,
+              "record_ns": 1796202519652348571,
+              "stamp_ns": 1796202519652074111,
+              "src": 1,
+              "dst": 2,
+              "rolling": 44143,
+              "distance_m": 4.670000076293945
+            }
+          ]
+        },
+        "(1, 3)": {
+          "reconstructed_m": 3.1750000715255737,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 11770,
+              "record_ns": 1796202519652497614,
+              "stamp_ns": 1796202519652197778,
+              "src": 1,
+              "dst": 3,
+              "rolling": 44143,
+              "distance_m": 3.2200000286102295
+            },
+            {
+              "box": 201,
+              "message_id": 11771,
+              "record_ns": 1796202519667559961,
+              "stamp_ns": 1796202519653578995,
+              "src": 3,
+              "dst": 1,
+              "rolling": 44142,
+              "distance_m": 3.130000114440918
+            }
+          ]
+        },
+        "(2, 3)": {
+          "reconstructed_m": 2.9500000476837154,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 11772,
+              "record_ns": 1796202519667594961,
+              "stamp_ns": 1796202519653979745,
+              "src": 3,
+              "dst": 2,
+              "rolling": 44142,
+              "distance_m": 2.950000047683716
+            }
+          ]
+        }
+      }
+    },
+    {
+      "frame_index": 2094,
+      "stamp_ns": 1796202560132973971,
+      "rolling": 44547,
+      "matches_recorded_input_within_10ms": true,
+      "edge_details": {
+        "(1, 2)": {
+          "reconstructed_m": 4.740000009536743,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 14093,
+              "record_ns": 1796202560133237931,
+              "stamp_ns": 1796202560132973971,
+              "src": 1,
+              "dst": 2,
+              "rolling": 44547,
+              "distance_m": 4.679999828338623
+            },
+            {
+              "box": 201,
+              "message_id": 14095,
+              "record_ns": 1796202560153858032,
+              "stamp_ns": 1796202560133275041,
+              "src": 2,
+              "dst": 1,
+              "rolling": 44542,
+              "distance_m": 4.800000190734863
+            }
+          ]
+        },
+        "(1, 3)": {
+          "reconstructed_m": 3.069999933242798,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 14094,
+              "record_ns": 1796202560133272348,
+              "stamp_ns": 1796202560133130597,
+              "src": 1,
+              "dst": 3,
+              "rolling": 44547,
+              "distance_m": 3.069999933242798
+            }
+          ]
+        },
+        "(2, 3)": {
+          "reconstructed_m": 2.9900000095367423,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 14096,
+              "record_ns": 1796202560153893907,
+              "stamp_ns": 1796202560133587418,
+              "src": 2,
+              "dst": 3,
+              "rolling": 44542,
+              "distance_m": 2.990000009536743
+            }
+          ]
+        }
+      }
+    },
+    {
+      "frame_index": 2832,
+      "stamp_ns": 1796202647507620003,
+      "rolling": 45419,
+      "matches_recorded_input_within_10ms": true,
+      "edge_details": {
+        "(1, 2)": {
+          "reconstructed_m": 4.765000104904175,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 19124,
+              "record_ns": 1796202647508026881,
+              "stamp_ns": 1796202647507620003,
+              "src": 1,
+              "dst": 2,
+              "rolling": 45419,
+              "distance_m": 4.75
+            },
+            {
+              "box": 201,
+              "message_id": 19126,
+              "record_ns": 1796202647528583091,
+              "stamp_ns": 1796202647508409139,
+              "src": 2,
+              "dst": 1,
+              "rolling": 45418,
+              "distance_m": 4.78000020980835
+            }
+          ]
+        },
+        "(1, 3)": {
+          "reconstructed_m": 3.240000009536743,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 19125,
+              "record_ns": 1796202647508146757,
+              "stamp_ns": 1796202647507795296,
+              "src": 1,
+              "dst": 3,
+              "rolling": 45419,
+              "distance_m": 3.240000009536743
+            }
+          ]
+        },
+        "(2, 3)": {
+          "reconstructed_m": 3.009999990463257,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 19127,
+              "record_ns": 1796202647528659217,
+              "stamp_ns": 1796202647508747475,
+              "src": 2,
+              "dst": 3,
+              "rolling": 45418,
+              "distance_m": 3.009999990463257
+            }
+          ]
+        }
+      }
+    },
+    {
+      "frame_index": 3023,
+      "stamp_ns": 1796202669651912429,
+      "rolling": 45640,
+      "matches_recorded_input_within_10ms": true,
+      "edge_details": {
+        "(1, 2)": {
+          "reconstructed_m": 4.769999980926514,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 20381,
+              "record_ns": 1796202669652251931,
+              "stamp_ns": 1796202669651912429,
+              "src": 1,
+              "dst": 2,
+              "rolling": 45640,
+              "distance_m": 4.769999980926514
+            }
+          ]
+        },
+        "(1, 3)": {
+          "reconstructed_m": 3.09500002861023,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 20382,
+              "record_ns": 1796202669652332431,
+              "stamp_ns": 1796202669652138180,
+              "src": 1,
+              "dst": 3,
+              "rolling": 45640,
+              "distance_m": 3.009999990463257
+            },
+            {
+              "box": 201,
+              "message_id": 20383,
+              "record_ns": 1796202669667554323,
+              "stamp_ns": 1796202669653371382,
+              "src": 3,
+              "dst": 1,
+              "rolling": 45639,
+              "distance_m": 3.180000066757202
+            }
+          ]
+        },
+        "(2, 3)": {
+          "reconstructed_m": 3.039999961853027,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 20384,
+              "record_ns": 1796202669667631907,
+              "stamp_ns": 1796202669653665966,
+              "src": 3,
+              "dst": 2,
+              "rolling": 45639,
+              "distance_m": 3.0399999618530273
+            }
+          ]
+        }
+      }
+    },
+    {
+      "frame_index": 3432,
+      "stamp_ns": 1796202719651824510,
+      "rolling": 46139,
+      "matches_recorded_input_within_10ms": true,
+      "edge_details": {
+        "(1, 2)": {
+          "reconstructed_m": 4.739999771118164,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 23219,
+              "record_ns": 1796202719652159345,
+              "stamp_ns": 1796202719651824510,
+              "src": 1,
+              "dst": 2,
+              "rolling": 46139,
+              "distance_m": 4.739999771118164
+            }
+          ]
+        },
+        "(1, 3)": {
+          "reconstructed_m": 3.194999933242798,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 23220,
+              "record_ns": 1796202719652236054,
+              "stamp_ns": 1796202719652012636,
+              "src": 1,
+              "dst": 3,
+              "rolling": 46139,
+              "distance_m": 3.309999942779541
+            },
+            {
+              "box": 201,
+              "message_id": 23221,
+              "record_ns": 1796202719666938190,
+              "stamp_ns": 1796202719653345859,
+              "src": 3,
+              "dst": 1,
+              "rolling": 46138,
+              "distance_m": 3.0799999237060547
+            }
+          ]
+        },
+        "(2, 3)": {
+          "reconstructed_m": 3.0099999904632564,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 23222,
+              "record_ns": 1796202719667019274,
+              "stamp_ns": 1796202719653622067,
+              "src": 3,
+              "dst": 2,
+              "rolling": 46138,
+              "distance_m": 3.009999990463257
+            }
+          ]
+        }
+      }
+    },
+    {
+      "frame_index": 4273,
+      "stamp_ns": 1796202819651662946,
+      "rolling": 47137,
+      "matches_recorded_input_within_10ms": true,
+      "edge_details": {
+        "(1, 2)": {
+          "reconstructed_m": 4.820000171661377,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 28984,
+              "record_ns": 1796202819651919906,
+              "stamp_ns": 1796202819651662946,
+              "src": 1,
+              "dst": 2,
+              "rolling": 47137,
+              "distance_m": 4.820000171661377
+            }
+          ]
+        },
+        "(1, 3)": {
+          "reconstructed_m": 3.1050000190734863,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 28985,
+              "record_ns": 1796202819651998365,
+              "stamp_ns": 1796202819651753947,
+              "src": 1,
+              "dst": 3,
+              "rolling": 47137,
+              "distance_m": 3.0
+            },
+            {
+              "box": 201,
+              "message_id": 28986,
+              "record_ns": 1796202819664756816,
+              "stamp_ns": 1796202819653158253,
+              "src": 3,
+              "dst": 1,
+              "rolling": 47136,
+              "distance_m": 3.2100000381469727
+            }
+          ]
+        },
+        "(2, 3)": {
+          "reconstructed_m": 3.0599999427795415,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 28987,
+              "record_ns": 1796202819665494446,
+              "stamp_ns": 1796202819653513795,
+              "src": 3,
+              "dst": 2,
+              "rolling": 47136,
+              "distance_m": 3.059999942779541
+            }
+          ]
+        }
+      }
+    },
+    {
+      "frame_index": 4507,
+      "stamp_ns": 1796202847507372935,
+      "rolling": 47415,
+      "matches_recorded_input_within_10ms": true,
+      "edge_details": {
+        "(1, 2)": {
+          "reconstructed_m": 4.664999961853027,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 30586,
+              "record_ns": 1796202847507743646,
+              "stamp_ns": 1796202847507372935,
+              "src": 1,
+              "dst": 2,
+              "rolling": 47415,
+              "distance_m": 4.659999847412109
+            },
+            {
+              "box": 201,
+              "message_id": 30588,
+              "record_ns": 1796202847528695065,
+              "stamp_ns": 1796202847508370631,
+              "src": 2,
+              "dst": 1,
+              "rolling": 47414,
+              "distance_m": 4.670000076293945
+            }
+          ]
+        },
+        "(1, 3)": {
+          "reconstructed_m": 3.089999914169311,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 30587,
+              "record_ns": 1796202847507820938,
+              "stamp_ns": 1796202847507556395,
+              "src": 1,
+              "dst": 3,
+              "rolling": 47415,
+              "distance_m": 3.0899999141693115
+            }
+          ]
+        },
+        "(2, 3)": {
+          "reconstructed_m": 3.089999914169312,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 30589,
+              "record_ns": 1796202847528772065,
+              "stamp_ns": 1796202847508754467,
+              "src": 2,
+              "dst": 3,
+              "rolling": 47414,
+              "distance_m": 3.0899999141693115
+            }
+          ]
+        }
+      }
+    },
+    {
+      "frame_index": 4686,
+      "stamp_ns": 1796202869651623835,
+      "rolling": 47636,
+      "matches_recorded_input_within_10ms": true,
+      "edge_details": {
+        "(1, 2)": {
+          "reconstructed_m": 4.840000152587891,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 31841,
+              "record_ns": 1796202869651897420,
+              "stamp_ns": 1796202869651623835,
+              "src": 1,
+              "dst": 2,
+              "rolling": 47636,
+              "distance_m": 4.840000152587891
+            }
+          ]
+        },
+        "(1, 3)": {
+          "reconstructed_m": 3.1649999618530273,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 31842,
+              "record_ns": 1796202869651931545,
+              "stamp_ns": 1796202869651787169,
+              "src": 1,
+              "dst": 3,
+              "rolling": 47636,
+              "distance_m": 3.2200000286102295
+            },
+            {
+              "box": 201,
+              "message_id": 31843,
+              "record_ns": 1796202869666757628,
+              "stamp_ns": 1796202869653127287,
+              "src": 3,
+              "dst": 1,
+              "rolling": 47635,
+              "distance_m": 3.109999895095825
+            }
+          ]
+        },
+        "(2, 3)": {
+          "reconstructed_m": 2.960000038146973,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 31844,
+              "record_ns": 1796202869667719259,
+              "stamp_ns": 1796202869653437038,
+              "src": 3,
+              "dst": 2,
+              "rolling": 47635,
+              "distance_m": 2.9600000381469727
+            }
+          ]
+        }
+      }
+    },
+    {
+      "frame_index": 4912,
+      "stamp_ns": 1796202897507320524,
+      "rolling": 47914,
+      "matches_recorded_input_within_10ms": true,
+      "edge_details": {
+        "(1, 2)": {
+          "reconstructed_m": 4.744999885559082,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 33422,
+              "record_ns": 1796202897507647775,
+              "stamp_ns": 1796202897507320524,
+              "src": 1,
+              "dst": 2,
+              "rolling": 47914,
+              "distance_m": 4.739999771118164
+            },
+            {
+              "box": 201,
+              "message_id": 33424,
+              "record_ns": 1796202897522941700,
+              "stamp_ns": 1796202897508124246,
+              "src": 2,
+              "dst": 1,
+              "rolling": 47913,
+              "distance_m": 4.75
+            }
+          ]
+        },
+        "(1, 3)": {
+          "reconstructed_m": 3.0399999618530273,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 33423,
+              "record_ns": 1796202897507804693,
+              "stamp_ns": 1796202897507577483,
+              "src": 1,
+              "dst": 3,
+              "rolling": 47914,
+              "distance_m": 3.0399999618530273
+            }
+          ]
+        },
+        "(2, 3)": {
+          "reconstructed_m": 2.9500000476837163,
+          "matched": true,
+          "matching_input": [
+            {
+              "box": 201,
+              "message_id": 33425,
+              "record_ns": 1796202897523902164,
+              "stamp_ns": 1796202897508613959,
+              "src": 2,
+              "dst": 3,
+              "rolling": 47913,
+              "distance_m": 2.950000047683716
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "interpretation": "At least these outputs use nearby Header timestamps that cannot all be matched to the same reported rolling. This is a timing/epoch semantic limitation; it does not establish physical sampling synchronization."
+}

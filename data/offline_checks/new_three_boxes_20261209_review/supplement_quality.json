@@ -1,0 +1,759 @@
+{
+  "A_1051": {
+    "gnss_precision": {
+      "201": {
+        "status": {
+          "0": 3569
+        },
+        "cov_type": {
+          "3": 3569
+        },
+        "finite_position_count": 3569,
+        "lla_exact_float32_valid": true,
+        "height_extent_m": 6.800032879972729,
+        "cov_median_m2": {
+          "cov_e": 1.437601002286911,
+          "cov_n": 1.5901210938014998,
+          "cov_u": 4.94617589819336
+        },
+        "cov_nonfinite_count": {
+          "cov_e": 0,
+          "cov_n": 0,
+          "cov_u": 0
+        }
+      },
+      "202": {
+        "status": {
+          "0": 3570
+        },
+        "cov_type": {
+          "3": 3570
+        },
+        "finite_position_count": 3570,
+        "lla_exact_float32_valid": true,
+        "height_extent_m": 13.270590113811158,
+        "cov_median_m2": {
+          "cov_e": 1.6615210885086071,
+          "cov_n": 1.7397610150947571,
+          "cov_u": 5.331481070465088
+        },
+        "cov_nonfinite_count": {
+          "cov_e": 0,
+          "cov_n": 0,
+          "cov_u": 0
+        }
+      },
+      "203": {
+        "status": {
+          "0": 3568,
+          "-1": 1
+        },
+        "cov_type": {
+          "3": 3569
+        },
+        "finite_position_count": 3568,
+        "lla_exact_float32_valid": true,
+        "height_extent_m": 14.09877657988872,
+        "cov_median_m2": {
+          "cov_e": 1.5800489232788095,
+          "cov_n": 1.7213440950927748,
+          "cov_u": 5.2808044470749
+        },
+        "cov_nonfinite_count": {
+          "cov_e": 4,
+          "cov_n": 4,
+          "cov_u": 4
+        }
+      }
+    },
+    "ranges": {
+      "201": {
+        "count": 175428,
+        "directions": {
+          "12": 29451,
+          "13": 29495,
+          "21": 29990,
+          "23": 30550,
+          "31": 28081,
+          "32": 27861
+        },
+        "nonfinite": 0,
+        "nonpositive": 16,
+        "over100m": 0,
+        "max_positive_m": 57.25
+      },
+      "202": {
+        "count": 175521,
+        "directions": {
+          "23": 30602,
+          "21": 30036,
+          "12": 29451,
+          "13": 29493,
+          "31": 28080,
+          "32": 27859
+        },
+        "nonfinite": 0,
+        "nonpositive": 16,
+        "over100m": 0,
+        "max_positive_m": 57.25
+      },
+      "203": {
+        "count": 175323,
+        "directions": {
+          "32": 27858,
+          "31": 28078,
+          "12": 29446,
+          "13": 29489,
+          "21": 29946,
+          "23": 30506
+        },
+        "nonfinite": 0,
+        "nonpositive": 16,
+        "over100m": 0,
+        "max_positive_m": 57.25
+      }
+    },
+    "consistent_distance_sensitivity": {
+      "12": {
+        "all_slant": {
+          "n": 3418,
+          "mean": -0.09935023773850687,
+          "rms": 2.245003630976381,
+          "abs_p95": 3.490824966228585,
+          "max_abs": 22.84443992204491
+        },
+        "all_horizontal": {
+          "n": 3418,
+          "mean": 0.950541300462402,
+          "rms": 1.7980472951335242,
+          "abs_p95": 2.302606319330769,
+          "max_abs": 22.849341246168223
+        },
+        "uwb_under100m_slant": {
+          "n": 3418,
+          "mean": -0.09935023773850687,
+          "rms": 2.245003630976381,
+          "abs_p95": 3.490824966228585,
+          "max_abs": 22.84443992204491
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      },
+      "13": {
+        "all_slant": {
+          "n": 3400,
+          "mean": 0.7115391880328801,
+          "rms": 1.3335208791616813,
+          "abs_p95": 2.1909766761596368,
+          "max_abs": 24.06885884430863
+        },
+        "all_horizontal": {
+          "n": 3400,
+          "mean": 0.9838158666605623,
+          "rms": 1.3445906478158705,
+          "abs_p95": 2.369563011140614,
+          "max_abs": 24.075456675047683
+        },
+        "uwb_under100m_slant": {
+          "n": 3400,
+          "mean": 0.7115391880328801,
+          "rms": 1.3335208791616813,
+          "abs_p95": 2.1909766761596368,
+          "max_abs": 24.06885884430863
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      },
+      "21": {
+        "all_slant": {
+          "n": 3464,
+          "mean": -0.09873849084803589,
+          "rms": 2.206011653574881,
+          "abs_p95": 3.508207904575445,
+          "max_abs": 22.84443992204491
+        },
+        "all_horizontal": {
+          "n": 3464,
+          "mean": 0.9465413790319792,
+          "rms": 1.7516304092954973,
+          "abs_p95": 2.275428898439429,
+          "max_abs": 22.849341246168223
+        },
+        "uwb_under100m_slant": {
+          "n": 3464,
+          "mean": -0.09873849084803589,
+          "rms": 2.206011653574881,
+          "abs_p95": 3.508207904575445,
+          "max_abs": 22.84443992204491
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      },
+      "23": {
+        "all_slant": {
+          "n": 3494,
+          "mean": -1.299106913491938,
+          "rms": 2.956496353762273,
+          "abs_p95": 5.636263402182124,
+          "max_abs": 22.526824804314074
+        },
+        "all_horizontal": {
+          "n": 3494,
+          "mean": 1.3254452633276743,
+          "rms": 1.8053549662403623,
+          "abs_p95": 3.644803898767015,
+          "max_abs": 22.53741975905712
+        },
+        "uwb_under100m_slant": {
+          "n": 3494,
+          "mean": -1.299106913491938,
+          "rms": 2.956496353762273,
+          "abs_p95": 5.636263402182124,
+          "max_abs": 22.526824804314074
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      },
+      "31": {
+        "all_slant": {
+          "n": 3353,
+          "mean": 0.7114520415772234,
+          "rms": 1.3240791277517914,
+          "abs_p95": 2.2192663483036776,
+          "max_abs": 21.808860522775426
+        },
+        "all_horizontal": {
+          "n": 3353,
+          "mean": 0.9914287042632481,
+          "rms": 1.3293126663223385,
+          "abs_p95": 2.4036847121844302,
+          "max_abs": 21.81545835351448
+        },
+        "uwb_under100m_slant": {
+          "n": 3353,
+          "mean": 0.7114520415772234,
+          "rms": 1.3240791277517914,
+          "abs_p95": 2.2192663483036776,
+          "max_abs": 21.808860522775426
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      },
+      "32": {
+        "all_slant": {
+          "n": 3363,
+          "mean": -1.3376923344227296,
+          "rms": 2.9810536241636103,
+          "abs_p95": 5.637604172602093,
+          "max_abs": 20.26682457543224
+        },
+        "all_horizontal": {
+          "n": 3363,
+          "mean": 1.3399626019430104,
+          "rms": 1.8144643730756242,
+          "abs_p95": 3.6545700460607633,
+          "max_abs": 20.277419530175283
+        },
+        "uwb_under100m_slant": {
+          "n": 3363,
+          "mean": -1.3376923344227296,
+          "rms": 2.9810536241636103,
+          "abs_p95": 5.637604172602093,
+          "max_abs": 20.26682457543224
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      }
+    },
+    "large_measurements_raw_decode": []
+  },
+  "B_1439": {
+    "gnss_precision": {
+      "201": {
+        "status": {
+          "0": 5086
+        },
+        "cov_type": {
+          "3": 5086
+        },
+        "finite_position_count": 5086,
+        "lla_exact_float32_valid": true,
+        "height_extent_m": 9.31086357261146,
+        "cov_median_m2": {
+          "cov_e": 1.907161115898134,
+          "cov_n": 1.988099905872346,
+          "cov_u": 5.743212458944328
+        },
+        "cov_nonfinite_count": {
+          "cov_e": 0,
+          "cov_n": 0,
+          "cov_u": 0
+        }
+      },
+      "202": {
+        "status": {
+          "0": 5087
+        },
+        "cov_type": {
+          "3": 5087
+        },
+        "finite_position_count": 5087,
+        "lla_exact_float32_valid": true,
+        "height_extent_m": 12.601054240680138,
+        "cov_median_m2": {
+          "cov_e": 2.4869290691814427,
+          "cov_n": 2.1756250703334814,
+          "cov_u": 5.948720469669354
+        },
+        "cov_nonfinite_count": {
+          "cov_e": 0,
+          "cov_n": 0,
+          "cov_u": 0
+        }
+      },
+      "203": {
+        "status": {
+          "0": 5086
+        },
+        "cov_type": {
+          "3": 5086
+        },
+        "finite_position_count": 5086,
+        "lla_exact_float32_valid": true,
+        "height_extent_m": 13.860529299079953,
+        "cov_median_m2": {
+          "cov_e": 2.0220841437492396,
+          "cov_n": 2.010723951316834,
+          "cov_u": 5.755200661396032
+        },
+        "cov_nonfinite_count": {
+          "cov_e": 2,
+          "cov_n": 2,
+          "cov_u": 2
+        }
+      }
+    },
+    "ranges": {
+      "201": {
+        "count": 169722,
+        "directions": {
+          "12": 42004,
+          "13": 40858,
+          "21": 42176,
+          "23": 44684
+        },
+        "nonfinite": 0,
+        "nonpositive": 5,
+        "over100m": 1,
+        "max_positive_m": 655.3499755859375
+      },
+      "202": {
+        "count": 169805,
+        "directions": {
+          "23": 44727,
+          "21": 42221,
+          "13": 40856,
+          "12": 42001
+        },
+        "nonfinite": 0,
+        "nonpositive": 5,
+        "over100m": 1,
+        "max_positive_m": 655.3499755859375
+      },
+      "203": {
+        "count": 0,
+        "directions": {},
+        "nonfinite": 0,
+        "nonpositive": 0,
+        "over100m": 0,
+        "max_positive_m": null
+      }
+    },
+    "consistent_distance_sensitivity": {
+      "12": {
+        "all_slant": {
+          "n": 4832,
+          "mean": 0.5075984142158204,
+          "rms": 1.5505185870551,
+          "abs_p95": 2.646413402480162,
+          "max_abs": 23.19419978601296
+        },
+        "all_horizontal": {
+          "n": 4832,
+          "mean": 0.7660829086861964,
+          "rms": 1.6714501693797617,
+          "abs_p95": 2.9632259442032756,
+          "max_abs": 23.20109669731419
+        },
+        "uwb_under100m_slant": {
+          "n": 4832,
+          "mean": 0.5075984142158204,
+          "rms": 1.5505185870551,
+          "abs_p95": 2.646413402480162,
+          "max_abs": 23.19419978601296
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      },
+      "13": {
+        "all_slant": {
+          "n": 4794,
+          "mean": 0.29473301524395423,
+          "rms": 1.340733884517472,
+          "abs_p95": 1.9809732191068594,
+          "max_abs": 32.73528576216175
+        },
+        "all_horizontal": {
+          "n": 4794,
+          "mean": 0.7870604093746988,
+          "rms": 1.3204095940605833,
+          "abs_p95": 2.06884078395114,
+          "max_abs": 32.789035097131695
+        },
+        "uwb_under100m_slant": {
+          "n": 4794,
+          "mean": 0.29473301524395423,
+          "rms": 1.340733884517472,
+          "abs_p95": 1.9809732191068594,
+          "max_abs": 32.73528576216175
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      },
+      "21": {
+        "all_slant": {
+          "n": 4850,
+          "mean": 0.5055053818660972,
+          "rms": 1.5308193194899509,
+          "abs_p95": 2.6470540391439266,
+          "max_abs": 23.204198107546162
+        },
+        "all_horizontal": {
+          "n": 4850,
+          "mean": 0.7652218890274504,
+          "rms": 1.653698737701907,
+          "abs_p95": 2.963226420777127,
+          "max_abs": 23.21109501884739
+        },
+        "uwb_under100m_slant": {
+          "n": 4850,
+          "mean": 0.5055053818660972,
+          "rms": 1.5308193194899509,
+          "abs_p95": 2.6470540391439266,
+          "max_abs": 23.204198107546162
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      },
+      "23": {
+        "all_slant": {
+          "n": 5005,
+          "mean": -0.4163330953921102,
+          "rms": 9.288334450003921,
+          "abs_p95": 3.58811719753327,
+          "max_abs": 646.8810249087884
+        },
+        "all_horizontal": {
+          "n": 5005,
+          "mean": 1.1640771433291082,
+          "rms": 9.318120258869344,
+          "abs_p95": 2.9300223105456076,
+          "max_abs": 648.9003524125617
+        },
+        "uwb_under100m_slant": {
+          "n": 5004,
+          "mean": -0.5456890822034973,
+          "rms": 1.632876268016205,
+          "abs_p95": 3.587801204063737,
+          "max_abs": 5.3975079090815505
+        },
+        "excluded_100m_or_above": 1,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      },
+      "31": {
+        "all_slant": {
+          "n": 0
+        },
+        "all_horizontal": {
+          "n": 0
+        },
+        "uwb_under100m_slant": {
+          "n": 0
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      },
+      "32": {
+        "all_slant": {
+          "n": 0
+        },
+        "all_horizontal": {
+          "n": 0
+        },
+        "uwb_under100m_slant": {
+          "n": 0
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      }
+    },
+    "large_measurements_raw_decode": [
+      {
+        "receiver": 201,
+        "db_path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box201_20261209_063913_606560/uwb_gnss/uwb_gnss_0.db3",
+        "row_id": 45156,
+        "header_ns": 1796799532094133203,
+        "record_ns": 1796799532107784365,
+        "src": 2,
+        "dst": 3,
+        "rolling": 15056,
+        "distance_m": 655.3499755859375,
+        "serialized_hex": "000100002cfc186bd35b9c05090000007577625f6c696e6b000000000200000003000000d03a000066d62344"
+      },
+      {
+        "receiver": 202,
+        "db_path": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/preflight_box202_20261209_063914_525268/uwb_gnss/uwb_gnss_0.db3",
+        "row_id": 45206,
+        "header_ns": 1796799532094133203,
+        "record_ns": 1796799532094424581,
+        "src": 2,
+        "dst": 3,
+        "rolling": 15056,
+        "distance_m": 655.3499755859375,
+        "serialized_hex": "000100002cfc186bd35b9c05090000007577625f6c696e6b000000000200000003000000d03a000066d62344"
+      }
+    ]
+  },
+  "C_1612": {
+    "gnss_precision": {
+      "201": {
+        "status": {
+          "0": 4678
+        },
+        "cov_type": {
+          "3": 4678
+        },
+        "finite_position_count": 4678,
+        "lla_exact_float32_valid": true,
+        "height_extent_m": 9.9483998464211,
+        "cov_median_m2": {
+          "cov_e": 2.2861438932952893,
+          "cov_n": 1.822500064373017,
+          "cov_u": 5.750404009147644
+        },
+        "cov_nonfinite_count": {
+          "cov_e": 0,
+          "cov_n": 0,
+          "cov_u": 0
+        }
+      },
+      "202": {
+        "status": {
+          "0": 4479
+        },
+        "cov_type": {
+          "3": 4479
+        },
+        "finite_position_count": 4479,
+        "lla_exact_float32_valid": true,
+        "height_extent_m": 8.665839556460412,
+        "cov_median_m2": {
+          "cov_e": 2.044899849987033,
+          "cov_n": 1.7239689048347486,
+          "cov_u": 5.7025440546569826
+        },
+        "cov_nonfinite_count": {
+          "cov_e": 0,
+          "cov_n": 0,
+          "cov_u": 0
+        }
+      },
+      "203": {
+        "status": {
+          "0": 4569
+        },
+        "cov_type": {
+          "3": 4569
+        },
+        "finite_position_count": 4569,
+        "lla_exact_float32_valid": true,
+        "height_extent_m": 12.945330315305252,
+        "cov_median_m2": {
+          "cov_e": 1.9599999332427984,
+          "cov_n": 1.6383999267578133,
+          "cov_u": 5.6977694006500315
+        },
+        "cov_nonfinite_count": {
+          "cov_e": 0,
+          "cov_n": 0,
+          "cov_u": 0
+        }
+      }
+    },
+    "ranges": {
+      "201": {
+        "count": 139765,
+        "directions": {
+          "12": 32715,
+          "13": 34542,
+          "21": 32584,
+          "23": 39924
+        },
+        "nonfinite": 0,
+        "nonpositive": 13,
+        "over100m": 0,
+        "max_positive_m": 57.790000915527344
+      },
+      "202": {
+        "count": 135037,
+        "directions": {
+          "21": 31603,
+          "23": 38558,
+          "13": 33188,
+          "12": 31688
+        },
+        "nonfinite": 0,
+        "nonpositive": 13,
+        "over100m": 0,
+        "max_positive_m": 57.790000915527344
+      },
+      "203": {
+        "count": 0,
+        "directions": {},
+        "nonfinite": 0,
+        "nonpositive": 0,
+        "over100m": 0,
+        "max_positive_m": null
+      }
+    },
+    "consistent_distance_sensitivity": {
+      "12": {
+        "all_slant": {
+          "n": 3863,
+          "mean": 0.09398620084160876,
+          "rms": 1.5839955859362933,
+          "abs_p95": 2.1475548396913227,
+          "max_abs": 26.292924189804292
+        },
+        "all_horizontal": {
+          "n": 3863,
+          "mean": 0.3951792231258776,
+          "rms": 1.5381604341997375,
+          "abs_p95": 2.0779938854369995,
+          "max_abs": 26.29897221519607
+        },
+        "uwb_under100m_slant": {
+          "n": 3863,
+          "mean": 0.09398620084160876,
+          "rms": 1.5839955859362933,
+          "abs_p95": 2.1475548396913227,
+          "max_abs": 26.292924189804292
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      },
+      "13": {
+        "all_slant": {
+          "n": 4067,
+          "mean": 0.008393288778195986,
+          "rms": 1.5032543773413312,
+          "abs_p95": 2.0908242219672455,
+          "max_abs": 27.540032683949914
+        },
+        "all_horizontal": {
+          "n": 4067,
+          "mean": 0.7144164437247604,
+          "rms": 1.501644633535329,
+          "abs_p95": 2.1296640209731947,
+          "max_abs": 27.54828474736934
+        },
+        "uwb_under100m_slant": {
+          "n": 4067,
+          "mean": 0.008393288778195986,
+          "rms": 1.5032543773413312,
+          "abs_p95": 2.0908242219672455,
+          "max_abs": 27.540032683949914
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      },
+      "21": {
+        "all_slant": {
+          "n": 3911,
+          "mean": 0.06421351126996556,
+          "rms": 1.5753532821275238,
+          "abs_p95": 2.132874098881607,
+          "max_abs": 26.292924189804292
+        },
+        "all_horizontal": {
+          "n": 3911,
+          "mean": 0.37510314889800356,
+          "rms": 1.5226107023060624,
+          "abs_p95": 2.0537252553019076,
+          "max_abs": 26.29897221519607
+        },
+        "uwb_under100m_slant": {
+          "n": 3911,
+          "mean": 0.06421351126996556,
+          "rms": 1.5753532821275238,
+          "abs_p95": 2.132874098881607,
+          "max_abs": 26.292924189804292
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      },
+      "23": {
+        "all_slant": {
+          "n": 4369,
+          "mean": -0.39314245780648116,
+          "rms": 1.7742199899598823,
+          "abs_p95": 4.078970203391071,
+          "max_abs": 6.589663747993123
+        },
+        "all_horizontal": {
+          "n": 4369,
+          "mean": 0.7348001296641925,
+          "rms": 1.0299729206513857,
+          "abs_p95": 2.022582985567273,
+          "max_abs": 3.357328505215507
+        },
+        "uwb_under100m_slant": {
+          "n": 4369,
+          "mean": -0.39314245780648116,
+          "rms": 1.7742199899598823,
+          "abs_p95": 4.078970203391071,
+          "max_abs": 6.589663747993123
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      },
+      "31": {
+        "all_slant": {
+          "n": 0
+        },
+        "all_horizontal": {
+          "n": 0
+        },
+        "uwb_under100m_slant": {
+          "n": 0
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      },
+      "32": {
+        "all_slant": {
+          "n": 0
+        },
+        "all_horizontal": {
+          "n": 0
+        },
+        "uwb_under100m_slant": {
+          "n": 0
+        },
+        "excluded_100m_or_above": 0,
+        "note": "100m is an explicitly labeled sensitivity calculation only; all raw values and primary RMS are retained; horizontal comparison omits height."
+      }
+    },
+    "large_measurements_raw_decode": []
+  }
+}

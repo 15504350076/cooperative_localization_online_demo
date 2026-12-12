@@ -1,0 +1,14 @@
+{
+  "processed_minutes": 10.016662,
+  "snapshot_rows": 12001,
+  "status_counts": {
+    "0": 229,
+    "2": 1332,
+    "3": 10244,
+    "7": 196
+  },
+  "ready_rows": 0,
+  "corrections": 0,
+  "accepted_ranges": 15619,
+  "rejected_ranges": 280
+}

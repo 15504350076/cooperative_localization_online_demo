@@ -1,0 +1,32 @@
+[
+  {
+    "batch": "A_1051",
+    "script": "evaluate_main.py",
+    "exit": 0
+  },
+  {
+    "batch": "A_1051",
+    "script": "geometry_and_phases.py",
+    "exit": 0
+  },
+  {
+    "batch": "B_1439",
+    "script": "evaluate_main.py",
+    "exit": 0
+  },
+  {
+    "batch": "B_1439",
+    "script": "geometry_and_phases.py",
+    "exit": 0
+  },
+  {
+    "batch": "C_1612",
+    "script": "evaluate_main.py",
+    "exit": 0
+  },
+  {
+    "batch": "C_1612",
+    "script": "geometry_and_phases.py",
+    "exit": 0
+  }
+]

@@ -1,0 +1,211 @@
+{
+  "raw": {
+    "summary": {
+      "ok": true,
+      "rate": "raw",
+      "yaw_case": "nominal",
+      "imu_count": 88343,
+      "range_count": 1436,
+      "accepted_ranges": 779,
+      "frames": 299,
+      "valid_frames": 0,
+      "wall_s": 44.548763137,
+      "simulation_s": 30,
+      "imu_dispositions": {
+        "0": 3,
+        "1": 88340
+      },
+      "range_dispositions": {
+        "0": 779,
+        "1": 547,
+        "6": 110
+      }
+    },
+    "final_distance_m": [
+      4.8467074378652235,
+      67.04460003927154,
+      68.59647372911662
+    ],
+    "max_distance_m": [
+      17.87598091298124,
+      67.04460003927154,
+      68.59647372911662
+    ],
+    "max_position_change_m": 1902.8699282671728,
+    "ins_final_relative_xyz_m": [
+      [
+        4.668021466302706,
+        -0.3457654436658856,
+        -9.774707163892057
+      ],
+      [
+        1.828125062036759,
+        1.9742769144853747,
+        -8.970445009745381
+      ]
+    ]
+  },
+  "aligned": {
+    "summary": {
+      "ok": true,
+      "rate": "aligned200",
+      "yaw_case": "nominal",
+      "imu_count": 18003,
+      "range_count": 1436,
+      "accepted_ranges": 701,
+      "frames": 300,
+      "valid_frames": 300,
+      "wall_s": 9.20405689,
+      "simulation_s": 30,
+      "imu_dispositions": {
+        "0": 3,
+        "1": 18000
+      },
+      "range_dispositions": {
+        "0": 701,
+        "1": 589,
+        "6": 146
+      }
+    },
+    "final_distance_m": [
+      119.21824313343596,
+      3.165246610754411,
+      118.80370191826303
+    ],
+    "max_distance_m": [
+      119.21824313343596,
+      4.179863894349202,
+      118.80370191826303
+    ],
+    "max_position_change_m": 516.9019854289921,
+    "ins_final_relative_xyz_m": [
+      [
+        4.6667819700789845,
+        -0.35069813445913445,
+        -9.843545296366864
+      ],
+      [
+        1.8171563032756493,
+        1.9770670532974568,
+        -9.030215328478556
+      ]
+    ]
+  },
+  "ideal": {
+    "summary": {
+      "ok": true,
+      "rate": "aligned200",
+      "yaw_case": "nominal",
+      "imu_count": 18003,
+      "range_count": 1436,
+      "accepted_ranges": 564,
+      "frames": 300,
+      "valid_frames": 300,
+      "wall_s": 9.38422991,
+      "simulation_s": 30,
+      "imu_dispositions": {
+        "0": 3,
+        "1": 18000
+      },
+      "range_dispositions": {
+        "0": 564,
+        "1": 641,
+        "6": 231
+      }
+    },
+    "final_distance_m": [
+      399.87450066893956,
+      3.2227124363079183,
+      402.47561524273726
+    ],
+    "max_distance_m": [
+      399.87450066893956,
+      4.795812621790599,
+      402.47561524273726
+    ],
+    "max_position_change_m": 1190.4406701820026,
+    "ins_final_relative_xyz_m": [
+      [
+        4.750000000000335,
+        -1.0392809659740246e-12,
+        0.0
+      ],
+      [
+        2.47807374159194,
+        1.9284063861205725,
+        7.993605777301622e-13
+      ]
+    ]
+  },
+  "ideal_imu_constant_ranges": {
+    "summary": {
+      "ok": true,
+      "rate": "aligned200",
+      "yaw_case": "nominal",
+      "imu_count": 18003,
+      "range_count": 1436,
+      "accepted_ranges": 1171,
+      "frames": 300,
+      "valid_frames": 300,
+      "wall_s": 9.03101534,
+      "simulation_s": 30,
+      "imu_dispositions": {
+        "0": 3,
+        "1": 18000
+      },
+      "range_dispositions": {
+        "0": 1171,
+        "1": 265
+      }
+    },
+    "final_distance_m": [
+      4.749999999999973,
+      3.14000010490418,
+      2.980000019073476
+    ],
+    "max_distance_m": [
+      4.750000000000006,
+      3.140000104904191,
+      2.9800000190735028
+    ],
+    "max_position_change_m": 8.063516732156252e-13,
+    "ins_final_relative_xyz_m": [
+      [
+        4.750000000000335,
+        -1.0392809659740246e-12,
+        0.0
+      ],
+      [
+        2.47807374159194,
+        1.9284063861205725,
+        7.993605777301622e-13
+      ]
+    ]
+  },
+  "initialization_independent_rotation_check": {
+    "201": {
+      "rotated_mean_specific_force": [
+        -7.604594037813328e-16,
+        1.1102230246251565e-15,
+        9.824191429246186
+      ],
+      "gyro_bias_max_abs_difference": 1.6479873021779667e-17
+    },
+    "202": {
+      "rotated_mean_specific_force": [
+        1.929879867024198e-17,
+        -1.3877787807814457e-15,
+        9.802384886430882
+      ],
+      "gyro_bias_max_abs_difference": 6.938893903907228e-18
+    },
+    "203": {
+      "rotated_mean_specific_force": [
+        5.163004626693862e-17,
+        -3.608224830031759e-16,
+        9.803510961391055
+      ],
+      "gyro_bias_max_abs_difference": 6.288372600415926e-18
+    }
+  }
+}

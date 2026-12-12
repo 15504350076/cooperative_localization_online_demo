@@ -1,0 +1,129 @@
+{
+  "cases": [
+    {
+      "name": "A_1051_transition_600s_gate1_clean",
+      "start_ns": 1796785540050404055,
+      "end_ns": 1796786140050404055,
+      "criterion": "First600s from the identical transition start. Fixed1m initialization motion gate; all other settings unchanged. This tests persistence after the150s diagnostic and is not a full-record evaluation.",
+      "batch": "A_1051",
+      "duration_s": 600.0,
+      "input_file": "A_1051_transition_600s_gate1_clean_input.csv",
+      "output_file": "A_1051_transition_600s_gate1_clean_output.csv",
+      "raw_imu_count": [
+        599981,
+        599956,
+        599958
+      ],
+      "range_count": 27010,
+      "nonfinite_ranges_excluded": 0,
+      "gnss_initialization_window": {
+        "201": {
+          "n": 9,
+          "first10s_xy_extent_m": 6.899688856415553e-10,
+          "first10s_displacement_m": 3.0789119891667493e-10
+        },
+        "202": {
+          "n": 10,
+          "first10s_xy_extent_m": 0.7025938074354069,
+          "first10s_displacement_m": 1.847703270681768e-06
+        },
+        "203": {
+          "n": 10,
+          "first10s_xy_extent_m": 9.23567111630528e-08,
+          "first10s_displacement_m": 9.23567111630528e-08
+        }
+      },
+      "input_sha256": "e2e8ee68ae5783c44ccb6c2ba7e5fb46c468b040f67744553415af700182a027",
+      "baseline_name": "A_1051_transition_600s_gate1",
+      "removed_ranges": [
+        {
+          "timestamp_ns": 1796786028360258459,
+          "src": 1,
+          "dst": 3,
+          "distance_m": 0.0
+        },
+        {
+          "timestamp_ns": 1796786028361006997,
+          "src": 3,
+          "dst": 1,
+          "distance_m": 0.0
+        },
+        {
+          "timestamp_ns": 1796786136275605942,
+          "src": 2,
+          "dst": 3,
+          "distance_m": 0.0
+        }
+      ],
+      "imu_rows_unchanged": 1799895,
+      "imu_row_stream_sha256": "75945b331650f36096d928d43b48b362ee8af61e4fca4b9f9ee3f742ead75f36"
+    },
+    {
+      "name": "B_1439_transition_600s_gate1_clean",
+      "start_ns": 1796799331051847260,
+      "end_ns": 1796799931051847260,
+      "criterion": "First600s from the identical transition start. Fixed1m initialization motion gate; all other settings unchanged. This tests persistence after the150s diagnostic and is not a full-record evaluation.",
+      "batch": "B_1439",
+      "duration_s": 600.0,
+      "input_file": "B_1439_transition_600s_gate1_clean_input.csv",
+      "output_file": "B_1439_transition_600s_gate1_clean_output.csv",
+      "raw_imu_count": [
+        574925,
+        599943,
+        599934
+      ],
+      "range_count": 18827,
+      "nonfinite_ranges_excluded": 0,
+      "gnss_initialization_window": {
+        "201": {
+          "n": 10,
+          "first10s_xy_extent_m": 8.133574994473053e-09,
+          "first10s_displacement_m": 8.126793854512952e-09
+        },
+        "202": {
+          "n": 11,
+          "first10s_xy_extent_m": 9.716522276032724e-08,
+          "first10s_displacement_m": 9.716522276032724e-08
+        },
+        "203": {
+          "n": 11,
+          "first10s_xy_extent_m": 1.3363525393255178e-08,
+          "first10s_displacement_m": 1.3318236255874636e-08
+        }
+      },
+      "input_sha256": "7bcd465d8212f0803fba8c7686592c0ea40270d764796e1046be7a4301aa24f3",
+      "baseline_name": "B_1439_transition_600s_gate1",
+      "removed_ranges": [
+        {
+          "timestamp_ns": 1796799436502988652,
+          "src": 2,
+          "dst": 3,
+          "distance_m": 0.0
+        },
+        {
+          "timestamp_ns": 1796799532094133203,
+          "src": 2,
+          "dst": 3,
+          "distance_m": 655.3499755859375
+        },
+        {
+          "timestamp_ns": 1796799541912428227,
+          "src": 2,
+          "dst": 3,
+          "distance_m": 0.0
+        },
+        {
+          "timestamp_ns": 1796799911450160764,
+          "src": 1,
+          "dst": 3,
+          "distance_m": 0.0
+        }
+      ],
+      "imu_rows_unchanged": 1774802,
+      "imu_row_stream_sha256": "cb729199be997caac398661b91be98ce4a7e187e428c31eccce8596de3b95707"
+    }
+  ],
+  "scope": "Same600s intervals, executable,1m motion gate and all noise/initialization parameters as baseline; only data filtering differs. Header/record times and all IMU rows unchanged.",
+  "executable": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/new_three_boxes_20261209_review/evaluate_rte_gate1",
+  "executable_sha256": "7e4c82c64bd327e63c4e481faf9311b23a9d1018205a5fe1b75c96d4da509ab7"
+}

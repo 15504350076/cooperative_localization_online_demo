@@ -1,0 +1,12 @@
+[
+  {
+    "name": "recorded_raw",
+    "exit": 0,
+    "wall_since_launch_s": 485.65959321241826
+  },
+  {
+    "name": "ideal_stationary",
+    "exit": 0,
+    "wall_since_launch_s": 485.6592667461373
+  }
+]

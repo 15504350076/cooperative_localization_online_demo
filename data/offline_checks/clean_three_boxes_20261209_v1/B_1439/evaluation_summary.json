@@ -1,0 +1,256 @@
+{
+  "common_start_ns": 1796798356049989659,
+  "common_end_ns": 1796803440048680158,
+  "common_span_s": 5083.998690499,
+  "gnss_origin_lla": [
+    34.276737213134766,
+    109.00738525390625,
+    412.8276062011719
+  ],
+  "gnss_matching_counts": {
+    "50": 5085,
+    "200": 5085,
+    "500": 5085
+  },
+  "gnss_spans_ms": {
+    "n": 5085,
+    "mean": 2.4510020066863323,
+    "std": 1.3292222096747677,
+    "median": 2.274349,
+    "rms": 2.7882328667945044,
+    "p05": 0.5983912,
+    "p95": 4.9594848,
+    "min": 0.01941,
+    "max": 9.644686,
+    "abs_p95": 4.9594848
+  },
+  "gnss_tracks": {
+    "201": {
+      "count": 5085,
+      "east_extent_m": 293.6964017232608,
+      "north_extent_m": 429.9517494765082,
+      "max_distance_from_own_first_m": 498.52859545521534,
+      "start_end_distance_m": 5.970719376010952
+    },
+    "202": {
+      "count": 5083,
+      "east_extent_m": 300.01610822448447,
+      "north_extent_m": 435.02970120650195,
+      "max_distance_from_own_first_m": 505.75939620245447,
+      "start_end_distance_m": 4.921168542070219
+    },
+    "203": {
+      "count": 5084,
+      "east_extent_m": 292.2857595318246,
+      "north_extent_m": 428.68516860351383,
+      "max_distance_from_own_first_m": 501.2563794111397,
+      "start_end_distance_m": 0.820193747006404
+    }
+  },
+  "directional_consistency": {
+    "12": {
+      "matched": 4832,
+      "gnss_eligible": 5085,
+      "coverage": 0.9502458210422812,
+      "difference": {
+        "n": 4832,
+        "mean": 0.5075984142158204,
+        "std": 1.4650773831743251,
+        "median": 0.45228460917691926,
+        "rms": 1.5505185870551,
+        "p05": -1.6649233212703272,
+        "p95": 2.5893217192380837,
+        "min": -6.397735066120919,
+        "max": 23.19419978601296,
+        "abs_p95": 2.646413402480162
+      },
+      "time_delta_ms": {
+        "n": 4832,
+        "mean": -0.04622030774006616,
+        "std": 39.11115337049174,
+        "median": 0.34212699999999996,
+        "rms": 39.11118068132149,
+        "p05": -64.7815028,
+        "p95": 61.91311164999999,
+        "min": -99.632761,
+        "max": 99.933226,
+        "abs_p95": 82.22006009999998
+      }
+    },
+    "13": {
+      "matched": 4794,
+      "gnss_eligible": 5085,
+      "coverage": 0.9427728613569322,
+      "difference": {
+        "n": 4794,
+        "mean": 0.29473301524395423,
+        "std": 1.307937230458143,
+        "median": 0.5124431650663575,
+        "rms": 1.340733884517472,
+        "p05": -1.843461800821279,
+        "p95": 1.6653115494862774,
+        "min": -6.881875682061171,
+        "max": 32.73528576216175,
+        "abs_p95": 1.9809732191068594
+      },
+      "time_delta_ms": {
+        "n": 4794,
+        "mean": -0.5745118231122235,
+        "std": 39.678071500797394,
+        "median": -0.629712,
+        "rms": 39.6822305554676,
+        "p05": -68.77946569999999,
+        "p95": 65.54484919999999,
+        "min": -99.872349,
+        "max": 99.979817,
+        "abs_p95": 83.92027225
+      }
+    },
+    "21": {
+      "matched": 4850,
+      "gnss_eligible": 5085,
+      "coverage": 0.9537856440511308,
+      "difference": {
+        "n": 4850,
+        "mean": 0.5055053818660972,
+        "std": 1.444947091705467,
+        "median": 0.44950727255744827,
+        "rms": 1.5308193194899509,
+        "p05": -1.6610628590876697,
+        "p95": 2.5902161274395086,
+        "min": -6.377735085194406,
+        "max": 23.204198107546162,
+        "abs_p95": 2.6470540391439266
+      },
+      "time_delta_ms": {
+        "n": 4850,
+        "mean": 0.379606067628866,
+        "std": 38.63932283725178,
+        "median": 0.6492365,
+        "rms": 38.641187482891205,
+        "p05": -62.504121149999996,
+        "p95": 62.23281570000001,
+        "min": -99.861233,
+        "max": 99.936153,
+        "abs_p95": 80.60180255
+      }
+    },
+    "23": {
+      "matched": 5005,
+      "gnss_eligible": 5085,
+      "coverage": 0.984267453294002,
+      "difference": {
+        "n": 5005,
+        "mean": -0.5461372863526696,
+        "std": 1.5391687178866853,
+        "median": -0.03134581722205532,
+        "rms": 1.6331889901862553,
+        "p05": -3.587794948234513,
+        "p95": 1.2717225971603632,
+        "min": -5.3975079090815505,
+        "max": 3.0069425044222253,
+        "abs_p95": 3.587794948234513
+      },
+      "time_delta_ms": {
+        "n": 5005,
+        "mean": -0.19243603876123877,
+        "std": 36.79644138564247,
+        "median": -0.107247,
+        "rms": 36.796944577995006,
+        "p05": -53.329308399999995,
+        "p95": 50.31679380000004,
+        "min": -99.753384,
+        "max": 99.827128,
+        "abs_p95": 76.79765260000003
+      }
+    }
+  },
+  "reciprocal": {
+    "12": {
+      "n": 39176,
+      "mean": 2.9354116029098663e-05,
+      "std": 0.04779593158237846,
+      "median": 0.0,
+      "rms": 0.047795940596367915,
+      "p05": -0.01999950408935547,
+      "p95": 0.010000228881835938,
+      "min": -1.8299999237060547,
+      "max": 2.299999237060547,
+      "abs_p95": 0.019999980926513672
+    },
+    "13": {
+      "n": 0
+    },
+    "23": {
+      "n": 0
+    }
+  },
+  "formation": {
+    "recorded_clusters": 50678,
+    "clusters": 50649,
+    "complete": 30666,
+    "complete_within_10ms": 30612,
+    "complete_within_50ms": 30613,
+    "valid": 30414,
+    "dispositions": {
+      "INCOMPLETE": 19983,
+      "0": 30414,
+      "SPAN_OVER_10MS": 54,
+      "2": 198
+    },
+    "library_sha256": "dc0f7160a9472aa4dc3c1841a1001286830b81bb631c9344123dd0b54493b6e4",
+    "scope": "common interval, same SDK geometry function as UWB-only node; pooled own one-way ranges, same rolling, max10ms; offline diagnostic, not DDS/online replay"
+  },
+  "longest_common_imu_interval": {
+    "start_ns": 1796798356049989659,
+    "end_ns": 1796798656049989659,
+    "duration_s": 300
+  },
+  "formation_pooled": {
+    "clusters": 50773,
+    "valid": 32238,
+    "valid_fraction_of_observed": 0.6349437693262167,
+    "complete_within_10ms": 32440,
+    "dispositions": {
+      "MISSING_INVALID_OR_SPAN": 18333,
+      "0": 32238,
+      "2": 202
+    },
+    "duplicates_removed": 0,
+    "invalid_measurement_count_all": 0,
+    "valid_rate_hz": 6.341071656892147,
+    "max_valid_output_gap_s": 2.70456747,
+    "scope": "Observed clusters include invalid distances; same rolling split at >100ms; earliest positive all-three-edge10ms window; mean reciprocal directions; unchanged SDK geometry. Offline coverage, not ROS/DDS replay; entirely unobserved rounds are unknown."
+  },
+  "formation_reference201": {
+    "clusters": 50766,
+    "valid": 32217,
+    "valid_fraction_of_observed": 0.6346176574872946,
+    "complete_within_10ms": 32419,
+    "dispositions": {
+      "MISSING_INVALID_OR_SPAN": 18347,
+      "0": 32217,
+      "2": 202
+    },
+    "duplicates_removed": 0,
+    "invalid_measurement_count_all": 0,
+    "valid_rate_hz": 6.336941050006027,
+    "max_valid_output_gap_s": 2.70456747,
+    "scope": "Observed clusters include invalid distances; same rolling split at >100ms; earliest positive all-three-edge10ms window; mean reciprocal directions; unchanged SDK geometry. Offline coverage, not ROS/DDS replay; entirely unobserved rounds are unknown."
+  },
+  "shared_input_counts": {
+    "201": {
+      "12": 42003,
+      "13": 40857,
+      "21": 42175,
+      "23": 44681
+    },
+    "202": {
+      "23": 44724,
+      "21": 42220,
+      "13": 40855,
+      "12": 42000
+    },
+    "203": {}
+  }
+}

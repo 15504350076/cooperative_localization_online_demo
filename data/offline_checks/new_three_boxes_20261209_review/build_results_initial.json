@@ -1,0 +1,30 @@
+[
+  {
+    "command": [
+      "cmake",
+      "-S",
+      "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo",
+      "-B",
+      "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/new_three_boxes_20261209_review/build",
+      "-DCMAKE_BUILD_TYPE=Release",
+      "-DBUILD_TESTING=OFF",
+      "-DZJU_COOP_BUILD_RTE=ON"
+    ],
+    "exit": 0,
+    "wall_s": 0.9862935510464013
+  },
+  {
+    "command": [
+      "cmake",
+      "--build",
+      "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/new_three_boxes_20261209_review/build",
+      "--target",
+      "zju_coop_self_check",
+      "zju_coop_three_rte_self_check",
+      "zju_coop_rte_self_check",
+      "-j2"
+    ],
+    "exit": 2,
+    "wall_s": 10.290436496958137
+  }
+]

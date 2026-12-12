@@ -1,0 +1,43 @@
+{
+  "scope": "bounded startup/continuous-motion diagnostics using unchanged official evaluator, not a full57min RTE performance claim",
+  "cases": [
+    {
+      "name": "startup_prefix",
+      "start_ns": 1796439825173140799,
+      "end_ns": 1796440005173140799,
+      "criterion": "first180s of whole-record common interval, includes initial state and first actual IMU discontinuity",
+      "duration_s": 180.0,
+      "raw_imu_count": [
+        174617,
+        167815,
+        153844
+      ],
+      "range_count": 9545,
+      "input_file": "startup_prefix_rte_input.csv",
+      "output_file": "startup_prefix_rte_output.csv"
+    },
+    {
+      "name": "longest_motion_interval",
+      "start_ns": 1796441067177366000,
+      "end_ns": 1796441285495604000,
+      "criterion": "longest all-three continuous IMU interval with >=20m GNSS XY extent; GNSS used for motion selection only, never filter input/initial position or yaw",
+      "first10s_gnss_displacement_m": {
+        "201": 14.051833789441734,
+        "202": 19.672578963219486,
+        "203": 12.64664291758341
+      },
+      "duration_s": 218.318238,
+      "raw_imu_count": [
+        209653,
+        202870,
+        218285
+      ],
+      "range_count": 8782,
+      "input_file": "longest_motion_interval_rte_input.csv",
+      "output_file": "longest_motion_interval_rte_output.csv"
+    }
+  ],
+  "default_conditions": "5s window,10m initialization motion span, .3m residual, .25m translation std,.1rad yaw std, 200ms solve interval; independent10s raw IMU calibration; zero initial local velocity, equal heights, zero lever arms; AHRS/GNSS excluded from estimator",
+  "initial_velocity_note": "motion-segment restart may begin at nonzero physical velocity; SDK low-variance static-IMU check alone does not establish zero velocity",
+  "receive_time": "modeled zero delay, Header-sorted offline events"
+}

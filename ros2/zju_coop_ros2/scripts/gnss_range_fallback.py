@@ -130,18 +130,6 @@ class GnssRangeFallbackNode(Node):
             + message.header.stamp.nanosec
         )
 
-    def _valid_fix(self, message, stamp_ns):
-        altitude_valid = math.isfinite(message.altitude) or not self._use_altitude
-        return (
-            stamp_ns > 0
-            and message.status >= GnssPosition.STATUS_FIX
-            and math.isfinite(message.latitude)
-            and -90.0 <= message.latitude <= 90.0
-            and math.isfinite(message.longitude)
-            and -180.0 <= message.longitude <= 180.0
-            and altitude_valid
-        )
-
     def _on_node_state(self, message):
         if message.node_id not in self._node_ids:
             return
@@ -184,10 +172,16 @@ class GnssRangeFallbackNode(Node):
         stamp_ns = self._stamp_ns(message)
         if stamp_ns <= self._last_input_stamp[node_id]:
             return
-        if not self._valid_fix(message, stamp_ns):
-            if stamp_ns > 0:
-                self._last_input_stamp[node_id] = stamp_ns
-                self._latest.pop(node_id, None)
+        if not (
+            message.status >= GnssPosition.STATUS_FIX
+            and math.isfinite(message.latitude)
+            and -90.0 <= message.latitude <= 90.0
+            and math.isfinite(message.longitude)
+            and -180.0 <= message.longitude <= 180.0
+            and (math.isfinite(message.altitude) or not self._use_altitude)
+        ):
+            self._last_input_stamp[node_id] = stamp_ns
+            self._latest.pop(node_id, None)
             return
 
         now_ns = self._common_now_ns()

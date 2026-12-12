@@ -1,0 +1,113 @@
+{
+  "ok": true,
+  "bags": [
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box201/imu_camera",
+      "exit": 0,
+      "messages": 3569028,
+      "stdout": "\nFiles:             imu_camera_0.db3\nBag size:          1.3 GiB\nStorage id:        sqlite3\nDuration:          3569.142234698s\nStart:             Dec  9 2026 10:51:45.529899832 (1796784705.529899832)\nEnd:               Dec  9 2026 11:51:14.672134530 (1796788274.672134530)\nMessages:          3569028\nTopic information: Topic: /imu/raw | Type: sensor_msgs/msg/Imu | Count: 3569028 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box201/uwb_gnss",
+      "exit": 0,
+      "messages": 186118,
+      "stdout": "\nFiles:             uwb_gnss_0.db3\nBag size:          15.8 MiB\nStorage id:        sqlite3\nDuration:          3569.150055647s\nStart:             Dec  9 2026 10:51:45.516369890 (1796784705.516369890)\nEnd:               Dec  9 2026 11:51:14.666425537 (1796788274.666425537)\nMessages:          186118\nTopic information: Topic: /gnss/fix | Type: cooperative_interfaces/msg/GnssPosition | Count: 10706 | Serialization Format: cdr\n                   Topic: /uwb/range | Type: cooperative_interfaces/msg/UwbRange | Count: 175412 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box202/imu_camera",
+      "exit": 0,
+      "messages": 3568777,
+      "stdout": "\nFiles:             imu_camera_0.db3\nBag size:          1.3 GiB\nStorage id:        sqlite3\nDuration:          3569.055532759s\nStart:             Dec  9 2026 10:51:46.047731241 (1796784706.047731241)\nEnd:               Dec  9 2026 11:51:15.103264000 (1796788275.103264000)\nMessages:          3568777\nTopic information: Topic: /imu/raw | Type: sensor_msgs/msg/Imu | Count: 3568777 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box202/uwb_gnss",
+      "exit": 0,
+      "messages": 186212,
+      "stdout": "\nFiles:             uwb_gnss_0.db3\nBag size:          15.8 MiB\nStorage id:        sqlite3\nDuration:          3569.057573778s\nStart:             Dec  9 2026 10:51:46.019219704 (1796784706.019219704)\nEnd:               Dec  9 2026 11:51:15.076793482 (1796788275.076793482)\nMessages:          186212\nTopic information: Topic: /gnss/fix | Type: cooperative_interfaces/msg/GnssPosition | Count: 10707 | Serialization Format: cdr\n                   Topic: /uwb/range | Type: cooperative_interfaces/msg/UwbRange | Count: 175505 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box203/imu_camera",
+      "exit": 0,
+      "messages": 3568494,
+      "stdout": "\nFiles:             imu_camera_0.db3\nBag size:          1.3 GiB\nStorage id:        sqlite3\nDuration:          3568.812819693s\nStart:             Dec  9 2026 10:51:46.422379986 (1796784706.422379986)\nEnd:               Dec  9 2026 11:51:15.235199679 (1796788275.235199679)\nMessages:          3568494\nTopic information: Topic: /imu/raw | Type: sensor_msgs/msg/Imu | Count: 3568494 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/A_1051/box203/uwb_gnss",
+      "exit": 0,
+      "messages": 186013,
+      "stdout": "\nFiles:             uwb_gnss_0.db3\nBag size:          15.7 MiB\nStorage id:        sqlite3\nDuration:          3568.751293141s\nStart:             Dec  9 2026 10:51:46.419863782 (1796784706.419863782)\nEnd:               Dec  9 2026 11:51:15.171156923 (1796788275.171156923)\nMessages:          186013\nTopic information: Topic: /gnss/fix | Type: cooperative_interfaces/msg/GnssPosition | Count: 10706 | Serialization Format: cdr\n                   Topic: /uwb/range | Type: cooperative_interfaces/msg/UwbRange | Count: 175307 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box201/imu_camera",
+      "exit": 0,
+      "messages": 4875496,
+      "stdout": "\nFiles:             imu_camera_0.db3\nBag size:          1.8 GiB\nStorage id:        sqlite3\nDuration:          5086.073468515s\nStart:             Dec  9 2026 14:39:14.167925042 (1796798354.167925042)\nEnd:               Dec  9 2026 16:04:00.241393557 (1796803440.241393557)\nMessages:          4875496\nTopic information: Topic: /imu/raw | Type: sensor_msgs/msg/Imu | Count: 4875496 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box201/uwb_gnss",
+      "exit": 0,
+      "messages": 184974,
+      "stdout": "\nFiles:             uwb_gnss_0.db3\nBag size:          16.1 MiB\nStorage id:        sqlite3\nDuration:          5085.975216896s\nStart:             Dec  9 2026 14:39:14.238862474 (1796798354.238862474)\nEnd:               Dec  9 2026 16:04:00.214079370 (1796803440.214079370)\nMessages:          184974\nTopic information: Topic: /gnss/fix | Type: cooperative_interfaces/msg/GnssPosition | Count: 15258 | Serialization Format: cdr\n                   Topic: /uwb/range | Type: cooperative_interfaces/msg/UwbRange | Count: 169716 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box202/imu_camera",
+      "exit": 0,
+      "messages": 5085407,
+      "stdout": "\nFiles:             imu_camera_0.db3\nBag size:          1.9 GiB\nStorage id:        sqlite3\nDuration:          5085.834293999s\nStart:             Dec  9 2026 14:39:15.346158541 (1796798355.346158541)\nEnd:               Dec  9 2026 16:04:01.180452540 (1796803441.180452540)\nMessages:          5085407\nTopic information: Topic: /imu/raw | Type: sensor_msgs/msg/Imu | Count: 5085407 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box202/uwb_gnss",
+      "exit": 0,
+      "messages": 185058,
+      "stdout": "\nFiles:             uwb_gnss_0.db3\nBag size:          16.1 MiB\nStorage id:        sqlite3\nDuration:          5086.077198682s\nStart:             Dec  9 2026 14:39:15.041116511 (1796798355.041116511)\nEnd:               Dec  9 2026 16:04:01.118315193 (1796803441.118315193)\nMessages:          185058\nTopic information: Topic: /gnss/fix | Type: cooperative_interfaces/msg/GnssPosition | Count: 15259 | Serialization Format: cdr\n                   Topic: /uwb/range | Type: cooperative_interfaces/msg/UwbRange | Count: 169799 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box203/imu_camera",
+      "exit": 0,
+      "messages": 5085172,
+      "stdout": "\nFiles:             imu_camera_0.db3\nBag size:          1.9 GiB\nStorage id:        sqlite3\nDuration:          5085.748268207s\nStart:             Dec  9 2026 14:39:15.412855756 (1796798355.412855756)\nEnd:               Dec  9 2026 16:04:01.161123963 (1796803441.161123963)\nMessages:          5085172\nTopic information: Topic: /imu/raw | Type: sensor_msgs/msg/Imu | Count: 5085172 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/B_1439/box203/uwb_gnss",
+      "exit": 0,
+      "messages": 5086,
+      "stdout": "\nFiles:             uwb_gnss_0.db3\nBag size:          901.5 KiB\nStorage id:        sqlite3\nDuration:          5084.998667503s\nStart:             Dec  9 2026 14:39:16.051397825 (1796798356.051397825)\nEnd:               Dec  9 2026 16:04:01.050065328 (1796803441.050065328)\nMessages:          5086\nTopic information: Topic: /gnss/fix | Type: cooperative_interfaces/msg/GnssPosition | Count: 5086 | Serialization Format: cdr\n                   Topic: /uwb/range | Type: cooperative_interfaces/msg/UwbRange | Count: 0 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box201/imu_camera",
+      "exit": 0,
+      "messages": 4678438,
+      "stdout": "\nFiles:             imu_camera_0.db3\nBag size:          1.7 GiB\nStorage id:        sqlite3\nDuration:          4678.616692260s\nStart:             Dec  9 2026 16:12:11.163241194 (1796803931.163241194)\nEnd:               Dec  9 2026 17:30:09.779933454 (1796808609.779933454)\nMessages:          4678438\nTopic information: Topic: /imu/raw | Type: sensor_msgs/msg/Imu | Count: 4678438 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box201/uwb_gnss",
+      "exit": 0,
+      "messages": 153786,
+      "stdout": "\nFiles:             uwb_gnss_0.db3\nBag size:          13.5 MiB\nStorage id:        sqlite3\nDuration:          4678.550143158s\nStart:             Dec  9 2026 16:12:11.175958828 (1796803931.175958828)\nEnd:               Dec  9 2026 17:30:09.726101986 (1796808609.726101986)\nMessages:          153786\nTopic information: Topic: /gnss/fix | Type: cooperative_interfaces/msg/GnssPosition | Count: 14034 | Serialization Format: cdr\n                   Topic: /uwb/range | Type: cooperative_interfaces/msg/UwbRange | Count: 139752 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box202/imu_camera",
+      "exit": 0,
+      "messages": 4479249,
+      "stdout": "\nFiles:             imu_camera_0.db3\nBag size:          1.6 GiB\nStorage id:        sqlite3\nDuration:          4479.305808265s\nStart:             Dec  9 2026 16:12:11.449116287 (1796803931.449116287)\nEnd:               Dec  9 2026 17:26:50.754924552 (1796808410.754924552)\nMessages:          4479249\nTopic information: Topic: /imu/raw | Type: sensor_msgs/msg/Imu | Count: 4479249 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box202/uwb_gnss",
+      "exit": 0,
+      "messages": 148461,
+      "stdout": "\nFiles:             uwb_gnss_0.db3\nBag size:          13.1 MiB\nStorage id:        sqlite3\nDuration:          4479.165467831s\nStart:             Dec  9 2026 16:12:11.577425364 (1796803931.577425364)\nEnd:               Dec  9 2026 17:26:50.742893195 (1796808410.742893195)\nMessages:          148461\nTopic information: Topic: /gnss/fix | Type: cooperative_interfaces/msg/GnssPosition | Count: 13437 | Serialization Format: cdr\n                   Topic: /uwb/range | Type: cooperative_interfaces/msg/UwbRange | Count: 135024 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box203/imu_camera",
+      "exit": 0,
+      "messages": 4568088,
+      "stdout": "\nFiles:             imu_camera_0.db3\nBag size:          1.7 GiB\nStorage id:        sqlite3\nDuration:          4568.504033495s\nStart:             Dec  9 2026 16:12:12.585723926 (1796803932.585723926)\nEnd:               Dec  9 2026 17:28:21.089757421 (1796808501.089757421)\nMessages:          4568088\nTopic information: Topic: /imu/raw | Type: sensor_msgs/msg/Imu | Count: 4568088 | Serialization Format: cdr\n\n"
+    },
+    {
+      "bag_uri": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/processed_copies/20261209_conservative_v1/C_1612/box203/uwb_gnss",
+      "exit": 0,
+      "messages": 4569,
+      "stdout": "\nFiles:             uwb_gnss_0.db3\nBag size:          809.5 KiB\nStorage id:        sqlite3\nDuration:          4567.996683059s\nStart:             Dec  9 2026 16:12:13.052997021 (1796803933.052997021)\nEnd:               Dec  9 2026 17:28:21.049680080 (1796808501.049680080)\nMessages:          4569\nTopic information: Topic: /gnss/fix | Type: cooperative_interfaces/msg/GnssPosition | Count: 4569 | Serialization Format: cdr\n                   Topic: /uwb/range | Type: cooperative_interfaces/msg/UwbRange | Count: 0 | Serialization Format: cdr\n\n"
+    }
+  ]
+}

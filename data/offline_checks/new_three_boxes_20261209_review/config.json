@@ -1,0 +1,9 @@
+{
+  "root": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo",
+  "output": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/new_three_boxes_20261209_review",
+  "batches": {
+    "A_1051": {"201": "preflight_box201_20261209_025144_937169", "202": "preflight_box202_20261209_025145_532237", "203": "preflight_box203_20261209_025145_739073"},
+    "B_1439": {"201": "preflight_box201_20261209_063913_606560", "202": "preflight_box202_20261209_063914_525268", "203": "preflight_box203_20261209_063914_698110"},
+    "C_1612": {"201": "preflight_box201_20261209_081210_641238", "202": "preflight_box202_20261209_081211_089678", "203": "preflight_box203_20261209_081211_894779"}
+  }
+}

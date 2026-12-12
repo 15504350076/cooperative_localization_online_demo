@@ -1,0 +1,10 @@
+[
+  {
+    "case": "startup_prefix",
+    "exit": 0
+  },
+  {
+    "case": "longest_motion_interval",
+    "exit": 0
+  }
+]

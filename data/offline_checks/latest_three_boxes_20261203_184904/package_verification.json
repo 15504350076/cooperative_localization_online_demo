@@ -1,0 +1,26 @@
+{
+  "archive": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/三盒静止复核与回放结果_20261203.zip",
+  "archive_bytes": 15853787,
+  "archive_sha256": "aa0c3ff2e9ef9c048d11ff77799905d91a2131dd441da559e2721dd8cf1d7a56",
+  "files_in_archive": 75,
+  "html_local_targets": 10,
+  "all_html_targets_exist": true,
+  "visual_review": {
+    "reviewed_images": [
+      "02_imu_raw_one_second_means.png",
+      "03_current_source_replay_formation.png",
+      "01_uwb_raw_and_zoom.png"
+    ],
+    "checks": {
+      "chinese_labels_readable": true,
+      "no_label_or_data_clipping": true,
+      "panel_labels_aligned": true,
+      "legends_do_not_cover_key_events": true,
+      "all_three_canonical_nodes_visible": true,
+      "range_outliers_retained": true
+    },
+    "program_file_checks_exit": 0,
+    "pdf_fonts_embedded": true,
+    "note": "Figures 01 and 03 use rasterized dense scatter layers in PDF/SVG; PNG exports are 300 dpi."
+  }
+}

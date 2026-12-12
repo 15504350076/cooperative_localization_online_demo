@@ -1,0 +1,144 @@
+{
+  "scope": "unchanged official RTE evaluator, full common raw IMU/range interval",
+  "cases": {
+    "recorded_raw": {
+      "physical_rows": 11973,
+      "excluded_post_input_probe_rows": 1,
+      "status_counts": {
+        "NO_ESTIMATE": 2665,
+        "UNOBSERVABLE": 724,
+        "NOT_CONVERGED": 8584
+      },
+      "ready_rows": 0,
+      "initialized_rows": 0,
+      "first_ready_elapsed_s": null,
+      "max_corrections": 0,
+      "last_accepted_ranges": 31732,
+      "last_rejected_ranges": 356,
+      "last_active_edges": 3,
+      "last_sample_counts": [
+        128,
+        128,
+        128
+      ],
+      "last_local_xy_m": [
+        [
+          29166.1407274699,
+          -7735.4501308637155
+        ],
+        [
+          -2451.885771022805,
+          -558.186394240886
+        ],
+        [
+          -8184.78426391048,
+          6791.792847887578
+        ]
+      ],
+      "max_local_xy_norm_m": [
+        30174.508341672412,
+        2514.6204256029846,
+        10635.748376836182
+      ],
+      "first_saved_5s_window_span_ge10m_elapsed_s": 133.501003,
+      "max_saved_5s_window_span_m": [
+        1007.8194261730386,
+        95.85940244370738,
+        279.5153142880743
+      ],
+      "window_span_note": "approximate reconstruction from saved evaluator rows, not the exact 50Hz internal pose queue",
+      "first_local_ready_elapsed_s": [
+        10.050255,
+        10.050255,
+        10.000254
+      ],
+      "any_local_fault": [
+        false,
+        false,
+        false
+      ],
+      "maximum_step_solve_ms": 110.461446
+    },
+    "ideal_stationary": {
+      "physical_rows": 9810,
+      "excluded_post_input_probe_rows": 1,
+      "status_counts": {
+        "NO_ESTIMATE": 9810
+      },
+      "ready_rows": 0,
+      "initialized_rows": 0,
+      "first_ready_elapsed_s": null,
+      "max_corrections": 0,
+      "last_accepted_ranges": 31732,
+      "last_rejected_ranges": 2,
+      "last_active_edges": 3,
+      "last_sample_counts": [
+        128,
+        128,
+        128
+      ],
+      "last_local_xy_m": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "max_local_xy_norm_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first_saved_5s_window_span_ge10m_elapsed_s": null,
+      "max_saved_5s_window_span_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_span_note": "approximate reconstruction from saved evaluator rows, not the exact 50Hz internal pose queue",
+      "first_local_ready_elapsed_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "any_local_fault": [
+        false,
+        false,
+        false
+      ],
+      "maximum_step_solve_ms": 0.038953
+    }
+  },
+  "run_results": [
+    {
+      "name": "recorded_raw",
+      "exit": 0,
+      "wall_since_launch_s": 485.65959321241826
+    },
+    {
+      "name": "ideal_stationary",
+      "exit": 0,
+      "wall_since_launch_s": 485.6592667461373
+    }
+  ],
+  "gnss_comparison": {
+    "gnss_input_to_filter": false,
+    "max_pairing_delta_ms": 100,
+    "matched_ready_epochs": 0,
+    "metrics": null,
+    "interpretation": "held-out distance consistency only; absent if no valid RTE estimate"
+  },
+  "source_unchanged_count": 7,
+  "library_hashes": {
+    "libzju_coop_rte.so": "a03461ef9995762a822a5eae515f1c93c869f185742f19b7fe2dbfcdf1e90827",
+    "libzju_coop.so": "dc0f7160a9472aa4dc3c1841a1001286830b81bb631c9344123dd0b54493b6e4",
+    "evaluate_rte": "f3eb23878ab7f1df9181e359e2cb27d4d8968cf1c7ec444b5407a053e103e319"
+  }
+}

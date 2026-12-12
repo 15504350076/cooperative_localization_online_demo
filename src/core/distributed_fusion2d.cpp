@@ -201,9 +201,6 @@ bool DistributedFusion2D::aligned_state(const NodeRecord& node,
   const NodeState& right = *upper;
   const NodeState& left = *(upper - 1);
   const std::uint64_t interval_ns = right.timestamp_ns - left.timestamp_ns;
-  if (interval_ns == 0U) {
-    return false;
-  }
   const double alpha = static_cast<double>(timestamp_ns - left.timestamp_ns) /
                        static_cast<double>(interval_ns);
   output = left;

@@ -1,0 +1,211 @@
+{
+  "scope": "Six bounded diagnostics (startup60s and static-to-motion150s for each batch); not a full-record RTE run.",
+  "cases": [
+    {
+      "name": "A_1051_startup_60s",
+      "start_ns": 1796784707047277462,
+      "end_ns": 1796784767047277462,
+      "criterion": "First60s of common packet interval; fresh independent10s IMU static initialization.",
+      "batch": "A_1051",
+      "duration_s": 60.0,
+      "input_file": "A_1051_startup_60s_input.csv",
+      "output_file": "A_1051_startup_60s_output.csv",
+      "raw_imu_count": [
+        59996,
+        59994,
+        59993
+      ],
+      "range_count": 3159,
+      "nonfinite_ranges_excluded": 0,
+      "gnss_initialization_window": {
+        "201": {
+          "n": 10,
+          "first10s_xy_extent_m": 9.756820722269706e-10,
+          "first10s_displacement_m": 1.9817606377790923e-10
+        },
+        "202": {
+          "n": 9,
+          "first10s_xy_extent_m": 2.129768069136681e-08,
+          "first10s_displacement_m": 2.11269909839251e-08
+        },
+        "203": {
+          "n": 11,
+          "first10s_xy_extent_m": 1.0715003553955374e-07,
+          "first10s_displacement_m": 1.0715003553955374e-07
+        }
+      }
+    },
+    {
+      "name": "A_1051_transition_150s",
+      "start_ns": 1796785540050404055,
+      "end_ns": 1796785690050404055,
+      "criterion": "Fresh restart30s before first data-defined GNSS motion, through120s after; GNSS selects the slice only. Zero initial speed, heights and lever arms are unmeasured assumptions.",
+      "batch": "A_1051",
+      "duration_s": 150.0,
+      "input_file": "A_1051_transition_150s_input.csv",
+      "output_file": "A_1051_transition_150s_output.csv",
+      "raw_imu_count": [
+        149994,
+        149989,
+        149990
+      ],
+      "range_count": 7161,
+      "nonfinite_ranges_excluded": 0,
+      "gnss_initialization_window": {
+        "201": {
+          "n": 9,
+          "first10s_xy_extent_m": 6.899688856415553e-10,
+          "first10s_displacement_m": 3.0789119891667493e-10
+        },
+        "202": {
+          "n": 10,
+          "first10s_xy_extent_m": 0.7025938074354069,
+          "first10s_displacement_m": 1.847703270681768e-06
+        },
+        "203": {
+          "n": 10,
+          "first10s_xy_extent_m": 9.23567111630528e-08,
+          "first10s_displacement_m": 9.23567111630528e-08
+        }
+      }
+    },
+    {
+      "name": "B_1439_startup_60s",
+      "start_ns": 1796798356049989659,
+      "end_ns": 1796798416049989659,
+      "criterion": "First60s of common packet interval; fresh independent10s IMU static initialization.",
+      "batch": "B_1439",
+      "duration_s": 60.0,
+      "input_file": "B_1439_startup_60s_input.csv",
+      "output_file": "B_1439_startup_60s_output.csv",
+      "raw_imu_count": [
+        56962,
+        59993,
+        59987
+      ],
+      "range_count": 2100,
+      "nonfinite_ranges_excluded": 0,
+      "gnss_initialization_window": {
+        "201": {
+          "n": 10,
+          "first10s_xy_extent_m": 8.406542772678343e-10,
+          "first10s_displacement_m": 7.888035142993344e-10
+        },
+        "202": {
+          "n": 10,
+          "first10s_xy_extent_m": 7.377247647819359e-08,
+          "first10s_displacement_m": 7.377247647819359e-08
+        },
+        "203": {
+          "n": 11,
+          "first10s_xy_extent_m": 9.372268537987966e-08,
+          "first10s_displacement_m": 9.372268537987966e-08
+        }
+      }
+    },
+    {
+      "name": "B_1439_transition_150s",
+      "start_ns": 1796799331051847260,
+      "end_ns": 1796799481051847260,
+      "criterion": "Fresh restart30s before first data-defined GNSS motion, through120s after; GNSS selects the slice only. Zero initial speed, heights and lever arms are unmeasured assumptions.",
+      "batch": "B_1439",
+      "duration_s": 150.0,
+      "input_file": "B_1439_transition_150s_input.csv",
+      "output_file": "B_1439_transition_150s_output.csv",
+      "raw_imu_count": [
+        144138,
+        149989,
+        149979
+      ],
+      "range_count": 4710,
+      "nonfinite_ranges_excluded": 0,
+      "gnss_initialization_window": {
+        "201": {
+          "n": 10,
+          "first10s_xy_extent_m": 8.133574994473053e-09,
+          "first10s_displacement_m": 8.126793854512952e-09
+        },
+        "202": {
+          "n": 11,
+          "first10s_xy_extent_m": 9.716522276032724e-08,
+          "first10s_displacement_m": 9.716522276032724e-08
+        },
+        "203": {
+          "n": 11,
+          "first10s_xy_extent_m": 1.3363525393255178e-08,
+          "first10s_displacement_m": 1.3318236255874636e-08
+        }
+      }
+    },
+    {
+      "name": "C_1612_startup_60s",
+      "start_ns": 1796803933051961896,
+      "end_ns": 1796803993051961896,
+      "criterion": "First60s of common packet interval; fresh independent10s IMU static initialization.",
+      "batch": "C_1612",
+      "duration_s": 60.0,
+      "input_file": "C_1612_startup_60s_input.csv",
+      "output_file": "C_1612_startup_60s_output.csv",
+      "raw_imu_count": [
+        60000,
+        60000,
+        59992
+      ],
+      "range_count": 2084,
+      "nonfinite_ranges_excluded": 0,
+      "gnss_initialization_window": {
+        "201": {
+          "n": 10,
+          "first10s_xy_extent_m": 8.276248561971556e-10,
+          "first10s_displacement_m": 6.155249623039092e-11
+        },
+        "202": {
+          "n": 10,
+          "first10s_xy_extent_m": 1.7271505766705013e-08,
+          "first10s_displacement_m": 1.4077800594359895e-08
+        },
+        "203": {
+          "n": 10,
+          "first10s_xy_extent_m": 1.54562335175189e-07,
+          "first10s_displacement_m": 1.54562335175189e-07
+        }
+      }
+    },
+    {
+      "name": "C_1612_transition_150s",
+      "start_ns": 1796804586051003416,
+      "end_ns": 1796804736051003416,
+      "criterion": "Fresh restart30s before first data-defined GNSS motion, through120s after; GNSS selects the slice only. Zero initial speed, heights and lever arms are unmeasured assumptions.",
+      "batch": "C_1612",
+      "duration_s": 150.0,
+      "input_file": "C_1612_transition_150s_input.csv",
+      "output_file": "C_1612_transition_150s_output.csv",
+      "raw_imu_count": [
+        149996,
+        149999,
+        149984
+      ],
+      "range_count": 4355,
+      "nonfinite_ranges_excluded": 0,
+      "gnss_initialization_window": {
+        "201": {
+          "n": 10,
+          "first10s_xy_extent_m": 6.450028284720494e-09,
+          "first10s_displacement_m": 3.968796696532401e-09
+        },
+        "202": {
+          "n": 10,
+          "first10s_xy_extent_m": 1.33046144634298e-07,
+          "first10s_displacement_m": 1.33046144634298e-07
+        },
+        "203": {
+          "n": 10,
+          "first10s_xy_extent_m": 2.3025966682270927e-08,
+          "first10s_displacement_m": 2.0578129613355485e-08
+        }
+      }
+    }
+  ],
+  "conditions": "Unchanged official tools/evaluate_rte.cpp; raw1kHz FRD->FLU gyro/force, no AHRS/GNSS input; independent10s static initialization with zero local position/yaw/velocity; default noise,5s RTE window,128samples/edge,10m motion gate,200ms solve interval,zero heights/lever arms; Header-sorted zero-delay offline model. Range0.1m standard deviation is assumed.",
+  "selection_note": "GNSS>=3m/5s envelope is descriptive; check initial10s GNSS extent. Static-IMU low variance does not prove zero velocity."
+}

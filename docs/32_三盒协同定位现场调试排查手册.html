@@ -32,7 +32,7 @@ section{scroll-margin-top:90px;margin:0 0 28px}section>h2{font-size:21px;margin:
 <section id="section-1"><h2>使用前：先确认位置和上下文</h2>
 <details class="case"><summary><span class="number">001</span><span>第一次到现场，先做什么？</span></summary><div class="answer">
 <ul>
-<li>按顺序查供电与连接、盒号、三盒UWB、各盒IMU、各盒Livox、消息头时间、201在线位置，最后录包。传感器启动和录包的完整顺序看21号文档第0～7节。</li>
+<li>按顺序查供电与连接、盒号、三盒UWB、各盒IMU、各盒Livox、消息头时间、201在线位置，最后录包。传感器启动和录包的完整顺序看21号文档第0～8章。</li>
 <li>检查前先记录本次日期、人员、盒号、各盒摆放位置、是否静止、启动顺序、障碍物、实际运动、哪个时刻出现问题。需要移动实车时，由现场负责人员安排并确认周围安全。</li>
 <li>不要同时重启多个环节：先保留现象、日志和消息，再只改变一个条件复测。不要用编造的数据、清空原包或盲目放宽参数使输出看起来正常。</li>
 </ul>
@@ -62,7 +62,7 @@ export ROS_DOMAIN_ID=0 ROS_LOCALHOST_ONLY=0</code></pre></div>
 source /home/firefly/imu_ws/install/setup.bash
 export ROS_DOMAIN_ID=0 ROS_LOCALHOST_ONLY=1</code></pre></div>
 <ul>
-<li>【当前盒：Livox】按21号第6.1节加载雷达工作空间、<code>ROS_LOCALHOST_ONLY=1</code>，RMW沿用该盒实际雷达进程或启动脚本。不要把某盒的RMW或设备网口名直接套到其他盒。</li>
+<li>【当前盒：Livox】按21号第4.2节加载雷达工作空间、<code>ROS_LOCALHOST_ONLY=1</code>，RMW沿用该盒实际雷达进程或启动脚本。不要把某盒的RMW或设备网口名直接套到其他盒。</li>
 <li>【201：默认在线算法】另开终端，先加载UWB环境，再加载201已安装的 <code>/home/firefly/zju_coop_ws/install/ros2-box/setup.bash</code>。没有这个安装目录时先按41号文档部署，不把开发机的x86程序直接复制到盒上运行。</li>
 </ul>
 </div></details>
@@ -161,7 +161,7 @@ timeout 8s ros2 topic echo --once --no-daemon /uwb/range</code></pre></div>
 <details class="case"><summary><span class="number">015</span><span>明明改了配置，节点仍按旧参数运行</span></summary><div class="answer">
 <ul>
 <li>修改源码或YAML不会改变已经安装的文件，也不会自动更新运行中的进程。区分源码路径、安装路径、实际launch参数与节点实际参数，记下修改前版本。</li>
-<li>【201】默认UWB按21号第7节检查安装版 <code>fusion.yaml</code> 和启动日志；更新源码后按41号文档重新构建，再在原算法终端正常停止、重启。</li>
+<li>【201】默认UWB按21号第6章检查安装版 <code>fusion.yaml</code> 和启动日志；更新源码后按41号文档重新构建，再在原算法终端正常停止、重启。</li>
 <li>用 <code>ros2 node list</code> 确认节点全名，再按实际节点名执行 <code>ros2 param list /节点名</code> 和 <code>ros2 param get /节点名 参数名</code>；不要把参数名猜成话题名。</li>
 </ul>
 </div></details>
@@ -302,7 +302,7 @@ timeout 10s ros2 topic hz /imu/raw</code></pre></div>
 <section id="section-6"><h2>五、Livox点云与内置IMU</h2>
 <details class="case"><summary><span class="number">035</span><span><code>/livox/lidar</code> 或 <code>/livox/imu</code> 不出现</span></summary><div class="answer">
 <ul>
-<li>【故障盒】先检查驱动是否已自启动，再按21号第6.1节加载该盒雷达工作空间、<code>ROS_LOCALHOST_ONLY=1</code> 和启动脚本所用RMW；不要直接再启动第二份驱动。</li>
+<li>【故障盒】先检查驱动是否已自启动，再按21号第4.2节加载该盒雷达工作空间、<code>ROS_LOCALHOST_ONLY=1</code> 和启动脚本所用RMW；不要直接再启动第二份驱动。</li>
 </ul>
 <div class="code-wrap"><button type="button" class="copy" aria-label="复制命令">复制</button><pre><code>pgrep --list-full --full &#x27;livox_ros_driver2|start_livox&#x27;
 ros2 topic list --no-daemon --show-types | grep --extended-regexp &#x27;^/livox/&#x27;</code></pre></div>
@@ -312,7 +312,7 @@ ros2 topic list --no-daemon --show-types | grep --extended-regexp &#x27;^/livox/
 </div></details>
 <details class="case"><summary><span class="number">036</span><span><code>/livox/lidar</code> 有消息但点云是空的</span></summary><div class="answer">
 <ul>
-<li>【故障盒】按21号第6.1节使用 <code>--no-arr</code> 看消息的 <code>width</code>、<code>height</code>、字段和Header；再查雷达日志、连接和设备状态。</li>
+<li>【故障盒】按21号第4.2节使用 <code>--no-arr</code> 看消息的 <code>width</code>、<code>height</code>、字段和Header；再查雷达日志、连接和设备状态。</li>
 <li>非空的总点数不等于有效场景点。取10秒短包检查有效XYZ、非有限值、全零点比例和实际画面；先排除保护盖、遮挡、量程及模式问题。</li>
 </ul>
 </div></details>
@@ -362,25 +362,31 @@ ros2 topic list --no-daemon --show-types | grep --extended-regexp &#x27;^/livox/
 <section id="section-7"><h2>六、时间同步与PTP</h2>
 <details class="case"><summary><span class="number">044</span><span>启动UWB后，雷达时间与其他数据不一致</span></summary><div class="answer">
 <ul>
-<li>已知现场情况：<code>gnss_uwb</code>建立授时可能使系统时间跳变，开机自启的PTP服务随后报错。先确认本盒UWB/GNSS和车载IMU正常、授时稳定，结束正在进行的录包。</li>
-<li>【201、202、203各自的终端】按21号第3.3节分别执行；不是在201重复执行三次，也不是重启雷达驱动。</li>
+<li>PTP配置、软件安装和故障修复由上交维护；上交规定的三行服务操作是每轮必备步骤，照常执行。</li>
+<li><code>gnss_uwb</code>启动并建立授时后，在201、202、203各自的SSH终端依次执行下面三行，全部执行，再检查Livox和录包：</li>
 </ul>
-<div class="code-wrap"><button type="button" class="copy" aria-label="复制命令">复制</button><pre><code>sudo systemctl stop ptp4l &amp;&amp; \
-  sudo systemctl start ptp4l &amp;&amp; \
-  sudo systemctl start phc2sys
-systemctl is-active ptp4l phc2sys</code></pre></div>
+<div class="code-wrap"><button type="button" class="copy" aria-label="复制命令">复制</button><pre><code>sudo systemctl stop ptp4l
+sudo systemctl start ptp4l
+sudo systemctl start phc2sys</code></pre></div>
 <ul>
-<li>服务都正常后重新录一包，分别检查 <code>/livox/lidar.header.stamp</code> 和 <code>/livox/imu.header.stamp</code>，再对照UWB和车载IMU时间；服务active本身不能证明同步成功。</li>
+<li>紧接着在同一盒检查状态；录包过程中不执行上述启停操作：</li>
+</ul>
+<div class="code-wrap"><button type="button" class="copy" aria-label="复制命令">复制</button><pre><code>hostname -I
+date -u
+systemctl is-active ptp4l phc2sys
+systemctl status ptp4l phc2sys --no-pager --full</code></pre></div>
+<ul>
+<li>将盒号、状态输出、UWB授时日志及异常消息头反馈上交。上交处理并确认后重新录一包，分别检查 <code>/livox/lidar.header.stamp</code> 和 <code>/livox/imu.header.stamp</code>，再对照UWB和车载IMU时间；服务active本身不能证明同步成功。</li>
 </ul>
 </div></details>
 <details class="case"><summary><span class="number">045</span><span>PTP服务是active，但时间还是不对</span></summary><div class="answer">
 <ul>
-<li>查看本次恢复后的日志，而不只看历史错误：</li>
+<li>只读查看当前服务及本次开机的日志：</li>
 </ul>
 <div class="code-wrap"><button type="button" class="copy" aria-label="复制命令">复制</button><pre><code>systemctl status ptp4l phc2sys --no-pager --full
 sudo journalctl --unit=ptp4l --unit=phc2sys --boot --lines=80 --no-pager</code></pre></div>
 <ul>
-<li>核对该盒雷达网络链路、PTP接口、授时源和系统时间是否又发生跳变。<code>active</code>只说明进程运行；<code>Unit not found</code>应核对该盒部署，不能照搬另一盒网卡名。</li>
+<li>把该盒网络链路、PTP接口、授时源及系统时间变化的查询结果反馈上交。<code>active</code>只说明进程运行；<code>Unit not found</code>也由上交核查部署，不自行照搬另一盒配置。</li>
 </ul>
 </div></details>
 <details class="case"><summary><span class="number">046</span><span><code>/livox/lidar</code> 正常，<code>/livox/imu</code> 时间却不同或回退</span></summary><div class="answer">
@@ -426,10 +432,10 @@ sudo journalctl --unit=ptp4l --unit=phc2sys --boot --lines=80 --no-pager</code><
 <li>查看未分别归零的首末Header、差值来源和共同事件；没有外部共同时间参照时，不能给出真实对时误差。</li>
 </ul>
 </div></details>
-<details class="case"><summary><span class="number">053</span><span>PTP恢复后多久能继续录下一包？</span></summary><div class="answer">
+<details class="case"><summary><span class="number">053</span><span>上交处理授时问题后，什么时候重新录包？</span></summary><div class="answer">
 <ul>
-<li>本盒授时和PTP稳定后，再确认雷达、IMU、UWB均持续出数，然后录新包。三盒分别完成；若中途重新校时、切换源或重启相关服务，应重新核对。</li>
-<li>已经稳定且没有时间跳变的连续多轮，不需要每轮机械重启PTP。不要在录包中停止或启动时间服务。</li>
+<li>上交确认处理完成后，我方只读检查三盒服务及雷达、IMU、UWB消息，再录新包核查消息头连续性和共同时间区间。</li>
+<li>连续多轮对照不修改授时配置；每轮均按21号第4.1节完成三行必备操作及检查，录包过程中保持服务运行。除此之外的授时修改或修复交由上交处理。</li>
 </ul>
 </div></details>
 </section>
@@ -447,7 +453,7 @@ ros2 topic list --no-daemon --show-types | grep --extended-regexp --ignore-case 
 <details class="case"><summary><span class="number">055</span><span>有 <code>/dev/video*</code>，但采集时报 <code>STREAMON</code> 或权限错误</span></summary><div class="answer">
 <ul>
 <li>【故障盒】先根据 <code>v4l2-ctl --list-devices</code> 找实际采集节点，检查设备权限、占用、当前格式、内核日志和媒体拓扑；设备存在不等于已经出帧。</li>
-<li>命令和拓扑检查按21号第6.2.1节执行。不要随意修改节点、持续占用相机或在正在运行的采集上强制改变分辨率；仍失败时保留完整报错交设备维护方。</li>
+<li>命令和拓扑检查按21号第5.2.1节执行。不要随意修改节点、持续占用相机或在正在运行的采集上强制改变分辨率；仍失败时保留完整报错交设备维护方。</li>
 </ul>
 </div></details>
 <details class="case"><summary><span class="number">056</span><span>三路相机能出帧，但画面黑、白、模糊或曝光差别很大</span></summary><div class="answer">
@@ -478,7 +484,7 @@ ros2 topic list --no-daemon --show-types | grep --extended-regexp --ignore-case 
 <section id="section-9"><h2>八、默认UWB在线相对定位</h2>
 <details class="case"><summary><span class="number">060</span><span>三条UWB边看起来都有，但 <code>/cooperative_localization/poses_2d</code> 没有话题</span></summary><div class="answer">
 <ul>
-<li>【201】确认已部署浙大工作空间、加载安装环境，检查融合节点是否启动；202、203不需要部署该默认算法。按21号第7节启动前先确认原实例没有运行。</li>
+<li>【201】确认已部署浙大工作空间、加载安装环境，检查融合节点是否启动；202、203不需要部署该默认算法。按21号第6章启动前先确认原实例没有运行。</li>
 </ul>
 <div class="code-wrap"><button type="button" class="copy" aria-label="复制命令">复制</button><pre><code>ros2 node list
 ros2 topic info --no-daemon --verbose /cooperative_localization/poses_2d</code></pre></div>
@@ -705,7 +711,7 @@ ros2 param get /zju_three_vehicle_rte_node minimum_initialization_motion_span_m<
 <details class="case"><summary><span class="number">094</span><span>当前三盒联合包为什么没有在线位置或相机？</span></summary><div class="answer">
 <ul>
 <li><code>record_three_boxes.py</code> 配套单盒脚本记录UWB、车载IMU、Livox点云及内置IMU；不因为算法或相机在运行就自动录入其他话题。</li>
-<li>若需在线输出，按21号第7节单独录201的 <code>/uwb/range</code> 与 <code>/cooperative_localization/poses_2d</code>，或使用支持 <code>--include-poses</code> 的IMU/UWB录包模式。相机话题和录制方式先按实际驱动确认。</li>
+<li>若需同时保存融合位置，按21号第7章更新两个录包脚本，在201执行 <code>python3 /home/firefly/sensor_test/record_three_boxes.py --include-poses --duration 180</code>；三盒UWB、IMU、Livox及201融合位置统一保存。相机话题和录制方式先按实际驱动确认。</li>
 </ul>
 </div></details>
 <details class="case"><summary><span class="number">095</span><span>重复启动录包、占用磁盘或录到多份数据</span></summary><div class="answer">
@@ -718,7 +724,7 @@ ros2 param get /zju_three_vehicle_rte_node minimum_initialization_motion_span_m<
 <section id="section-12"><h2>十一、本地分析、回放和结果判断</h2>
 <details class="case"><summary><span class="number">096</span><span>三盒包收回后，先运行哪条分析命令？</span></summary><div class="answer">
 <ul>
-<li>【本地Ubuntu】先按21号第6.3节或31号第3.2.1节将总包及三个盒端子包解压到 <code>data/</code>，保留原包；在工程根目录加载环境后运行。</li>
+<li>【本地Ubuntu】先按21号第9章或31号第3.2.1节将总包及三个盒端子包解压到 <code>data/</code>，保留原包；在工程根目录加载环境后运行。</li>
 </ul>
 <div class="code-wrap"><button type="button" class="copy" aria-label="复制命令">复制</button><pre><code>cd /home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo
 source /opt/ros/humble/setup.bash
@@ -776,7 +782,7 @@ bash tools/analyze_box_sensors.sh</code></pre></div>
 <details class="case"><summary><span class="number">104</span><span>生成了大量图，应该先看哪些文件？</span></summary><div class="answer">
 <ul>
 <li>依次打开每盒的 <code>分析执行结果.md</code>、各bag的 <code>metadata.yaml</code>、<code>联合时间验收.md</code> / <code>联合时间详细统计.csv</code>、<code>IMU分析.txt</code>、<code>雷达分析.txt</code>、<code>uwb/UWB测距分析.md</code> 和测距曲线。</li>
-<li>重点找失败项、缺消息、Header零值/回退/重复、长间断、三边、无效点和静止值。21号第6.3.2节逐项给出看哪里；记录时间相关字段仅作为辅助诊断。</li>
+<li>重点找失败项、缺消息、Header零值/回退/重复、长间断、三边、无效点和静止值。21号第9.2节逐项给出看哪里；记录时间相关字段仅作为辅助诊断。</li>
 </ul>
 </div></details>
 <details class="case"><summary><span class="number">105</span><span>想看三盒Livox三维画面，应该怎么做？</span></summary><div class="answer">
@@ -877,7 +883,7 @@ bash tools/analyze_box_sensors.sh</code></pre></div>
 </div></details>
 <details class="case"><summary><span class="number">119</span><span><code>gnss_uwb</code> 启动后没有连续的UWB RMC</span></summary><div class="answer">
 <ul>
-<li>【故障盒】保留启动终端日志，检查驱动是否重复启动、UWB串口占用、设备供电、节点配置和 <code>pps_source</code>；按照21号第2节核对。</li>
+<li>【故障盒】保留启动终端日志，检查驱动是否重复启动、UWB串口占用、设备供电、节点配置和 <code>pps_source</code>；按照21号第1.2节核对。</li>
 <li>RMC没有连续输出时，先查该盒授时源和驱动，不直接开始需要统一时间的联合录包。只有一个终端的显示不能代替三盒分别检查。</li>
 </ul>
 </div></details>
@@ -887,7 +893,7 @@ bash tools/analyze_box_sensors.sh</code></pre></div>
 </ul>
 <div class="code-wrap"><button type="button" class="copy" aria-label="复制命令">复制</button><pre><code>grep --line-number &#x27;pps_source&#x27; /home/firefly/imu_ws/install/gnss_uwb/share/gnss_uwb/config/params.yaml</code></pre></div>
 <ul>
-<li>需要调整时按21号第2节备份并由设备负责人员处理，确认后重新启动相关驱动；授时稳定后再按每盒PTP流程检查雷达。录包期间不要切换授时源。</li>
+<li>将盒号、参数查询及启动日志反馈上交，由其确认是否调整授时源及相关服务。我方保持原配置，待上交处理并确认后，再核查消息头并复测。</li>
 </ul>
 </div></details>
 <details class="case"><summary><span class="number">121</span><span>户外 <code>/gnss/fix</code> 没消息，或有消息但没有有效定位</span></summary><div class="answer">

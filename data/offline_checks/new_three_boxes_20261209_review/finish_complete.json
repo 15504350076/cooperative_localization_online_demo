@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "script": "summarize_variants.py",
+      "exit": 0
+    },
+    {
+      "script": "rte_diagnosis.py",
+      "exit": 0
+    },
+    {
+      "script": "plot_rte.py",
+      "exit": 0
+    },
+    {
+      "script": "figure_file_checks",
+      "exit": 0
+    },
+    {
+      "script": "build_report.py",
+      "exit": 0
+    }
+  ]
+}

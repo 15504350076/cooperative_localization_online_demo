@@ -1,0 +1,19 @@
+[Unit]
+Description=V4L2 to ROS 2 image publisher
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=firefly
+WorkingDirectory=/opt/v4l2_yuv_ros2_clean_20261128/Install/Bin
+Environment=ROS_DOMAIN_ID=0 ROS_LOCALHOST_ONLY=1 RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+ExecStartPre=/bin/sleep 10
+ExecStart=/bin/bash -c 'source /opt/ros/humble/setup.bash && exec ./v4l2_to_yuv_ros2 --format jpeg --jpeg-quality 90 /dev/video33 /box202/camera_video33/image_nv12/compressed 1280 720 20 /dev/video42 /box202/camera_video42/image_nv12/compressed 1280 720 20 /dev/video51 /box202/camera_video51/image_nv12/compressed 1280 720 20'
+Restart=on-failure
+RestartSec=5
+KillSignal=SIGINT
+TimeoutStopSec=15
+
+[Install]
+WantedBy=multi-user.target

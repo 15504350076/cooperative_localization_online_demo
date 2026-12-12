@@ -1,0 +1,78 @@
+{
+  "results": [
+    {
+      "command": [
+        "cmake",
+        "-S",
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo",
+        "-B",
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/new_three_boxes_20261209_review/build",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DBUILD_TESTING=ON",
+        "-DZJU_COOP_BUILD_RTE=ON"
+      ],
+      "exit": 0,
+      "wall_s": 0.28827344020828605
+    },
+    {
+      "command": [
+        "cmake",
+        "--build",
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/new_three_boxes_20261209_review/build",
+        "--target",
+        "zju_coop_self_check",
+        "zju_coop_three_rte_self_check",
+        "zju_coop_rte_self_check",
+        "-j2"
+      ],
+      "exit": 0,
+      "wall_s": 24.161646861582994
+    },
+    {
+      "command": [
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/new_three_boxes_20261209_review/build/zju_coop_self_check"
+      ],
+      "exit": 0,
+      "wall_s": 0.006555961910635233
+    },
+    {
+      "command": [
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/new_three_boxes_20261209_review/build/zju_coop_three_rte_self_check"
+      ],
+      "exit": 0,
+      "wall_s": 1.7265622280538082
+    },
+    {
+      "command": [
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/new_three_boxes_20261209_review/build/zju_coop_rte_self_check"
+      ],
+      "exit": 0,
+      "wall_s": 0.006652892101556063
+    },
+    {
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/tools/evaluate_rte.cpp",
+        "-I/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/include",
+        "-L/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/new_three_boxes_20261209_review/build",
+        "-lzju_coop_rte",
+        "-lzju_coop",
+        "-Wl,-rpath,/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/new_three_boxes_20261209_review/build",
+        "-o",
+        "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/new_three_boxes_20261209_review/evaluate_rte"
+      ],
+      "exit": 0,
+      "wall_s": 0.6544249230064452
+    }
+  ],
+  "binary_hashes": {
+    "build/libzju_coop.so": "dc0f7160a9472aa4dc3c1841a1001286830b81bb631c9344123dd0b54493b6e4",
+    "build/libzju_coop_rte.so": "a03461ef9995762a822a5eae515f1c93c869f185742f19b7fe2dbfcdf1e90827",
+    "evaluate_rte": "9287970b89d5019e2b54cbf23cf5dab9bd04f0949ace4cebbc23118f6eee1e11"
+  }
+}

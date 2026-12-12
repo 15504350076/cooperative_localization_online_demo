@@ -1,0 +1,16 @@
+{
+  "criterion": "longest all-three continuous IMU interval (no >100ms gap or rollback), earliest tie; first at most 300s; selection independent of RTE output",
+  "common_intervals_count": 1,
+  "intervals": [
+    [
+      1796784707047277462,
+      1796788274048722521,
+      3567.001445059
+    ]
+  ],
+  "selected": {
+    "start_ns": 1796784707047277462,
+    "end_ns": 1796785007047277462,
+    "duration_s": 300
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "201": {
+    "raw_imu_count": 5567907,
+    "gyro_bias_z_rad_s": -0.0003022269437535157,
+    "anchor_seconds_from_common_start": [
+      850,
+      879
+    ],
+    "moving_comparison_seconds": 3704,
+    "gyro_vs_course_absolute_difference_median_deg": 7.687507445057589,
+    "gyro_vs_course_absolute_difference_p95_deg": 27.936133301003157,
+    "gyro_vs_course_absolute_difference_max_deg": 87.00534648375286
+  },
+  "202": {
+    "raw_imu_count": 5784132,
+    "gyro_bias_z_rad_s": 9.661879534416167e-05,
+    "anchor_seconds_from_common_start": [
+      846,
+      887
+    ],
+    "moving_comparison_seconds": 3776,
+    "gyro_vs_course_absolute_difference_median_deg": 3.201060254203114,
+    "gyro_vs_course_absolute_difference_p95_deg": 13.362582668562125,
+    "gyro_vs_course_absolute_difference_max_deg": 58.8191331088398
+  },
+  "203": {
+    "raw_imu_count": 5785869,
+    "gyro_bias_z_rad_s": -0.0002870357572977117,
+    "anchor_seconds_from_common_start": [
+      855,
+      884
+    ],
+    "moving_comparison_seconds": 3869,
+    "gyro_vs_course_absolute_difference_median_deg": 6.2369989910510695,
+    "gyro_vs_course_absolute_difference_p95_deg": 21.432011348913246,
+    "gyro_vs_course_absolute_difference_max_deg": 84.79890269859258
+  }
+}

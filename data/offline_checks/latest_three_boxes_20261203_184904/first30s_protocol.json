@@ -1,0 +1,8 @@
+{
+  "source": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/field_support_20261202/static_10min_three_groups/第1组/盒201/data/uwb_gnss/uwb_gnss_0.db3",
+  "start_record_ns": 1796202306626814045,
+  "duration_limit_s": 30,
+  "messages": 1251,
+  "header_and_payload_unchanged": true,
+  "destination": "/home/pdq/Code/cooperative_localization_online_demo/cooperative_localization_online_demo/data/offline_checks/latest_three_boxes_20261203_184904/reference201_first30s"
+}

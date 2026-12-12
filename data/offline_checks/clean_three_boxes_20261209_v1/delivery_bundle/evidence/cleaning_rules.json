@@ -1,0 +1,7 @@
+{
+  "UWB_NONFINITE_OR_NONPOSITIVE": "distance is not finite or distance<=0; unusable as a physical range.",
+  "CONFIRMED_65535CM_EVENT": "Only confirmed src2/dst3 rolling15056 Header1796799532094133203 value655.3499755859375; neighboring ranges and GNSS disagree by hundreds of metres. No general100m rejection rule.",
+  "GNSS_INVALID_FIX_OR_POSITION": "status<0 or nonfinite/out-of-domain latitude/longitude/altitude.",
+  "GNSS_COVARIANCE_FLAG_ONLY": "Finite valid position is retained byte-for-byte; nonfinite covariance is flagged and cannot directly supply filter weights.",
+  "IMU_POLICY": "All IMU messages retained, timestamps and raw data unchanged; >5g acceleration or >3rad/s gyro events are descriptive flags only."
+}
